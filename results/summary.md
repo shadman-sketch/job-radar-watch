@@ -1,30 +1,30 @@
-# Watchlist run 2026-11-28
+# Watchlist run 2026-11-29
 
-- Companies checked: 1309 of 1526 answered
-- Sources with listings extracted: 1309 · page loaded but no listings found: 141 · failed: 76
+- Companies checked: 1301 of 1526 answered
+- Sources with listings extracted: 1301 · page loaded but no listings found: 149 · failed: 76
 - Duplicates removed across sources: 6
 - Age window: 14 days (jobs with a verified older post date are kept in open_now.json only)
-- Jobs read: 66565
-- Jobs matching your roles (any location): 501
-- ...of those in DFW, remote US or Austin/Houston/San Antonio: 86
-- New matching jobs: 55
-- All open matching jobs at watched companies: 80 (see open_now.json)
+- Jobs read: 61762
+- Jobs matching your roles (any location): 441
+- ...of those in DFW, remote US or Austin/Houston/San Antonio: 82
+- New matching jobs: 54
+- All open matching jobs at watched companies: 76 (see open_now.json)
 
 | System | Companies | Listings extracted | Jobs seen |
 |---|---|---|---|
-| pagewatch | 337 | 225 | 3684 |
-| greenhouse | 317 | 317 | 21951 |
-| workday+page | 162 | 140 | 1558 |
+| pagewatch | 337 | 223 | 3615 |
+| greenhouse | 317 | 317 | 21963 |
+| workday+page | 247 | 219 | 2512 |
 | ashby | 153 | 153 | 8185 |
-| workday | 121 | 118 | 8161 |
-| lever | 77 | 77 | 3888 |
+| lever | 77 | 77 | 3887 |
 | icims | 65 | 0 | 0 |
 | phenom | 60 | 60 | 132 |
-| smartrecruiters | 59 | 59 | 12096 |
+| smartrecruiters | 59 | 59 | 12077 |
 | jobvite | 43 | 43 | 759 |
-| oracle | 39 | 39 | 2358 |
+| oracle | 39 | 39 | 2368 |
+| workday | 36 | 33 | 2391 |
 | workable | 27 | 27 | 488 |
-| eightfold+page | 18 | 17 | 250 |
+| eightfold+page | 18 | 17 | 259 |
 | ultipro | 12 | 12 | 290 |
 | phenom+page | 8 | 7 | 102 |
 | greenhouse+page | 5 | 1 | 2 |
@@ -39,7 +39,7 @@
 | eightfold | 1 | 1 | 28 |
 | rippling+page | 1 | 0 | 0 |
 | breezy+page | 1 | 0 | 0 |
-| board | 1 | 1 | 1730 |
+| board | 1 | 1 | 1801 |
 
 ## Needs attention (priority 1-2, no listings extracted)
 
@@ -60,6 +60,7 @@
 - American Airlines (pagewatch): no_listings_found · last success: never
 - Bell Textron (pagewatch): no_listings_found · last success: never
 - Cinemark Holdings (pagewatch): no_listings_found · last success: never
+- City of Dallas (workday+page): no_listings_found · last success: 2026-11-28
 - Core-Mark Holding (pagewatch): no_listings_found · last success: never
 - D.R. Horton (pagewatch): no_listings_found · last success: never
 - E*Trade Financial (pagewatch): failed - Error · last success: never
@@ -102,7 +103,6 @@
 - **IT Support Analyst** — Robert Half (IT Support Analyst)  https://www.roberthalf.com/us/en/job/bethesda-md/it-support-analyst/04510-0013539517-usen
 - **Direct Sale Support Specialist** — Cintas (Direct Sale Support Specialist)  https://careers.cintas.com/job/Tuscaloosa-Direct-Sale-Support-Specialist-AL-35401/1451006600/
 - **Help Desk Specialist** — CrossAmerica Partners (Help Desk Specialist)  https://vucinc.isolvedhire.com/jobs/1909131
-- **Assembler Tier II** — Dana (Assembler Tier II)  https://jobs.dana.com/job/Henderson-Assembler-Tier-II-KY-42420-9667/1411740400/
 - **Machine Repair Tier I** — Dana (Machine Repair Tier I)  https://jobs.dana.com/job/Pottstown-Machine-Repair-Tier-I-PA-19464-6042/1360677800/
 - **Field Support IT Analyst** — Dana (Field Support IT Analyst)  https://jobs.dana.com/job/Reggio-Emilia-Field-Support-IT-Analyst-42124/1340439300/
 - **Operating Engineer Level 1** — Dana (Operating Engineer Level 1)  https://jobs.dana.com/job/Pune-Operating-Engineer-Level-1-MH-410501/1386855800/

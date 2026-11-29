@@ -1,7 +1,7 @@
 {
- "run_at": "2026-11-28T16:58:26+00:00",
- "date": "2026-11-28",
- "count": 55,
+ "run_at": "2026-11-29T17:00:52+00:00",
+ "date": "2026-11-29",
+ "count": 54,
  "jobs": [
   {
    "company_id": "30",
@@ -562,26 +562,6 @@
    "canonical_url": "https://vucinc.isolvedhire.com/jobs/1909131",
    "first_seen": "2026-11-20",
    "last_verified": "2026-11-20"
-  },
-  {
-   "company_id": "321",
-   "company": "Dana",
-   "board": null,
-   "priority": "3",
-   "sector": "Motor Vehicles & Parts",
-   "title": "Assembler Tier II",
-   "location": "Assembler Tier II",
-   "location_kind": "unknown",
-   "remote": false,
-   "url": "https://jobs.dana.com/job/Henderson-Assembler-Tier-II-KY-42420-9667/1411740400/",
-   "posted": null,
-   "baseline": false,
-   "system": "pagewatch",
-   "role_band": "stretch",
-   "req_id": null,
-   "canonical_url": "https://jobs.dana.com/job/henderson-assembler-tier-ii-ky-42420-9667/1411740400",
-   "first_seen": "2026-11-15",
-   "last_verified": "2026-11-15"
   },
   {
    "company_id": "321",
