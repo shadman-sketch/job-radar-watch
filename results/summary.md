@@ -1,48 +1,50 @@
-# Watchlist run 2026-12-04
+# Watchlist run 2026-12-05
 
-- Companies checked: 1289 of 1526 answered
-- Sources with listings extracted: 1289 · page loaded but no listings found: 166 · failed: 71
-- Duplicates removed across sources: 5
+- Companies checked: 1261 of 1526 answered
+- Sources with listings extracted: 1261 · page loaded but no listings found: 192 · failed: 73
+- Duplicates removed across sources: 4
 - Age window: 14 days (jobs with a verified older post date are kept in open_now.json only)
-- Jobs read: 68678
-- Jobs matching your roles (any location): 506
-- ...of those in DFW, remote US or Austin/Houston/San Antonio: 80
-- New matching jobs: 35
-- All open matching jobs at watched companies: 75 (see open_now.json)
+- Jobs read: 61666
+- Jobs matching your roles (any location): 384
+- ...of those in DFW, remote US or Austin/Houston/San Antonio: 74
+- New matching jobs: 38
+- All open matching jobs at watched companies: 70 (see open_now.json)
 
 | System | Companies | Listings extracted | Jobs seen |
 |---|---|---|---|
-| pagewatch | 336 | 226 | 3559 |
-| greenhouse | 315 | 315 | 21731 |
-| workday | 164 | 163 | 11121 |
-| ashby | 152 | 152 | 7981 |
-| workday+page | 119 | 75 | 694 |
-| lever | 77 | 77 | 3887 |
+| pagewatch | 336 | 225 | 3602 |
+| greenhouse | 315 | 315 | 21760 |
+| workday+page | 223 | 154 | 1385 |
+| ashby | 152 | 152 | 7992 |
+| lever | 77 | 77 | 3886 |
 | icims | 65 | 0 | 0 |
-| phenom | 61 | 61 | 140 |
-| smartrecruiters | 60 | 60 | 12056 |
-| jobvite | 43 | 43 | 719 |
-| oracle | 39 | 39 | 2345 |
-| workable | 27 | 27 | 489 |
-| eightfold+page | 18 | 17 | 255 |
-| ultipro | 11 | 11 | 191 |
-| phenom+page | 7 | 6 | 80 |
-| greenhouse+page | 7 | 2 | 90 |
+| phenom | 61 | 61 | 139 |
+| workday | 60 | 57 | 3890 |
+| smartrecruiters | 60 | 60 | 11982 |
+| jobvite | 43 | 43 | 712 |
+| oracle | 39 | 39 | 2338 |
+| workable | 27 | 27 | 490 |
+| eightfold+page | 18 | 17 | 260 |
+| ultipro | 12 | 12 | 283 |
+| phenom+page | 7 | 6 | 81 |
+| greenhouse+page | 7 | 2 | 87 |
 | ashby+page | 5 | 0 | 0 |
-| adp | 4 | 4 | 32 |
-| breezy | 3 | 3 | 26 |
-| ultipro+page | 2 | 2 | 551 |
+| breezy | 3 | 3 | 25 |
+| adp | 3 | 3 | 31 |
 | recruitee | 2 | 2 | 44 |
 | lever+page | 2 | 0 | 0 |
-| rippling | 2 | 2 | 800 |
+| rippling | 2 | 2 | 797 |
+| ultipro+page | 1 | 1 | 2 |
 | recruitee+page | 1 | 0 | 0 |
 | eightfold | 1 | 1 | 30 |
+| adp+page | 1 | 1 | 1 |
 | rippling+page | 1 | 0 | 0 |
 | breezy+page | 1 | 0 | 0 |
-| board | 1 | 1 | 1857 |
+| board | 1 | 1 | 1849 |
 
 ## Needs attention (priority 1-2, no listings extracted)
 
+- AT&T (workday+page): no_listings_found · last success: 2026-12-04
 - Allied Universal (icims): failed - blocked by bot check · last success: never
 - Bank of America (workday+page): no_listings_found · last success: 2026-11-05
 - Calance (pagewatch): no_listings_found · last success: never
@@ -54,10 +56,8 @@
 - JPS Health Network (pagewatch): no_listings_found · last success: never
 - Motion Recruitment (pagewatch): no_listings_found · last success: never
 - NTT DATA (icims): failed - blocked by bot check · last success: never
-- Rackspace Technology (workday+page): no_listings_found · last success: 2026-12-03
 - Stream Data Centers (pagewatch): failed - Error · last success: never
 - The Container Store (icims): failed - blocked by bot check · last success: never
-- Toyota North America (workday+page): no_listings_found · last success: 2026-12-03
 - American Airlines (pagewatch): no_listings_found · last success: never
 - Bell Textron (pagewatch): no_listings_found · last success: never
 - Cinemark Holdings (pagewatch): no_listings_found · last success: never
@@ -69,11 +69,11 @@
 - Fort Worth ISD (pagewatch): no_listings_found · last success: 2026-11-30
 - General Motors (pagewatch): no_listings_found · last success: never
 - Medical City Healthcare (HCA) (pagewatch): no_listings_found · last success: never
-- Primoris Services (workday+page): no_listings_found · last success: 2026-11-21
 - Range Resources (pagewatch): no_listings_found · last success: never
 - Southern Methodist University (pagewatch): no_listings_found · last success: 2026-11-26
 - Texas Christian University (pagewatch): no_listings_found · last success: never
 - TravelCenters of America (pagewatch): no_listings_found · last success: never
+- University of Texas at Arlington (pagewatch): no_listings_found · last success: 2026-12-04
 - University of Texas at Dallas (pagewatch): no_listings_found · last success: never
 
 ## New matches
@@ -89,7 +89,6 @@
 - **Executive IT Support Engineer** — Take-Two Interactive (Austin, Texas, United States) 2026-11-25 https://job-boards.greenhouse.io/taketwo/jobs/8355949
 - **Broadcast Systems Specialist Disney Entertainment Television Houston, Texas Dec. 02, 2026** — Lucas Films (Broadcast Systems Specialist Disney Entertainment Television Houston, Texas Dec. 02, 2026)  https://www.disneycareers.com/en/job/houston/broadcast-systems-specialist/391/104056081200
 - **Product Support Specialist** — Box (Austin, TX, United States) 2026-12-03 https://jobs.a16z.com/jobs/box/8439175--product-support-specialist
-- **System Specialist - Red Oak** — Vertiv Holdings (Red Oak, TX, United States) 2026-11-21 https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20289087
 - **IT Support Analyst** — Robert Half (IT Support Analyst)  https://www.roberthalf.com/us/en/job/bethesda-md/it-support-analyst/04510-0013539517-usen
 - **Service Desk Quality Reporting Analyst** — UT Southwestern Medical Center (Service Desk Quality Reporting Analyst)  https://jobs.utsouthwestern.edu/job/24238201/service-desk-quality-reporting-analyst/
 - **Business Analyst/ IT Specialist** — Autoliv (Business Analyst/ IT Specialist)  https://careerunitedstates.autoliv.com/jobs/8398876-business-analyst-it-specialist
@@ -98,12 +97,16 @@
 - **Cybersecurity Analyst** — Eastman Chemical (Cybersecurity Analyst)  https://jobs.eastman.com/job/Hyderabad-Cybersecurity-Analyst-500-008/1453699200/
 - **Construction Project Support Specialist** — Edison International (Construction Project Support Specialist)  https://www.edisoncareers.com/job/24282666/construction-project-support-specialist/
 - **Helpdesk Administrator II** — EnerSys (Helpdesk Administrator II)  https://jobs.enersys.com/job/Reading-Helpdesk-Administrator-II-PA-19605/1462709833/
+- **Technical Support Representative II** — EnerSys (Technical Support Representative II)  https://jobs.enersys.com/job/Bellingham-Technical-Support-Representative-II-WA-98226/1445743433/
+- **IT Help Desk** — Ensign Group (IT Help Desk)  https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d080d90be90180dd1b6d6300d7&id=8a78839fa2397dff01a2428863246aeb&source=&lang=en
 - **Technical Support Specialist** — Entergy (Technical Support Specialist)  https://jobs.entergy.com/job/Port-Arthur-Technical-Support-Specialist-Texa/1444965900/
 - **IT Specialist - (ServiceNow Discovery Administrator)** — Entergy (IT Specialist - (ServiceNow Discovery Administrator))  https://jobs.entergy.com/job/New-Orleans-IT-Specialist-%28ServiceNow-Discovery-Administrator%29-Loui/1454342800/
 - **Infrastructure & Technology Technical Support Specialist Professional QUEZON CITY, PH** — IBM (Infrastructure & Technology Technical Support Specialist Professional QUEZON CITY, PH)  https://careers.ibm.com/en_US/careers/JobDetail?jobId=146115&source=WEB_Search_NA
 - **Technical Support Representative II** — Jack Henry & Associates (Technical Support Representative II)  https://careers.jackhenry.com/job/united-states/technical-support-representative-ii/42859/103780841008
+- **Technical Support Representative - Jack Henry Deposit Escrow and Sweeps** — Jack Henry & Associates (Technical Support Representative - Jack Henry Deposit Escrow and Sweeps)  https://careers.jackhenry.com/job/monett/technical-support-representative-jack-henry-deposit-escrow-and-sweeps/42859/104189320640
+- **Technical Support Representative: ImageCenter Support** — Jack Henry & Associates (Technical Support Representative: ImageCenter Support)  https://careers.jackhenry.com/job/allen/technical-support-representative-imagecenter-support/42859/103418454192
+- **Site IT Support Analyst I** — Lear (Site IT Support Analyst I)  https://jobs.lear.com/job/San-Luis-Potosi-Site-IT-Support-Analyst-I-San-78395/1463630633/
 - **Quality Systems Technician (overnights)** — Leggett & Platt (Quality Systems Technician (overnights))  https://leggett.com/careers/search?posting=36762
-- **Computer User Support Specialist** — ManTech International (Computer User Support Specialist)  https://careers.mantech.com/en_US/careers/JobDetail/Computer-User-Support-Specialist/67219
 - **Staff Cyber Security Analyst** — ManTech International (Staff Cyber Security Analyst)  https://careers.mantech.com/en_US/careers/JobDetail/Staff-Cyber-Security-Analyst/67251
 - **Cybersecurity Analyst** — ManTech International (Cybersecurity Analyst)  https://careers.mantech.com/en_US/careers/JobDetail/Cybersecurity-Analyst/67306
 - **Hardware Support Engineer** — Mettler Toledo (Hardware Support Engineer)  https://careers.mt.com/en_US/careers/JobDetail/1/24005
