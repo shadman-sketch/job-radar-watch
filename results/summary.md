@@ -1,46 +1,45 @@
-# Watchlist run 2026-12-05
+# Watchlist run 2026-12-06
 
-- Companies checked: 1261 of 1526 answered
-- Sources with listings extracted: 1261 · page loaded but no listings found: 192 · failed: 73
+- Companies checked: 1234 of 1526 answered
+- Sources with listings extracted: 1234 · page loaded but no listings found: 218 · failed: 74
 - Duplicates removed across sources: 4
 - Age window: 14 days (jobs with a verified older post date are kept in open_now.json only)
-- Jobs read: 61666
-- Jobs matching your roles (any location): 384
-- ...of those in DFW, remote US or Austin/Houston/San Antonio: 74
+- Jobs read: 58564
+- Jobs matching your roles (any location): 357
+- ...of those in DFW, remote US or Austin/Houston/San Antonio: 76
 - New matching jobs: 38
-- All open matching jobs at watched companies: 70 (see open_now.json)
+- All open matching jobs at watched companies: 72 (see open_now.json)
 
 | System | Companies | Listings extracted | Jobs seen |
 |---|---|---|---|
-| pagewatch | 336 | 225 | 3602 |
+| pagewatch | 336 | 226 | 3594 |
 | greenhouse | 315 | 315 | 21760 |
-| workday+page | 223 | 154 | 1385 |
-| ashby | 152 | 152 | 7992 |
-| lever | 77 | 77 | 3886 |
+| workday+page | 267 | 170 | 1522 |
+| ashby | 152 | 152 | 7989 |
+| lever | 77 | 77 | 3887 |
 | icims | 65 | 0 | 0 |
-| phenom | 61 | 61 | 139 |
-| workday | 60 | 57 | 3890 |
-| smartrecruiters | 60 | 60 | 11982 |
-| jobvite | 43 | 43 | 712 |
-| oracle | 39 | 39 | 2338 |
-| workable | 27 | 27 | 490 |
-| eightfold+page | 18 | 17 | 260 |
+| phenom | 61 | 61 | 141 |
+| smartrecruiters | 60 | 60 | 11956 |
+| jobvite | 43 | 43 | 713 |
+| oracle | 39 | 39 | 2349 |
+| workable | 27 | 27 | 491 |
+| eightfold+page | 18 | 17 | 254 |
+| workday | 16 | 13 | 713 |
 | ultipro | 12 | 12 | 283 |
 | phenom+page | 7 | 6 | 81 |
 | greenhouse+page | 7 | 2 | 87 |
 | ashby+page | 5 | 0 | 0 |
+| adp | 4 | 4 | 31 |
 | breezy | 3 | 3 | 25 |
-| adp | 3 | 3 | 31 |
 | recruitee | 2 | 2 | 44 |
 | lever+page | 2 | 0 | 0 |
 | rippling | 2 | 2 | 797 |
 | ultipro+page | 1 | 1 | 2 |
 | recruitee+page | 1 | 0 | 0 |
 | eightfold | 1 | 1 | 30 |
-| adp+page | 1 | 1 | 1 |
 | rippling+page | 1 | 0 | 0 |
 | breezy+page | 1 | 0 | 0 |
-| board | 1 | 1 | 1849 |
+| board | 1 | 1 | 1815 |
 
 ## Needs attention (priority 1-2, no listings extracted)
 
@@ -73,7 +72,6 @@
 - Southern Methodist University (pagewatch): no_listings_found · last success: 2026-11-26
 - Texas Christian University (pagewatch): no_listings_found · last success: never
 - TravelCenters of America (pagewatch): no_listings_found · last success: never
-- University of Texas at Arlington (pagewatch): no_listings_found · last success: 2026-12-04
 - University of Texas at Dallas (pagewatch): no_listings_found · last success: never
 
 ## New matches
