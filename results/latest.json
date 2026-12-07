@@ -1,7 +1,7 @@
 {
- "run_at": "2026-12-06T17:16:01+00:00",
- "date": "2026-12-06",
- "count": 38,
+ "run_at": "2026-12-07T22:47:53+00:00",
+ "date": "2026-12-07",
+ "count": 40,
  "jobs": [
   {
    "company_id": "42",
@@ -62,6 +62,26 @@
    "canonical_url": "https://ejwl.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/26153519",
    "first_seen": "2026-11-24",
    "last_verified": "2026-11-24"
+  },
+  {
+   "company_id": "1492",
+   "company": "World Relief",
+   "board": null,
+   "priority": "4",
+   "sector": "Technology / media / other",
+   "title": "English Language Support Specialist- 2025961",
+   "location": "Fort Worth, TX",
+   "location_kind": "dfw",
+   "remote": false,
+   "url": "https://jobs.lever.co/wr/6e8c70a2-06fe-426e-8b51-fe6f7dcecc2b",
+   "posted": "2026-12-07",
+   "baseline": false,
+   "system": "lever",
+   "role_band": "adjacent",
+   "req_id": "6E8C70A2-06FE-426E-8B51-FE6F7DCECC2B",
+   "canonical_url": "https://jobs.lever.co/wr/6e8c70a2-06fe-426e-8b51-fe6f7dcecc2b",
+   "first_seen": "2026-12-07",
+   "last_verified": "2026-12-07"
   },
   {
    "company_id": "161",
@@ -562,6 +582,26 @@
    "canonical_url": "https://jobs.lear.com/job/san-luis-potosi-site-it-support-analyst-i-san-78395/1463630633",
    "first_seen": "2026-12-05",
    "last_verified": "2026-12-05"
+  },
+  {
+   "company_id": "550",
+   "company": "Lear",
+   "board": null,
+   "priority": "3",
+   "sector": "Motor Vehicles & Parts",
+   "title": "Site IT Support Analyst",
+   "location": "Site IT Support Analyst",
+   "location_kind": "unknown",
+   "remote": false,
+   "url": "https://jobs.lear.com/job/Detroit-Site-IT-Support-Analyst-MI-48234/1463960133/",
+   "posted": null,
+   "baseline": false,
+   "system": "pagewatch",
+   "role_band": "core",
+   "req_id": null,
+   "canonical_url": "https://jobs.lear.com/job/detroit-site-it-support-analyst-mi-48234/1463960133",
+   "first_seen": "2026-12-07",
+   "last_verified": "2026-12-07"
   },
   {
    "company_id": "551",

@@ -1,45 +1,45 @@
-# Watchlist run 2026-12-06
+# Watchlist run 2026-12-07
 
-- Companies checked: 1234 of 1526 answered
-- Sources with listings extracted: 1234 · page loaded but no listings found: 218 · failed: 74
-- Duplicates removed across sources: 4
+- Companies checked: 1250 of 1526 answered
+- Sources with listings extracted: 1250 · page loaded but no listings found: 199 · failed: 77
+- Duplicates removed across sources: 3
 - Age window: 14 days (jobs with a verified older post date are kept in open_now.json only)
-- Jobs read: 58564
-- Jobs matching your roles (any location): 357
-- ...of those in DFW, remote US or Austin/Houston/San Antonio: 76
-- New matching jobs: 38
-- All open matching jobs at watched companies: 72 (see open_now.json)
+- Jobs read: 61598
+- Jobs matching your roles (any location): 394
+- ...of those in DFW, remote US or Austin/Houston/San Antonio: 71
+- New matching jobs: 40
+- All open matching jobs at watched companies: 68 (see open_now.json)
 
 | System | Companies | Listings extracted | Jobs seen |
 |---|---|---|---|
-| pagewatch | 336 | 226 | 3594 |
-| greenhouse | 315 | 315 | 21760 |
-| workday+page | 267 | 170 | 1522 |
-| ashby | 152 | 152 | 7989 |
-| lever | 77 | 77 | 3887 |
-| icims | 65 | 0 | 0 |
-| phenom | 61 | 61 | 141 |
-| smartrecruiters | 60 | 60 | 11956 |
-| jobvite | 43 | 43 | 713 |
-| oracle | 39 | 39 | 2349 |
-| workable | 27 | 27 | 491 |
-| eightfold+page | 18 | 17 | 254 |
-| workday | 16 | 13 | 713 |
-| ultipro | 12 | 12 | 283 |
+| pagewatch | 335 | 223 | 3478 |
+| greenhouse | 314 | 314 | 21624 |
+| workday+page | 230 | 151 | 1456 |
+| ashby | 152 | 152 | 7935 |
+| lever | 77 | 77 | 3866 |
+| icims | 66 | 0 | 0 |
+| phenom | 61 | 61 | 142 |
+| smartrecruiters | 60 | 60 | 12040 |
+| workday | 53 | 51 | 3597 |
+| jobvite | 43 | 43 | 705 |
+| oracle | 39 | 39 | 2394 |
+| workable | 27 | 27 | 488 |
+| eightfold+page | 18 | 17 | 260 |
+| ultipro | 11 | 11 | 194 |
+| greenhouse+page | 8 | 3 | 90 |
 | phenom+page | 7 | 6 | 81 |
-| greenhouse+page | 7 | 2 | 87 |
 | ashby+page | 5 | 0 | 0 |
 | adp | 4 | 4 | 31 |
 | breezy | 3 | 3 | 25 |
-| recruitee | 2 | 2 | 44 |
+| ultipro+page | 2 | 2 | 547 |
+| recruitee | 2 | 2 | 43 |
 | lever+page | 2 | 0 | 0 |
-| rippling | 2 | 2 | 797 |
-| ultipro+page | 1 | 1 | 2 |
+| rippling | 2 | 2 | 795 |
 | recruitee+page | 1 | 0 | 0 |
 | eightfold | 1 | 1 | 30 |
 | rippling+page | 1 | 0 | 0 |
 | breezy+page | 1 | 0 | 0 |
-| board | 1 | 1 | 1815 |
+| board | 1 | 1 | 1777 |
 
 ## Needs attention (priority 1-2, no listings extracted)
 
@@ -79,6 +79,7 @@
 - **Measurement Field Support Specialist (Associate Level)** — Oncor (Dallas, TX) 2026-12-03 https://recruiting2.ultipro.com/ONC1003OEDC/JobBoard/de43ded3-2d19-4562-a2bc-bc2c9b595f44/OpportunityDetail?opportunityId=1d055640-2ee9-4378-9812-49e2185b0d19
 - **Tier 2 Product Engineer - Supply Chain** — Toyota North America (Plano, Texas) 2026-11-23 https://toyota.wd503.myworkdayjobs.com/TMNA/job/Plano-Texas/Tier-2-Product-Engineer---Supply-Chain_10340797
 - **Property Systems Technician** — Marriott International (Grapevine, TX, United States) 2026-11-24 https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26153519
+- **English Language Support Specialist- 2025961** — World Relief (Fort Worth, TX) 2026-12-07 https://jobs.lever.co/wr/6e8c70a2-06fe-426e-8b51-fe6f7dcecc2b
 - **IT Operations Specialist** — Alpaca (Remote - North America) 2026-12-02 https://job-boards.greenhouse.io/alpaca/jobs/6278488004
 - **IT Network Technical Planning and Engineering Specialist** — Ford Motor (United States) 2026-11-25 https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73960
 - **Support Specialist** — Rula (Remote - United States) 2026-11-23 https://jobs.ashbyhq.com/rula/fd0dcca0-3a11-4152-b8ca-e1774b47276c
@@ -104,6 +105,7 @@
 - **Technical Support Representative - Jack Henry Deposit Escrow and Sweeps** — Jack Henry & Associates (Technical Support Representative - Jack Henry Deposit Escrow and Sweeps)  https://careers.jackhenry.com/job/monett/technical-support-representative-jack-henry-deposit-escrow-and-sweeps/42859/104189320640
 - **Technical Support Representative: ImageCenter Support** — Jack Henry & Associates (Technical Support Representative: ImageCenter Support)  https://careers.jackhenry.com/job/allen/technical-support-representative-imagecenter-support/42859/103418454192
 - **Site IT Support Analyst I** — Lear (Site IT Support Analyst I)  https://jobs.lear.com/job/San-Luis-Potosi-Site-IT-Support-Analyst-I-San-78395/1463630633/
+- **Site IT Support Analyst** — Lear (Site IT Support Analyst)  https://jobs.lear.com/job/Detroit-Site-IT-Support-Analyst-MI-48234/1463960133/
 - **Quality Systems Technician (overnights)** — Leggett & Platt (Quality Systems Technician (overnights))  https://leggett.com/careers/search?posting=36762
 - **Staff Cyber Security Analyst** — ManTech International (Staff Cyber Security Analyst)  https://careers.mantech.com/en_US/careers/JobDetail/Staff-Cyber-Security-Analyst/67251
 - **Cybersecurity Analyst** — ManTech International (Cybersecurity Analyst)  https://careers.mantech.com/en_US/careers/JobDetail/Cybersecurity-Analyst/67306
