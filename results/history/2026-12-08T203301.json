@@ -1,0 +1,47 @@
+{
+ "run_at": "2026-12-08T20:33:01+00:00",
+ "date": "2026-12-08",
+ "count": 2,
+ "jobs": [
+  {
+   "company_id": "671",
+   "company": "OneMain Holdings",
+   "board": null,
+   "priority": "3",
+   "sector": "Financials",
+   "title": "Operations Support Specialist",
+   "location": "Operations Support Specialist",
+   "location_kind": "unknown",
+   "remote": false,
+   "url": "https://jobs.onemainfinancial.com/job/fort-mill/operations-support-specialist/21631/104353017904",
+   "posted": null,
+   "baseline": false,
+   "system": "workday+page",
+   "role_band": "adjacent",
+   "req_id": null,
+   "canonical_url": "https://jobs.onemainfinancial.com/job/fort-mill/operations-support-specialist/21631/104353017904",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08"
+  },
+  {
+   "company_id": "812",
+   "company": "State Street",
+   "board": null,
+   "priority": "3",
+   "sector": "Financials",
+   "title": "Front-Office Software Trading Support Specialist - AVP - Charles River Development",
+   "location": "Front-Office Software Trading Support Specialist - AVP - Charles River Development",
+   "location_kind": "unknown",
+   "remote": false,
+   "url": "https://careers.statestreet.com/global/en/job/R-799032/Front-Office-Software-Trading-Support-Specialist-AVP-Charles-River-Development",
+   "posted": null,
+   "baseline": false,
+   "system": "workday+page",
+   "role_band": "adjacent",
+   "req_id": "R-799032",
+   "canonical_url": "https://careers.statestreet.com/global/en/job/r-799032/front-office-software-trading-support-specialist-avp-charles-river-development",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08"
+  }
+ ]
+}

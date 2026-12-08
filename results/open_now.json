@@ -1,24 +1,7 @@
 {
- "date": "2026-12-07",
- "count": 68,
+ "date": "2026-12-08",
+ "count": 71,
  "jobs": [
-  {
-   "company": "Frost Bank",
-   "board": null,
-   "priority": "1",
-   "title": "Commercial Real Estate Support Specialist",
-   "role_band": "adjacent",
-   "location": "Dallas, TX - Uptown",
-   "location_kind": "dfw",
-   "url": "https://frostbank.wd5.myworkdayjobs.com/external/job/Dallas-TX---Uptown/Commercial-Real-Estate-Support-Specialist_R261180",
-   "canonical_url": "https://frostbank.wd5.myworkdayjobs.com/external/job/dallas-tx---uptown/commercial-real-estate-support-specialist_r261180",
-   "req_id": "R261180",
-   "posted": "2026-11-30",
-   "posted_source": "workday",
-   "first_seen": "2026-10-19",
-   "last_verified": "2026-12-07",
-   "system": "workday"
-  },
   {
    "company": "GM Financial",
    "board": null,
@@ -33,7 +16,7 @@
    "posted": "2026-09-16",
    "posted_source": "oracle",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "oracle"
   },
   {
@@ -50,7 +33,7 @@
    "posted": "2026-11-17",
    "posted_source": "oracle",
    "first_seen": "2026-11-18",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "oracle"
   },
   {
@@ -67,7 +50,7 @@
    "posted": "2026-11-12",
    "posted_source": "breezy",
    "first_seen": "2026-11-12",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "breezy"
   },
   {
@@ -84,7 +67,7 @@
    "posted": "2026-12-03",
    "posted_source": "ultipro",
    "first_seen": "2026-12-04",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "ultipro"
   },
   {
@@ -101,7 +84,7 @@
    "posted": "2026-12-07",
    "posted_source": "oracle",
    "first_seen": "2026-10-22",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "oracle"
   },
   {
@@ -118,7 +101,7 @@
    "posted": "2026-11-24",
    "posted_source": "oracle",
    "first_seen": "2026-11-24",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "oracle"
   },
   {
@@ -135,7 +118,7 @@
    "posted": "2026-10-09",
    "posted_source": "smartrecruiters",
    "first_seen": "2026-10-26",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "smartrecruiters"
   },
   {
@@ -152,7 +135,7 @@
    "posted": "2026-09-23",
    "posted_source": "lever",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "lever"
   },
   {
@@ -169,7 +152,7 @@
    "posted": "2026-09-14",
    "posted_source": "ashby",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "ashby"
   },
   {
@@ -186,7 +169,7 @@
    "posted": "2026-12-07",
    "posted_source": "lever",
    "first_seen": "2026-12-07",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "lever"
   },
   {
@@ -203,8 +186,25 @@
    "posted": "2026-07-07",
    "posted_source": "greenhouse",
    "first_seen": "2026-12-04",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "greenhouse"
+  },
+  {
+   "company": "Patterson",
+   "board": null,
+   "priority": "3",
+   "title": "Support Specialist - Tier 1 (Remote)",
+   "role_band": "adjacent",
+   "location": "12 Locations",
+   "location_kind": "remote",
+   "url": "https://pattersoncompanies.wd501.myworkdayjobs.com/PDCO/job/IL---Effingham---PTC/Support-Specialist---Tier-1--Remote-_R109821-1",
+   "canonical_url": "https://pattersoncompanies.wd501.myworkdayjobs.com/pdco/job/il---effingham---ptc/support-specialist---tier-1--remote-_r109821-1",
+   "req_id": "R109821",
+   "posted": "2026-11-16",
+   "posted_source": "workday",
+   "first_seen": "2026-11-22",
+   "last_verified": "2026-12-08",
+   "system": "workday"
   },
   {
    "company": "Rula",
@@ -220,7 +220,7 @@
    "posted": "2026-11-23",
    "posted_source": "ashby",
    "first_seen": "2026-11-24",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "ashby"
   },
   {
@@ -237,7 +237,7 @@
    "posted": "2026-07-15",
    "posted_source": "ashby",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "ashby"
   },
   {
@@ -254,7 +254,7 @@
    "posted": "2026-10-23",
    "posted_source": "ashby",
    "first_seen": "2026-10-24",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "ashby"
   },
   {
@@ -271,7 +271,7 @@
    "posted": "2026-12-01",
    "posted_source": "ashby",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "ashby"
   },
   {
@@ -288,7 +288,7 @@
    "posted": "2026-05-18",
    "posted_source": "lever",
    "first_seen": "2026-10-27",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "lever"
   },
   {
@@ -305,7 +305,7 @@
    "posted": "2026-05-28",
    "posted_source": "ashby",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "ashby"
   },
   {
@@ -322,7 +322,7 @@
    "posted": "2026-11-03",
    "posted_source": "ashby",
    "first_seen": "2026-11-05",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "ashby"
   },
   {
@@ -339,7 +339,7 @@
    "posted": "2026-11-10",
    "posted_source": "ashby",
    "first_seen": "2026-11-12",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "ashby"
   },
   {
@@ -356,7 +356,7 @@
    "posted": "2023-05-07",
    "posted_source": "smartrecruiters",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "smartrecruiters"
   },
   {
@@ -373,7 +373,7 @@
    "posted": "2023-05-07",
    "posted_source": "smartrecruiters",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "smartrecruiters"
   },
   {
@@ -390,7 +390,7 @@
    "posted": "2023-05-07",
    "posted_source": "smartrecruiters",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "smartrecruiters"
   },
   {
@@ -407,7 +407,7 @@
    "posted": "2023-05-07",
    "posted_source": "smartrecruiters",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "smartrecruiters"
   },
   {
@@ -424,7 +424,7 @@
    "posted": "2026-11-09",
    "posted_source": "greenhouse",
    "first_seen": "2026-11-10",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "greenhouse"
   },
   {
@@ -441,7 +441,7 @@
    "posted": "2026-11-09",
    "posted_source": "greenhouse",
    "first_seen": "2026-11-10",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "greenhouse"
   },
   {
@@ -458,7 +458,7 @@
    "posted": null,
    "posted_source": "rippling",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "rippling"
   },
   {
@@ -475,7 +475,7 @@
    "posted": "2026-11-11",
    "posted_source": "smartrecruiters",
    "first_seen": "2026-11-12",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "smartrecruiters"
   },
   {
@@ -489,28 +489,28 @@
    "url": "https://jobs.a16z.com/jobs/nash/48e32fea-837b-4c7c-8246-c347543d1861--technical-support-specialist-us-east-coast",
    "canonical_url": "https://jobs.a16z.com/jobs/nash/48e32fea-837b-4c7c-8246-c347543d1861--technical-support-specialist-us-east-coast",
    "req_id": "48E32FEA-837B-4C7C-8246-C347543D1861",
-   "posted": "2026-10-08",
+   "posted": "2026-10-09",
    "posted_source": "board",
    "first_seen": "2026-10-21",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "board"
   },
   {
-   "company": "Frost Bank",
-   "board": null,
-   "priority": "1",
-   "title": "Imaging Specialist",
+   "company": "Vesta",
+   "board": "a16z portfolio jobs",
+   "priority": "B",
+   "title": "Support Specialist",
    "role_band": "adjacent",
-   "location": "San Antonio, TX - One Frost",
-   "location_kind": "tx_metro",
-   "url": "https://frostbank.wd5.myworkdayjobs.com/external/job/San-Antonio-TX---One-Frost/Imaging-Specialist_R262075",
-   "canonical_url": "https://frostbank.wd5.myworkdayjobs.com/external/job/san-antonio-tx---one-frost/imaging-specialist_r262075",
-   "req_id": "R262075",
-   "posted": "2026-12-02",
-   "posted_source": "workday",
-   "first_seen": "2026-10-24",
-   "last_verified": "2026-12-07",
-   "system": "workday"
+   "location": "Remote, United States",
+   "location_kind": "remote",
+   "url": "https://jobs.a16z.com/jobs/vesta/d07afa3f-9648-41c5-a6ee-d236cce9c012--support-specialist",
+   "canonical_url": "https://jobs.a16z.com/jobs/vesta/d07afa3f-9648-41c5-a6ee-d236cce9c012--support-specialist",
+   "req_id": "D07AFA3F-9648-41C5-A6EE-D236CCE9C012",
+   "posted": "2026-10-09",
+   "posted_source": "board",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08",
+   "system": "board"
   },
   {
    "company": "Netsync",
@@ -526,7 +526,7 @@
    "posted": "2026-04-03",
    "posted_source": "breezy",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "breezy"
   },
   {
@@ -543,7 +543,7 @@
    "posted": "2026-05-19",
    "posted_source": "breezy",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "breezy"
   },
   {
@@ -560,25 +560,8 @@
    "posted": "2026-08-24",
    "posted_source": "breezy",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "breezy"
-  },
-  {
-   "company": "Natera",
-   "board": null,
-   "priority": "2",
-   "title": "IT Helpdesk Specialist 2",
-   "role_band": "core",
-   "location": "Austin, TX",
-   "location_kind": "tx_metro",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6266803004",
-   "canonical_url": "https://job-boards.greenhouse.io/natera/jobs/6266803004",
-   "req_id": "6266803004",
-   "posted": "2026-11-19",
-   "posted_source": "greenhouse",
-   "first_seen": "2026-12-04",
-   "last_verified": "2026-12-07",
-   "system": "greenhouse"
   },
   {
    "company": "Saronic",
@@ -594,7 +577,7 @@
    "posted": "2026-09-09",
    "posted_source": "ashby",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "ashby"
   },
   {
@@ -611,7 +594,7 @@
    "posted": "2026-11-17",
    "posted_source": "ashby",
    "first_seen": "2026-11-18",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "ashby"
   },
   {
@@ -628,7 +611,7 @@
    "posted": "2026-11-09",
    "posted_source": "ashby",
    "first_seen": "2026-11-10",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "ashby"
   },
   {
@@ -645,7 +628,7 @@
    "posted": "2026-08-03",
    "posted_source": "oracle",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "oracle"
   },
   {
@@ -662,7 +645,7 @@
    "posted": "2026-11-25",
    "posted_source": "greenhouse",
    "first_seen": "2026-11-25",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "greenhouse"
   },
   {
@@ -679,7 +662,7 @@
    "posted": "2026-08-25",
    "posted_source": "ashby",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "ashby"
   },
   {
@@ -696,7 +679,7 @@
    "posted": "2026-11-19",
    "posted_source": "ashby",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "ashby"
   },
   {
@@ -713,7 +696,7 @@
    "posted": "2026-11-05",
    "posted_source": "ashby",
    "first_seen": "2026-11-06",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "ashby"
   },
   {
@@ -730,7 +713,7 @@
    "posted": "2026-11-03",
    "posted_source": "ashby",
    "first_seen": "2026-11-05",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "ashby"
   },
   {
@@ -747,7 +730,7 @@
    "posted": "2026-10-29",
    "posted_source": "ashby",
    "first_seen": "2026-10-30",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "ashby"
   },
   {
@@ -764,7 +747,7 @@
    "posted": "2023-05-07",
    "posted_source": "smartrecruiters",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "smartrecruiters"
   },
   {
@@ -778,10 +761,10 @@
    "url": "https://jobs.a16z.com/jobs/base-power-company/070fee5a-4235-4588-9751-33f3664f9655--industrial-it-support-specialist",
    "canonical_url": "https://jobs.a16z.com/jobs/base-power-company/070fee5a-4235-4588-9751-33f3664f9655--industrial-it-support-specialist",
    "req_id": "070FEE5A-4235-4588-9751-33F3664F9655",
-   "posted": "2026-11-07",
+   "posted": "2026-11-08",
    "posted_source": "board",
    "first_seen": "2026-11-05",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "board"
   },
   {
@@ -795,10 +778,10 @@
    "url": "https://jobs.a16z.com/jobs/base-power-company/c6228333-5f84-4363-9a3a-fd1dfb8ad1a2--hardware-technical-program-management-intern",
    "canonical_url": "https://jobs.a16z.com/jobs/base-power-company/c6228333-5f84-4363-9a3a-fd1dfb8ad1a2--hardware-technical-program-management-intern",
    "req_id": "C6228333-5F84-4363-9A3A-FD1DFB8AD1A2",
-   "posted": "2026-09-08",
+   "posted": "2026-09-09",
    "posted_source": "board",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "board"
   },
   {
@@ -812,10 +795,10 @@
    "url": "https://jobs.a16z.com/jobs/base-power-company/a9eeb03c-a1c7-4098-95d9-b8bdf8354fdf--test-systems-technician",
    "canonical_url": "https://jobs.a16z.com/jobs/base-power-company/a9eeb03c-a1c7-4098-95d9-b8bdf8354fdf--test-systems-technician",
    "req_id": "A9EEB03C-A1C7-4098-95D9-B8BDF8354FDF",
-   "posted": "2026-11-07",
+   "posted": "2026-11-08",
    "posted_source": "board",
    "first_seen": "2026-11-06",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "board"
   },
   {
@@ -829,10 +812,10 @@
    "url": "https://jobs.a16z.com/jobs/saronic-technologies/62636523-c7da-4076-aee4-bc7c0d8685d0--it-technician-austin",
    "canonical_url": "https://jobs.a16z.com/jobs/saronic-technologies/62636523-c7da-4076-aee4-bc7c0d8685d0--it-technician-austin",
    "req_id": "62636523-C7DA-4076-AEE4-BC7C0D8685D0",
-   "posted": "2026-11-07",
+   "posted": "2026-11-08",
    "posted_source": "board",
    "first_seen": "2026-11-10",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "board"
   },
   {
@@ -849,7 +832,7 @@
    "posted": "2026-11-17",
    "posted_source": "board",
    "first_seen": "2026-11-18",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "board"
   },
   {
@@ -866,7 +849,7 @@
    "posted": "2026-06-08",
    "posted_source": "greenhouse",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "greenhouse"
   },
   {
@@ -880,11 +863,28 @@
    "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/Cyber-Security-Analyst_JR100681",
    "canonical_url": "https://prim.wd108.myworkdayjobs.com/primoris/job/texas/cyber-security-analyst_jr100681",
    "req_id": null,
-   "posted": "2026-11-07",
+   "posted": "2026-11-08",
    "posted_source": "workday",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "workday"
+  },
+  {
+   "company": "Rackspace Technology",
+   "board": null,
+   "priority": "1",
+   "title": "Support Technician I - UKSS",
+   "role_band": "adjacent",
+   "location": "Support Technician I - UKSS",
+   "location_kind": "unknown",
+   "url": "https://rackspace.wd1.myworkdayjobs.com/en-US/External/job/UK-Cardiff/Support-Technician-I---UKSS_R-24202",
+   "canonical_url": "https://rackspace.wd1.myworkdayjobs.com/en-us/external/job/uk-cardiff/support-technician-i---ukss_r-24202",
+   "req_id": "R-24202",
+   "posted": null,
+   "posted_source": null,
+   "first_seen": "2026-11-26",
+   "last_verified": "2026-12-08",
+   "system": "workday+page"
   },
   {
    "company": "AAR",
@@ -900,7 +900,24 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-10-26",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
+   "system": "pagewatch"
+  },
+  {
+   "company": "AptarGroup",
+   "board": null,
+   "priority": "3",
+   "title": "IS Professional, ITSM ServiceNow Administration",
+   "role_band": "adjacent",
+   "location": "IS Professional, ITSM ServiceNow Administration",
+   "location_kind": "unknown",
+   "url": "https://jobs.aptar.com/job/El-Marques-Queretaro-IS-Professional%2C-ITSM-ServiceNow-Administration-Quer-76246/1438134733/",
+   "canonical_url": "https://jobs.aptar.com/job/el-marques-queretaro-is-professional%2c-itsm-servicenow-administration-quer-76246/1438134733",
+   "req_id": null,
+   "posted": null,
+   "posted_source": null,
+   "first_seen": "2026-10-26",
+   "last_verified": "2026-12-08",
    "system": "pagewatch"
   },
   {
@@ -917,7 +934,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-10-26",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "pagewatch"
   },
   {
@@ -934,25 +951,8 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-12-04",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "pagewatch"
-  },
-  {
-   "company": "Boeing",
-   "board": null,
-   "priority": "3",
-   "title": "Mid-Level Operations Support Specialist",
-   "role_band": "adjacent",
-   "location": "Mid-Level Operations Support Specialist",
-   "location_kind": "unknown",
-   "url": "https://jobs.boeing.com/job/wichita/mid-level-operations-support-specialist/185/103162541216",
-   "canonical_url": "https://jobs.boeing.com/job/wichita/mid-level-operations-support-specialist/185/103162541216",
-   "req_id": null,
-   "posted": null,
-   "posted_source": null,
-   "first_seen": "2026-12-07",
-   "last_verified": "2026-12-07",
-   "system": "workday+page"
   },
   {
    "company": "CenterPoint Energy",
@@ -968,7 +968,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-11-30",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "pagewatch"
   },
   {
@@ -985,7 +985,24 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-11-20",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
+   "system": "pagewatch"
+  },
+  {
+   "company": "Dana",
+   "board": null,
+   "priority": "3",
+   "title": "Maintenance Tech Tier II",
+   "role_band": "stretch",
+   "location": "Maintenance Tech Tier II",
+   "location_kind": "unknown",
+   "url": "https://jobs.dana.com/job/Louisville-Maintenance-Tech-Tier-II-KY-40245-1900/1060829100/",
+   "canonical_url": "https://jobs.dana.com/job/louisville-maintenance-tech-tier-ii-ky-40245-1900/1060829100",
+   "req_id": null,
+   "posted": null,
+   "posted_source": null,
+   "first_seen": "2026-11-09",
+   "last_verified": "2026-12-08",
    "system": "pagewatch"
   },
   {
@@ -1002,7 +1019,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-10-26",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "pagewatch"
   },
   {
@@ -1019,7 +1036,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-11-18",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "pagewatch"
   },
   {
@@ -1036,7 +1053,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "pagewatch"
   },
   {
@@ -1053,7 +1070,24 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-10-26",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
+   "system": "pagewatch"
+  },
+  {
+   "company": "Lear",
+   "board": null,
+   "priority": "3",
+   "title": "Site IT Support Analyst I",
+   "role_band": "core",
+   "location": "Site IT Support Analyst I",
+   "location_kind": "unknown",
+   "url": "https://jobs.lear.com/job/Auburn-Hills-Site-IT-Support-Analyst-I-MI-48326/1455696733/",
+   "canonical_url": "https://jobs.lear.com/job/auburn-hills-site-it-support-analyst-i-mi-48326/1455696733",
+   "req_id": null,
+   "posted": null,
+   "posted_source": null,
+   "first_seen": "2026-11-10",
+   "last_verified": "2026-12-08",
    "system": "pagewatch"
   },
   {
@@ -1070,7 +1104,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-12-07",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "pagewatch"
   },
   {
@@ -1087,8 +1121,59 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-11-07",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "pagewatch"
+  },
+  {
+   "company": "OneMain Holdings",
+   "board": null,
+   "priority": "3",
+   "title": "Operations Support Specialist",
+   "role_band": "adjacent",
+   "location": "Operations Support Specialist",
+   "location_kind": "unknown",
+   "url": "https://jobs.onemainfinancial.com/job/fort-mill/operations-support-specialist/21631/104353017904",
+   "canonical_url": "https://jobs.onemainfinancial.com/job/fort-mill/operations-support-specialist/21631/104353017904",
+   "req_id": null,
+   "posted": null,
+   "posted_source": null,
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08",
+   "system": "workday+page"
+  },
+  {
+   "company": "State Street",
+   "board": null,
+   "priority": "3",
+   "title": "Front-Office Software Trading Support Specialist - AVP - Charles River Development",
+   "role_band": "adjacent",
+   "location": "Front-Office Software Trading Support Specialist - AVP - Charles River Development",
+   "location_kind": "unknown",
+   "url": "https://careers.statestreet.com/global/en/job/R-799032/Front-Office-Software-Trading-Support-Specialist-AVP-Charles-River-Development",
+   "canonical_url": "https://careers.statestreet.com/global/en/job/r-799032/front-office-software-trading-support-specialist-avp-charles-river-development",
+   "req_id": "R-799032",
+   "posted": null,
+   "posted_source": null,
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08",
+   "system": "workday+page"
+  },
+  {
+   "company": "TransUnion",
+   "board": null,
+   "priority": "3",
+   "title": "EUC Onsite Support Engineer",
+   "role_band": "stretch",
+   "location": "EUC Onsite Support Engineer",
+   "location_kind": "unknown",
+   "url": "https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Mumbai---INDAS/EUC-Onsite-Support-Engineer_19043202",
+   "canonical_url": "https://transunion.wd5.myworkdayjobs.com/en-us/transunion/job/mumbai---indas/euc-onsite-support-engineer_19043202",
+   "req_id": null,
+   "posted": null,
+   "posted_source": null,
+   "first_seen": "2026-11-24",
+   "last_verified": "2026-12-08",
+   "system": "workday+page"
   },
   {
    "company": "WEC Energy Group",
@@ -1104,7 +1189,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "pagewatch"
   },
   {
@@ -1121,41 +1206,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-10-28",
-   "last_verified": "2026-12-07",
-   "system": "pagewatch"
-  },
-  {
-   "company": "WEC Energy Group",
-   "board": null,
-   "priority": "3",
-   "title": "IT Cybersecurity Analyst - Data Security Engineer",
-   "role_band": "stretch",
-   "location": "IT Cybersecurity Analyst - Data Security Engineer",
-   "location_kind": "unknown",
-   "url": "https://careers.wecenergygroup.com/job/Milwaukee-IT-Cybersecurity-Analyst-Data-Security-Engineer-WI-53203/1421548900/",
-   "canonical_url": "https://careers.wecenergygroup.com/job/milwaukee-it-cybersecurity-analyst-data-security-engineer-wi-53203/1421548900",
-   "req_id": null,
-   "posted": null,
-   "posted_source": null,
-   "first_seen": "2026-11-03",
-   "last_verified": "2026-12-07",
-   "system": "pagewatch"
-  },
-  {
-   "company": "WEC Energy Group",
-   "board": null,
-   "priority": "3",
-   "title": "IT Cybersecurity Analyst - Cloud Security Engineer",
-   "role_band": "stretch",
-   "location": "IT Cybersecurity Analyst - Cloud Security Engineer",
-   "location_kind": "unknown",
-   "url": "https://careers.wecenergygroup.com/job/Milwaukee-IT-Cybersecurity-Analyst-Cloud-Security-Engineer-WI-53203/1421959900/",
-   "canonical_url": "https://careers.wecenergygroup.com/job/milwaukee-it-cybersecurity-analyst-cloud-security-engineer-wi-53203/1421959900",
-   "req_id": null,
-   "posted": null,
-   "posted_source": null,
-   "first_seen": "2026-11-03",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-08",
    "system": "pagewatch"
   }
  ]
