@@ -1,45 +1,45 @@
-# Watchlist run 2026-12-12
+# Watchlist run 2026-12-13
 
-- Companies checked: 1231 of 1526 answered
-- Sources with listings extracted: 1231 · page loaded but no listings found: 219 · failed: 76
+- Companies checked: 1236 of 1526 answered
+- Sources with listings extracted: 1236 · page loaded but no listings found: 213 · failed: 77
 - Duplicates removed across sources: 3
 - Age window: 14 days (jobs with a verified older post date are kept in open_now.json only)
-- Jobs read: 59780
-- Jobs matching your roles (any location): 381
-- ...of those in DFW, remote US or Austin/Houston/San Antonio: 77
-- New matching jobs: 45
-- All open matching jobs at watched companies: 74 (see open_now.json)
+- Jobs read: 58520
+- Jobs matching your roles (any location): 372
+- ...of those in DFW, remote US or Austin/Houston/San Antonio: 80
+- New matching jobs: 46
+- All open matching jobs at watched companies: 77 (see open_now.json)
 
 | System | Companies | Listings extracted | Jobs seen |
 |---|---|---|---|
-| pagewatch | 333 | 223 | 3461 |
-| greenhouse | 313 | 313 | 21552 |
-| workday+page | 247 | 149 | 1276 |
-| ashby | 152 | 152 | 7924 |
-| lever | 77 | 77 | 3845 |
+| pagewatch | 333 | 223 | 3427 |
+| greenhouse | 313 | 313 | 21543 |
+| workday+page | 266 | 174 | 1557 |
+| ashby | 152 | 152 | 7926 |
+| lever | 77 | 77 | 3846 |
 | icims | 66 | 0 | 0 |
-| phenom | 61 | 61 | 141 |
-| smartrecruiters | 60 | 60 | 12141 |
-| jobvite | 43 | 43 | 697 |
-| oracle | 39 | 39 | 2378 |
-| workday | 38 | 35 | 2341 |
-| workable | 27 | 27 | 487 |
-| eightfold+page | 18 | 17 | 249 |
+| phenom | 61 | 61 | 136 |
+| smartrecruiters | 60 | 60 | 12129 |
+| jobvite | 43 | 43 | 696 |
+| oracle | 39 | 39 | 2372 |
+| workable | 27 | 27 | 490 |
+| workday | 19 | 15 | 864 |
+| eightfold+page | 18 | 17 | 262 |
 | ultipro | 12 | 12 | 305 |
 | greenhouse+page | 9 | 3 | 82 |
-| phenom+page | 7 | 6 | 80 |
+| phenom+page | 7 | 6 | 81 |
 | ashby+page | 5 | 0 | 0 |
 | adp | 4 | 4 | 29 |
-| breezy | 3 | 3 | 27 |
+| breezy | 3 | 3 | 29 |
 | recruitee | 2 | 2 | 42 |
 | lever+page | 2 | 0 | 0 |
-| rippling | 2 | 2 | 850 |
+| rippling | 2 | 2 | 851 |
 | ultipro+page | 1 | 1 | 2 |
 | recruitee+page | 1 | 0 | 0 |
 | eightfold | 1 | 1 | 30 |
 | rippling+page | 1 | 0 | 0 |
 | breezy+page | 1 | 0 | 0 |
-| board | 1 | 1 | 1841 |
+| board | 1 | 1 | 1821 |
 
 ## Needs attention (priority 1-2, no listings extracted)
 
@@ -55,11 +55,8 @@
 - JPS Health Network (pagewatch): no_listings_found · last success: never
 - Motion Recruitment (pagewatch): no_listings_found · last success: never
 - NTT DATA (icims): failed - blocked by bot check · last success: never
-- Rackspace Technology (workday+page): no_listings_found · last success: 2026-12-11
-- Ryan (workday+page): no_listings_found · last success: 2026-12-11
 - Stream Data Centers (pagewatch): failed - Error · last success: never
 - The Container Store (icims): failed - blocked by bot check · last success: never
-- Toyota North America (workday+page): no_listings_found · last success: 2026-12-08
 - American Airlines (pagewatch): no_listings_found · last success: never
 - Bell Textron (pagewatch): no_listings_found · last success: never
 - Cinemark Holdings (pagewatch): no_listings_found · last success: never
@@ -76,7 +73,6 @@
 - Texas Christian University (pagewatch): no_listings_found · last success: never
 - TravelCenters of America (pagewatch): no_listings_found · last success: never
 - University of Texas at Dallas (pagewatch): no_listings_found · last success: never
-- Vanguard (workday+page): no_listings_found · last success: 2026-12-11
 
 ## New matches
 
@@ -100,6 +96,7 @@
 - **Site Support Specialist** — Vertiv Holdings (Red Oak, TX, United States) 2026-12-09 https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285693
 - **Desktop Support Analyst** — Robert Half (Desktop Support Analyst)  https://www.roberthalf.com/us/en/job/houston-tx/desktop-support-analyst/04130-0013549054-usen
 - **Desktop Support Analyst** — Robert Half (Desktop Support Analyst)  https://www.roberthalf.com/us/en/job/malvern-pa/desktop-support-analyst/03710-0013554219-usen
+- **IT Desktop Specialist** — Robert Half (IT Desktop Specialist)  https://www.roberthalf.com/us/en/job/encinitas-ca/it-desktop-specialist/00400-9504439856-usen
 - **Service Desk Quality Reporting Analyst** — UT Southwestern Medical Center (Service Desk Quality Reporting Analyst)  https://jobs.utsouthwestern.edu/job/24238201/service-desk-quality-reporting-analyst/
 - **Business Analyst/ IT Specialist** — Autoliv (Business Analyst/ IT Specialist)  https://careerunitedstates.autoliv.com/jobs/8398876-business-analyst-it-specialist
 - **Digital Workplace Technician** — C&S Wholesale Grocers (Digital Workplace Technician)  https://careers.cswg.com/sheboygan-wi/digital-workplace-technician/899CD83C6E514B43A0DE3052E8B01074/job/

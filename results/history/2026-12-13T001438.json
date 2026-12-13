@@ -1,0 +1,27 @@
+{
+ "run_at": "2026-12-13T00:14:38+00:00",
+ "date": "2026-12-13",
+ "count": 1,
+ "jobs": [
+  {
+   "company_id": "48",
+   "company": "Robert Half",
+   "board": null,
+   "priority": "1",
+   "sector": "IT staffing and services",
+   "title": "IT Desktop Specialist",
+   "location": "IT Desktop Specialist",
+   "location_kind": "unknown",
+   "remote": false,
+   "url": "https://www.roberthalf.com/us/en/job/encinitas-ca/it-desktop-specialist/00400-9504439856-usen",
+   "posted": null,
+   "baseline": false,
+   "system": "pagewatch",
+   "role_band": "adjacent",
+   "req_id": null,
+   "canonical_url": "https://www.roberthalf.com/us/en/job/encinitas-ca/it-desktop-specialist/00400-9504439856-usen",
+   "first_seen": "2026-12-13",
+   "last_verified": "2026-12-13"
+  }
+ ]
+}
