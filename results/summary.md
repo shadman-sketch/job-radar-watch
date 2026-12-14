@@ -4,30 +4,30 @@
 - Sources with listings extracted: 1236 · page loaded but no listings found: 213 · failed: 77
 - Duplicates removed across sources: 3
 - Age window: 14 days (jobs with a verified older post date are kept in open_now.json only)
-- Jobs read: 58520
-- Jobs matching your roles (any location): 372
-- ...of those in DFW, remote US or Austin/Houston/San Antonio: 80
-- New matching jobs: 46
-- All open matching jobs at watched companies: 77 (see open_now.json)
+- Jobs read: 58529
+- Jobs matching your roles (any location): 376
+- ...of those in DFW, remote US or Austin/Houston/San Antonio: 81
+- New matching jobs: 47
+- All open matching jobs at watched companies: 78 (see open_now.json)
 
 | System | Companies | Listings extracted | Jobs seen |
 |---|---|---|---|
-| pagewatch | 333 | 223 | 3427 |
-| greenhouse | 313 | 313 | 21543 |
-| workday+page | 266 | 174 | 1557 |
-| ashby | 152 | 152 | 7926 |
+| pagewatch | 333 | 223 | 3497 |
+| greenhouse | 313 | 313 | 21527 |
+| workday+page | 268 | 175 | 1553 |
+| ashby | 152 | 152 | 7922 |
 | lever | 77 | 77 | 3846 |
 | icims | 66 | 0 | 0 |
-| phenom | 61 | 61 | 136 |
-| smartrecruiters | 60 | 60 | 12129 |
+| phenom | 61 | 61 | 141 |
+| smartrecruiters | 60 | 60 | 12115 |
 | jobvite | 43 | 43 | 696 |
-| oracle | 39 | 39 | 2372 |
-| workable | 27 | 27 | 490 |
-| workday | 19 | 15 | 864 |
-| eightfold+page | 18 | 17 | 262 |
+| oracle | 39 | 39 | 2369 |
+| workable | 27 | 27 | 488 |
+| eightfold+page | 18 | 17 | 264 |
+| workday | 17 | 14 | 818 |
 | ultipro | 12 | 12 | 305 |
 | greenhouse+page | 9 | 3 | 82 |
-| phenom+page | 7 | 6 | 81 |
+| phenom+page | 7 | 6 | 82 |
 | ashby+page | 5 | 0 | 0 |
 | adp | 4 | 4 | 29 |
 | breezy | 3 | 3 | 29 |
@@ -39,7 +39,7 @@
 | eightfold | 1 | 1 | 30 |
 | rippling+page | 1 | 0 | 0 |
 | breezy+page | 1 | 0 | 0 |
-| board | 1 | 1 | 1821 |
+| board | 1 | 1 | 1841 |
 
 ## Needs attention (priority 1-2, no listings extracted)
 
@@ -98,6 +98,7 @@
 - **Desktop Support Analyst** — Robert Half (Desktop Support Analyst)  https://www.roberthalf.com/us/en/job/malvern-pa/desktop-support-analyst/03710-0013554219-usen
 - **IT Desktop Specialist** — Robert Half (IT Desktop Specialist)  https://www.roberthalf.com/us/en/job/encinitas-ca/it-desktop-specialist/00400-9504439856-usen
 - **Service Desk Quality Reporting Analyst** — UT Southwestern Medical Center (Service Desk Quality Reporting Analyst)  https://jobs.utsouthwestern.edu/job/24238201/service-desk-quality-reporting-analyst/
+- **Marketing Technology Specialist** — Ametek (Marketing Technology Specialist)  https://jobs.ametek.com/job/Bangalore-Marketing-Technology-Specialist-KA-560048/1440850500/
 - **Business Analyst/ IT Specialist** — Autoliv (Business Analyst/ IT Specialist)  https://careerunitedstates.autoliv.com/jobs/8398876-business-analyst-it-specialist
 - **Digital Workplace Technician** — C&S Wholesale Grocers (Digital Workplace Technician)  https://careers.cswg.com/sheboygan-wi/digital-workplace-technician/899CD83C6E514B43A0DE3052E8B01074/job/
 - **Operational Technology SOC Analyst II** — CenterPoint Energy (Operational Technology SOC Analyst II)  https://careers.centerpointenergy.com/job/Houston-Operational-Technology-SOC-Analyst-II-TX-77002/1454342700/
