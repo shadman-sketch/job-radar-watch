@@ -1,45 +1,45 @@
 # Watchlist run 2026-12-16
 
-- Companies checked: 1225 of 1526 answered
-- Sources with listings extracted: 1225 · page loaded but no listings found: 225 · failed: 76
+- Companies checked: 1229 of 1526 answered
+- Sources with listings extracted: 1229 · page loaded but no listings found: 225 · failed: 72
 - Duplicates removed across sources: 3
 - Age window: 14 days (jobs with a verified older post date are kept in open_now.json only)
-- Jobs read: 58383
-- Jobs matching your roles (any location): 362
+- Jobs read: 58900
+- Jobs matching your roles (any location): 375
 - ...of those in DFW, remote US or Austin/Houston/San Antonio: 71
-- New matching jobs: 48
+- New matching jobs: 47
 - All open matching jobs at watched companies: 68 (see open_now.json)
 
 | System | Companies | Listings extracted | Jobs seen |
 |---|---|---|---|
-| pagewatch | 332 | 225 | 3332 |
-| greenhouse | 313 | 313 | 21448 |
-| workday+page | 268 | 161 | 1318 |
-| ashby | 152 | 152 | 7877 |
-| lever | 77 | 77 | 3841 |
+| pagewatch | 332 | 218 | 3390 |
+| greenhouse | 313 | 313 | 21370 |
+| workday+page | 264 | 168 | 1507 |
+| ashby | 152 | 152 | 7856 |
+| lever | 77 | 77 | 3824 |
 | icims | 66 | 0 | 0 |
-| phenom | 61 | 61 | 144 |
-| smartrecruiters | 60 | 60 | 12142 |
-| jobvite | 43 | 43 | 679 |
-| oracle | 39 | 39 | 2354 |
-| workable | 27 | 27 | 483 |
-| workday | 18 | 15 | 857 |
-| eightfold+page | 18 | 17 | 257 |
-| ultipro | 11 | 11 | 209 |
-| greenhouse+page | 9 | 3 | 81 |
-| phenom+page | 7 | 6 | 82 |
+| phenom | 62 | 62 | 143 |
+| smartrecruiters | 60 | 60 | 12126 |
+| jobvite | 43 | 43 | 686 |
+| oracle | 39 | 39 | 2374 |
+| workable | 27 | 27 | 484 |
+| workday | 22 | 20 | 1299 |
+| eightfold+page | 18 | 15 | 224 |
+| ultipro | 11 | 11 | 211 |
+| greenhouse+page | 9 | 3 | 79 |
+| phenom+page | 6 | 6 | 82 |
 | ashby+page | 5 | 0 | 0 |
 | adp | 4 | 4 | 29 |
-| breezy | 3 | 3 | 29 |
-| ultipro+page | 2 | 2 | 537 |
-| recruitee | 2 | 2 | 44 |
+| breezy | 3 | 3 | 28 |
+| ultipro+page | 2 | 2 | 534 |
+| recruitee | 2 | 2 | 45 |
 | lever+page | 2 | 0 | 0 |
-| rippling | 2 | 2 | 839 |
+| rippling | 2 | 2 | 848 |
 | recruitee+page | 1 | 0 | 0 |
 | eightfold | 1 | 1 | 31 |
 | rippling+page | 1 | 0 | 0 |
 | breezy+page | 1 | 0 | 0 |
-| board | 1 | 1 | 1770 |
+| board | 1 | 1 | 1730 |
 
 ## Needs attention (priority 1-2, no listings extracted)
 
@@ -55,8 +55,7 @@
 - JPS Health Network (pagewatch): no_listings_found · last success: never
 - Motion Recruitment (pagewatch): no_listings_found · last success: never
 - NTT DATA (icims): failed - blocked by bot check · last success: never
-- Rackspace Technology (workday+page): no_listings_found · last success: 2026-12-15
-- Stream Data Centers (pagewatch): failed - Error · last success: never
+- Stream Data Centers (pagewatch): no_listings_found · last success: never
 - The Container Store (icims): failed - blocked by bot check · last success: never
 - American Airlines (pagewatch): no_listings_found · last success: never
 - Bell Textron (pagewatch): no_listings_found · last success: never
@@ -64,17 +63,19 @@
 - City of Dallas (workday+page): no_listings_found · last success: 2026-12-09
 - Core-Mark Holding (pagewatch): no_listings_found · last success: never
 - D.R. Horton (pagewatch): no_listings_found · last success: never
+- Dallas County (pagewatch): failed - TimeoutError · last success: 2026-12-16
 - Dallas ISD (pagewatch): no_listings_found · last success: 2026-11-30
 - E*Trade Financial (pagewatch): failed - Error · last success: never
 - Fort Worth ISD (pagewatch): no_listings_found · last success: 2026-11-30
 - General Motors (pagewatch): no_listings_found · last success: never
 - Medical City Healthcare (HCA) (pagewatch): no_listings_found · last success: never
+- NCTCOG (pagewatch): failed - TimeoutError · last success: 2026-12-16
 - Range Resources (pagewatch): no_listings_found · last success: never
 - Southern Methodist University (pagewatch): no_listings_found · last success: 2026-11-26
+- Tarrant County (pagewatch): failed - TimeoutError · last success: 2026-12-16
 - Texas Christian University (pagewatch): no_listings_found · last success: never
 - TravelCenters of America (pagewatch): no_listings_found · last success: never
 - University of Texas at Dallas (pagewatch): no_listings_found · last success: never
-- Vanguard (workday+page): no_listings_found · last success: 2026-12-15
 
 ## New matches
 
@@ -91,16 +92,17 @@
 - **IT Operations Specialist** — Alpaca (Remote - North America) 2026-12-02 https://job-boards.greenhouse.io/alpaca/jobs/6278488004
 - **Support Engineer I** — Cleo (Remote - USA) 2026-12-11 https://job-boards.greenhouse.io/cleo/jobs/4763136005
 - **Support Engineer I [2nd Shift]** — Cleo (Remote - USA) 2026-12-11 https://job-boards.greenhouse.io/cleo/jobs/4761892005
+- **Enterprise Service Desk Remote Support Technician** — ManTech International (Enterprise Service Desk Remote Support Technician)  https://careers.mantech.com/en_US/careers/JobDetail/Enterprise-Service-Desk-Remote-Support-Technician/67610
 - **Utility Asset Specialist (Contract)** — AiDash (US Remote) 2026-12-11 https://job-boards.greenhouse.io/aidashinc/jobs/4547868009
 - **IT Helpdesk Specialist 2** — Natera (Austin, TX) 2026-12-08 https://job-boards.greenhouse.io/natera/jobs/6279967004
 - **EDI Business Support Specialist** — AbbVie (Austin, TX, us) 2026-12-14 https://jobs.smartrecruiters.com/abbvie/3743990017428686
-- **Broadcast Systems Specialist Disney Entertainment Television Houston, Texas Dec. 02, 2026** — Lucas Films (Broadcast Systems Specialist Disney Entertainment Television Houston, Texas Dec. 02, 2026)  https://www.disneycareers.com/en/job/houston/broadcast-systems-specialist/391/104056081200
 - **Product Support Specialist** — Box (Austin, TX, United States) 2026-12-03 https://jobs.a16z.com/jobs/box/8439175--product-support-specialist
 - **Site Support Specialist** — Vertiv Holdings (Red Oak, TX, United States) 2026-12-09 https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285693
 - **Desktop Support Analyst** — Robert Half (Desktop Support Analyst)  https://www.roberthalf.com/us/en/job/houston-tx/desktop-support-analyst/04130-0013549054-usen
 - **Desktop Support Analyst** — Robert Half (Desktop Support Analyst)  https://www.roberthalf.com/us/en/job/malvern-pa/desktop-support-analyst/03710-0013554219-usen
 - **IT Desktop Specialist** — Robert Half (IT Desktop Specialist)  https://www.roberthalf.com/us/en/job/encinitas-ca/it-desktop-specialist/00400-9504439856-usen
 - **Help Desk/Desktop Support Analyst** — Robert Half (Help Desk/Desktop Support Analyst)  https://www.roberthalf.com/us/en/job/seattle-wa/help-deskdesktop-support-analyst/04410-0013554109-usen
+- **Data Center Technician** — Amazon (Data Center Technician)  https://atoz.amazon/en-us/jobs/job/10630920
 - **Marketing Technology Specialist** — Ametek (Marketing Technology Specialist)  https://jobs.ametek.com/job/Bangalore-Marketing-Technology-Specialist-KA-560048/1440850500/
 - **Business Analyst/ IT Specialist** — Autoliv (Business Analyst/ IT Specialist)  https://careerunitedstates.autoliv.com/jobs/8398876-business-analyst-it-specialist
 - **Digital Workplace Technician** — C&S Wholesale Grocers (Digital Workplace Technician)  https://careers.cswg.com/sheboygan-wi/digital-workplace-technician/899CD83C6E514B43A0DE3052E8B01074/job/
@@ -123,6 +125,4 @@
 - **Cyber Security Analyst** — ManTech International (Cyber Security Analyst)  https://careers.mantech.com/en_US/careers/JobDetail/Cyber-Security-Analyst/67588
 - **Technical Support Specialist** — Mettler Toledo (Technical Support Specialist)  https://careers.mt.com/en_US/careers/JobDetail/1/23896
 - **Application Support Specialist** — Mettler Toledo (Application Support Specialist)  https://careers.mt.com/en_US/careers/JobDetail/1/24037
-- **IT Associate - ASPIRE LDP** — Mohawk Industries (IT Associate - ASPIRE LDP)  https://careers.mohawkind.com/mohawk/job/Calhoun-IT-Associate-ASPIRE-LDP-Geor-30701/1447063100/
-- **IT Service Desk Representative Level II** — WEC Energy Group (IT Service Desk Representative Level II)  https://careers.wecenergygroup.com/We_Energies/job/Milwaukee-IT-Service-Desk-Representative-Level-II-WI-53203/1454733300/
 - **Desktop Support Specialist I** — IGT (Desktop Support Specialist I)  https://jobs.igt.com/job/Reno-Desktop-Support-Specialist-I-NV-89521/1379124757/
