@@ -1,41 +1,7 @@
 {
- "date": "2026-12-15",
- "count": 71,
+ "date": "2026-12-16",
+ "count": 68,
  "jobs": [
-  {
-   "company": "Children's Health",
-   "board": null,
-   "priority": "1",
-   "title": "End User Support Technician I",
-   "role_band": "core",
-   "location": "Plano, TX, US",
-   "location_kind": "dfw",
-   "url": "https://jobsearch.childrens.com/job/34234",
-   "canonical_url": "https://jobsearch.childrens.com/job/34234",
-   "req_id": "34234",
-   "posted": "2026-12-10",
-   "posted_source": "phenom",
-   "first_seen": "2026-12-11",
-   "last_verified": "2026-12-15",
-   "system": "phenom"
-  },
-  {
-   "company": "Children's Health",
-   "board": null,
-   "priority": "1",
-   "title": "End User Support Technician II",
-   "role_band": "core",
-   "location": "Dallas, TX, US",
-   "location_kind": "dfw",
-   "url": "https://jobsearch.childrens.com/job/34235",
-   "canonical_url": "https://jobsearch.childrens.com/job/34235",
-   "req_id": "34235",
-   "posted": "2026-12-10",
-   "posted_source": "phenom",
-   "first_seen": "2026-12-11",
-   "last_verified": "2026-12-15",
-   "system": "phenom"
-  },
   {
    "company": "GM Financial",
    "board": null,
@@ -50,7 +16,7 @@
    "posted": "2026-09-16",
    "posted_source": "oracle",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "oracle"
   },
   {
@@ -67,7 +33,7 @@
    "posted": "2026-12-11",
    "posted_source": "oracle",
    "first_seen": "2026-12-12",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "oracle"
   },
   {
@@ -84,7 +50,7 @@
    "posted": "2026-11-17",
    "posted_source": "oracle",
    "first_seen": "2026-11-18",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "oracle"
   },
   {
@@ -101,7 +67,7 @@
    "posted": "2026-11-12",
    "posted_source": "breezy",
    "first_seen": "2026-11-12",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "breezy"
   },
   {
@@ -118,7 +84,7 @@
    "posted": "2026-12-07",
    "posted_source": "oracle",
    "first_seen": "2026-10-22",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "oracle"
   },
   {
@@ -135,24 +101,7 @@
    "posted": "2026-12-11",
    "posted_source": "oracle",
    "first_seen": "2026-12-12",
-   "last_verified": "2026-12-15",
-   "system": "oracle"
-  },
-  {
-   "company": "Vertiv Holdings",
-   "board": null,
-   "priority": "3",
-   "title": "iCOM-S System Specialist",
-   "role_band": "adjacent",
-   "location": "Dallas, TX, United States",
-   "location_kind": "dfw",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20290612",
-   "canonical_url": "https://egup.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/20290612",
-   "req_id": "20290612",
-   "posted": "2026-12-14",
-   "posted_source": "oracle",
-   "first_seen": "2026-12-15",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "oracle"
   },
   {
@@ -169,7 +118,7 @@
    "posted": "2026-09-23",
    "posted_source": "lever",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "lever"
   },
   {
@@ -186,7 +135,7 @@
    "posted": "2026-09-14",
    "posted_source": "ashby",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "ashby"
   },
   {
@@ -203,25 +152,8 @@
    "posted": "2026-12-07",
    "posted_source": "lever",
    "first_seen": "2026-12-07",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "lever"
-  },
-  {
-   "company": "Invitation Homes",
-   "board": null,
-   "priority": "2",
-   "title": "Analyst II, Regional Desktop Support",
-   "role_band": "core",
-   "location": "2 Locations",
-   "location_kind": "remote",
-   "url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Phoenix-AZ/Analyst-II--Regional-Desktop-Support_R6091-1",
-   "canonical_url": "https://invitationhomes.wd503.myworkdayjobs.com/invh/job/phoenix-az/analyst-ii--regional-desktop-support_r6091-1",
-   "req_id": "R6091",
-   "posted": "2026-12-08",
-   "posted_source": "workday",
-   "first_seen": "2026-12-15",
-   "last_verified": "2026-12-15",
-   "system": "workday"
   },
   {
    "company": "Smartsheet",
@@ -237,7 +169,7 @@
    "posted": "2026-12-08",
    "posted_source": "greenhouse",
    "first_seen": "2026-12-09",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "greenhouse"
   },
   {
@@ -254,7 +186,7 @@
    "posted": "2026-12-11",
    "posted_source": "greenhouse",
    "first_seen": "2026-12-12",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "greenhouse"
   },
   {
@@ -271,7 +203,7 @@
    "posted": "2026-12-11",
    "posted_source": "greenhouse",
    "first_seen": "2026-12-12",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "greenhouse"
   },
   {
@@ -288,7 +220,7 @@
    "posted": "2026-12-11",
    "posted_source": "greenhouse",
    "first_seen": "2026-12-12",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "greenhouse"
   },
   {
@@ -305,7 +237,7 @@
    "posted": "2026-07-07",
    "posted_source": "greenhouse",
    "first_seen": "2026-12-04",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "greenhouse"
   },
   {
@@ -322,7 +254,7 @@
    "posted": "2026-11-23",
    "posted_source": "ashby",
    "first_seen": "2026-11-24",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "ashby"
   },
   {
@@ -339,7 +271,7 @@
    "posted": "2026-07-15",
    "posted_source": "ashby",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "ashby"
   },
   {
@@ -356,7 +288,7 @@
    "posted": "2026-10-23",
    "posted_source": "ashby",
    "first_seen": "2026-10-24",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "ashby"
   },
   {
@@ -373,7 +305,7 @@
    "posted": "2026-12-11",
    "posted_source": "greenhouse",
    "first_seen": "2026-12-12",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "greenhouse"
   },
   {
@@ -390,7 +322,7 @@
    "posted": "2026-12-01",
    "posted_source": "ashby",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "ashby"
   },
   {
@@ -407,7 +339,7 @@
    "posted": "2026-05-18",
    "posted_source": "lever",
    "first_seen": "2026-10-27",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "lever"
   },
   {
@@ -424,7 +356,7 @@
    "posted": "2026-05-28",
    "posted_source": "ashby",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "ashby"
   },
   {
@@ -441,7 +373,7 @@
    "posted": "2026-11-10",
    "posted_source": "ashby",
    "first_seen": "2026-11-12",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "ashby"
   },
   {
@@ -458,7 +390,7 @@
    "posted": "2023-05-07",
    "posted_source": "smartrecruiters",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "smartrecruiters"
   },
   {
@@ -475,7 +407,7 @@
    "posted": "2023-05-07",
    "posted_source": "smartrecruiters",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "smartrecruiters"
   },
   {
@@ -492,7 +424,7 @@
    "posted": "2023-05-07",
    "posted_source": "smartrecruiters",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "smartrecruiters"
   },
   {
@@ -509,7 +441,7 @@
    "posted": "2023-05-07",
    "posted_source": "smartrecruiters",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "smartrecruiters"
   },
   {
@@ -526,7 +458,7 @@
    "posted": "2026-11-09",
    "posted_source": "greenhouse",
    "first_seen": "2026-11-10",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "greenhouse"
   },
   {
@@ -543,7 +475,7 @@
    "posted": "2026-11-09",
    "posted_source": "greenhouse",
    "first_seen": "2026-11-10",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "greenhouse"
   },
   {
@@ -560,7 +492,7 @@
    "posted": null,
    "posted_source": "rippling",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "rippling"
   },
   {
@@ -577,7 +509,7 @@
    "posted": "2026-11-11",
    "posted_source": "smartrecruiters",
    "first_seen": "2026-11-12",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "smartrecruiters"
   },
   {
@@ -591,10 +523,10 @@
    "url": "https://jobs.a16z.com/jobs/nash/48e32fea-837b-4c7c-8246-c347543d1861--technical-support-specialist-us-east-coast",
    "canonical_url": "https://jobs.a16z.com/jobs/nash/48e32fea-837b-4c7c-8246-c347543d1861--technical-support-specialist-us-east-coast",
    "req_id": "48E32FEA-837B-4C7C-8246-C347543D1861",
-   "posted": "2026-10-16",
+   "posted": "2026-10-17",
    "posted_source": "board",
    "first_seen": "2026-10-21",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "board"
   },
   {
@@ -608,10 +540,10 @@
    "url": "https://jobs.a16z.com/jobs/vesta/d07afa3f-9648-41c5-a6ee-d236cce9c012--support-specialist",
    "canonical_url": "https://jobs.a16z.com/jobs/vesta/d07afa3f-9648-41c5-a6ee-d236cce9c012--support-specialist",
    "req_id": "D07AFA3F-9648-41C5-A6EE-D236CCE9C012",
-   "posted": "2026-10-16",
+   "posted": "2026-09-17",
    "posted_source": "board",
    "first_seen": "2026-12-08",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "board"
   },
   {
@@ -628,7 +560,7 @@
    "posted": "2026-04-03",
    "posted_source": "breezy",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "breezy"
   },
   {
@@ -645,7 +577,7 @@
    "posted": "2026-05-19",
    "posted_source": "breezy",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "breezy"
   },
   {
@@ -662,7 +594,7 @@
    "posted": "2026-08-24",
    "posted_source": "breezy",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "breezy"
   },
   {
@@ -679,7 +611,7 @@
    "posted": "2026-12-08",
    "posted_source": "greenhouse",
    "first_seen": "2026-12-09",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "greenhouse"
   },
   {
@@ -696,7 +628,7 @@
    "posted": "2026-09-09",
    "posted_source": "ashby",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "ashby"
   },
   {
@@ -713,7 +645,7 @@
    "posted": "2026-11-17",
    "posted_source": "ashby",
    "first_seen": "2026-11-18",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "ashby"
   },
   {
@@ -730,7 +662,7 @@
    "posted": "2026-11-09",
    "posted_source": "ashby",
    "first_seen": "2026-11-10",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "ashby"
   },
   {
@@ -747,7 +679,7 @@
    "posted": "2026-12-14",
    "posted_source": "smartrecruiters",
    "first_seen": "2026-12-15",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "smartrecruiters"
   },
   {
@@ -764,7 +696,7 @@
    "posted": "2026-11-25",
    "posted_source": "greenhouse",
    "first_seen": "2026-11-25",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "greenhouse"
   },
   {
@@ -781,7 +713,7 @@
    "posted": "2026-08-25",
    "posted_source": "ashby",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "ashby"
   },
   {
@@ -798,7 +730,7 @@
    "posted": "2026-11-19",
    "posted_source": "ashby",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "ashby"
   },
   {
@@ -815,7 +747,7 @@
    "posted": "2026-11-03",
    "posted_source": "ashby",
    "first_seen": "2026-11-05",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "ashby"
   },
   {
@@ -832,7 +764,7 @@
    "posted": "2026-10-29",
    "posted_source": "ashby",
    "first_seen": "2026-10-30",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "ashby"
   },
   {
@@ -849,7 +781,7 @@
    "posted": "2023-05-07",
    "posted_source": "smartrecruiters",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "smartrecruiters"
   },
   {
@@ -863,10 +795,10 @@
    "url": "https://jobs.a16z.com/jobs/base-power-company/070fee5a-4235-4588-9751-33f3664f9655--industrial-it-support-specialist",
    "canonical_url": "https://jobs.a16z.com/jobs/base-power-company/070fee5a-4235-4588-9751-33f3664f9655--industrial-it-support-specialist",
    "req_id": "070FEE5A-4235-4588-9751-33F3664F9655",
-   "posted": "2026-11-15",
+   "posted": "2026-11-16",
    "posted_source": "board",
    "first_seen": "2026-11-05",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "board"
   },
   {
@@ -880,10 +812,10 @@
    "url": "https://jobs.a16z.com/jobs/base-power-company/c6228333-5f84-4363-9a3a-fd1dfb8ad1a2--hardware-technical-program-management-intern",
    "canonical_url": "https://jobs.a16z.com/jobs/base-power-company/c6228333-5f84-4363-9a3a-fd1dfb8ad1a2--hardware-technical-program-management-intern",
    "req_id": "C6228333-5F84-4363-9A3A-FD1DFB8AD1A2",
-   "posted": "2026-08-17",
+   "posted": "2026-08-18",
    "posted_source": "board",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "board"
   },
   {
@@ -897,10 +829,10 @@
    "url": "https://jobs.a16z.com/jobs/saronic-technologies/62636523-c7da-4076-aee4-bc7c0d8685d0--it-technician-austin",
    "canonical_url": "https://jobs.a16z.com/jobs/saronic-technologies/62636523-c7da-4076-aee4-bc7c0d8685d0--it-technician-austin",
    "req_id": "62636523-C7DA-4076-AEE4-BC7C0D8685D0",
-   "posted": "2026-11-15",
+   "posted": "2026-11-16",
    "posted_source": "board",
    "first_seen": "2026-11-10",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "board"
   },
   {
@@ -914,10 +846,10 @@
    "url": "https://jobs.a16z.com/jobs/saronic-technologies/075bb754-ad9e-448c-a2b3-4de4e435bf57--teamcenter-systems-specialist",
    "canonical_url": "https://jobs.a16z.com/jobs/saronic-technologies/075bb754-ad9e-448c-a2b3-4de4e435bf57--teamcenter-systems-specialist",
    "req_id": "075BB754-AD9E-448C-A2B3-4DE4E435BF57",
-   "posted": "2026-11-15",
+   "posted": "2026-11-16",
    "posted_source": "board",
    "first_seen": "2026-11-18",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "board"
   },
   {
@@ -934,7 +866,7 @@
    "posted": "2026-06-08",
    "posted_source": "greenhouse",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "greenhouse"
   },
   {
@@ -948,28 +880,28 @@
    "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/Cyber-Security-Analyst_JR100681",
    "canonical_url": "https://prim.wd108.myworkdayjobs.com/primoris/job/texas/cyber-security-analyst_jr100681",
    "req_id": null,
-   "posted": "2026-11-15",
+   "posted": "2026-11-16",
    "posted_source": "workday",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "workday"
   },
   {
-   "company": "Rackspace Technology",
+   "company": "Robert Half",
    "board": null,
    "priority": "1",
-   "title": "Support Technician I - UKSS",
-   "role_band": "adjacent",
-   "location": "Support Technician I - UKSS",
+   "title": "Help Desk/Desktop Support Analyst",
+   "role_band": "core",
+   "location": "Help Desk/Desktop Support Analyst",
    "location_kind": "unknown",
-   "url": "https://rackspace.wd1.myworkdayjobs.com/en-US/External/job/UK-Cardiff/Support-Technician-I---UKSS_R-24202",
-   "canonical_url": "https://rackspace.wd1.myworkdayjobs.com/en-us/external/job/uk-cardiff/support-technician-i---ukss_r-24202",
-   "req_id": "R-24202",
+   "url": "https://www.roberthalf.com/us/en/job/seattle-wa/help-deskdesktop-support-analyst/04410-0013554109-usen",
+   "canonical_url": "https://www.roberthalf.com/us/en/job/seattle-wa/help-deskdesktop-support-analyst/04410-0013554109-usen",
+   "req_id": null,
    "posted": null,
    "posted_source": null,
-   "first_seen": "2026-11-26",
-   "last_verified": "2026-12-15",
-   "system": "workday+page"
+   "first_seen": "2026-12-16",
+   "last_verified": "2026-12-16",
+   "system": "pagewatch"
   },
   {
    "company": "AAR",
@@ -985,7 +917,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-10-26",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "pagewatch"
   },
   {
@@ -1002,7 +934,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-10-26",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "pagewatch"
   },
   {
@@ -1019,7 +951,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-10-26",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "pagewatch"
   },
   {
@@ -1036,24 +968,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-12-04",
-   "last_verified": "2026-12-15",
-   "system": "pagewatch"
-  },
-  {
-   "company": "C&S Wholesale Grocers",
-   "board": null,
-   "priority": "3",
-   "title": "Digital Workplace Technician",
-   "role_band": "adjacent",
-   "location": "Digital Workplace Technician",
-   "location_kind": "unknown",
-   "url": "https://careers.cswg.com/sheboygan-wi/digital-workplace-technician/899CD83C6E514B43A0DE3052E8B01074/job/",
-   "canonical_url": "https://careers.cswg.com/sheboygan-wi/digital-workplace-technician/899cd83c6e514b43a0de3052e8b01074/job",
-   "req_id": null,
-   "posted": null,
-   "posted_source": null,
-   "first_seen": "2026-12-11",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "pagewatch"
   },
   {
@@ -1070,7 +985,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-11-30",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "pagewatch"
   },
   {
@@ -1087,7 +1002,24 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-11-20",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
+   "system": "pagewatch"
+  },
+  {
+   "company": "Dana",
+   "board": null,
+   "priority": "3",
+   "title": "Machine Repair Tier I",
+   "role_band": "adjacent",
+   "location": "Machine Repair Tier I",
+   "location_kind": "unknown",
+   "url": "https://jobs.dana.com/job/Pottstown-Machine-Repair-Tier-I-PA-19464-6042/1360677800/",
+   "canonical_url": "https://jobs.dana.com/job/pottstown-machine-repair-tier-i-pa-19464-6042/1360677800",
+   "req_id": null,
+   "posted": null,
+   "posted_source": null,
+   "first_seen": "2026-11-16",
+   "last_verified": "2026-12-16",
    "system": "pagewatch"
   },
   {
@@ -1104,7 +1036,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-11-15",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "pagewatch"
   },
   {
@@ -1121,7 +1053,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-12-12",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "pagewatch"
   },
   {
@@ -1138,41 +1070,58 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-12-09",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
+   "system": "pagewatch"
+  },
+  {
+   "company": "H.B. Fuller",
+   "board": null,
+   "priority": "3",
+   "title": "IT Support Analyst",
+   "role_band": "core",
+   "location": "IT Support Analyst",
+   "location_kind": "unknown",
+   "url": "https://jobs.hbfuller.com/job/saint-paul/it-support-analyst/541/104650121296",
+   "canonical_url": "https://jobs.hbfuller.com/job/saint-paul/it-support-analyst/541/104650121296",
+   "req_id": null,
+   "posted": null,
+   "posted_source": null,
+   "first_seen": "2026-12-16",
+   "last_verified": "2026-12-16",
+   "system": "workday+page"
+  },
+  {
+   "company": "Jack Henry & Associates",
+   "board": null,
+   "priority": "3",
+   "title": "Cybersecurity Analyst Intern - Summer 2027",
+   "role_band": "stretch",
+   "location": "Cybersecurity Analyst Intern - Summer 2027",
+   "location_kind": "unknown",
+   "url": "https://careers.jackhenry.com/job/united-states/cybersecurity-analyst-intern-summer-2027/42859/104649114944",
+   "canonical_url": "https://careers.jackhenry.com/job/united-states/cybersecurity-analyst-intern-summer-2027/42859/104649114944",
+   "req_id": null,
+   "posted": null,
+   "posted_source": null,
+   "first_seen": "2026-12-16",
+   "last_verified": "2026-12-16",
    "system": "pagewatch"
   },
   {
    "company": "ManTech International",
    "board": null,
    "priority": "3",
-   "title": "RMF Cyber Security Analyst",
+   "title": "Cyber Security Analyst",
    "role_band": "stretch",
-   "location": "RMF Cyber Security Analyst",
+   "location": "Cyber Security Analyst",
    "location_kind": "unknown",
-   "url": "https://careers.mantech.com/en_US/careers/JobDetail/RMF-Cyber-Security-Analyst/67553",
-   "canonical_url": "https://careers.mantech.com/en_us/careers/jobdetail/rmf-cyber-security-analyst/67553",
+   "url": "https://careers.mantech.com/en_US/careers/JobDetail/Cyber-Security-Analyst/67588",
+   "canonical_url": "https://careers.mantech.com/en_us/careers/jobdetail/cyber-security-analyst/67588",
    "req_id": null,
    "posted": null,
    "posted_source": null,
-   "first_seen": "2026-12-15",
-   "last_verified": "2026-12-15",
-   "system": "pagewatch"
-  },
-  {
-   "company": "NextEra Energy",
-   "board": null,
-   "priority": "3",
-   "title": "IT Technology Leader",
-   "role_band": "adjacent",
-   "location": "IT Technology Leader",
-   "location_kind": "unknown",
-   "url": "https://jobs.nexteraenergy.com/job/Juno-Beach-IT-Technology-Leader-FL-33408/1448947800/",
-   "canonical_url": "https://jobs.nexteraenergy.com/job/juno-beach-it-technology-leader-fl-33408/1448947800",
-   "req_id": null,
-   "posted": null,
-   "posted_source": null,
-   "first_seen": "2026-11-10",
-   "last_verified": "2026-12-15",
+   "first_seen": "2026-12-16",
+   "last_verified": "2026-12-16",
    "system": "pagewatch"
   },
   {
@@ -1189,7 +1138,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-11-13",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "pagewatch"
   },
   {
@@ -1206,7 +1155,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-11-13",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "system": "pagewatch"
   }
  ]

@@ -1,7 +1,7 @@
 {
- "run_at": "2026-12-15T06:07:17+00:00",
- "date": "2026-12-15",
- "count": 47,
+ "run_at": "2026-12-16T03:48:55+00:00",
+ "date": "2026-12-16",
+ "count": 48,
  "jobs": [
   {
    "company_id": "14",
@@ -284,26 +284,6 @@
    "last_verified": "2026-12-12"
   },
   {
-   "company_id": "1094",
-   "company": "Deepgram",
-   "board": null,
-   "priority": "4",
-   "sector": "Technology / media / other",
-   "title": "SDET, Agentic AI (Desktop Apps)",
-   "location": "USA - Remote",
-   "location_kind": "remote",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/Deepgram/4a6b5eb2-4720-4ec8-8d7d-4ae0f7bbe2cc",
-   "posted": "2026-12-01",
-   "baseline": false,
-   "system": "ashby",
-   "role_band": "adjacent",
-   "req_id": "4A6B5EB2-4720-4EC8-8D7D-4AE0F7BBE2CC",
-   "canonical_url": "https://jobs.ashbyhq.com/deepgram/4a6b5eb2-4720-4ec8-8d7d-4ae0f7bbe2cc",
-   "first_seen": "2026-12-02",
-   "last_verified": "2026-12-02"
-  },
-  {
    "company_id": "104",
    "company": "Natera",
    "board": null,
@@ -342,26 +322,6 @@
    "canonical_url": "https://jobs.smartrecruiters.com/abbvie/3743990017428686",
    "first_seen": "2026-12-15",
    "last_verified": "2026-12-15"
-  },
-  {
-   "company_id": "618",
-   "company": "Motorola Solutions",
-   "board": null,
-   "priority": "3",
-   "sector": "Technology",
-   "title": "SOC Analyst Intern (2027 Internship Program)",
-   "location": "San Antonio, TX",
-   "location_kind": "tx_metro",
-   "remote": false,
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/San-Antonio-TX/SOC-Analyst-Intern--2027-Internship-Program-_R70855",
-   "posted": "2026-12-01",
-   "baseline": false,
-   "system": "workday",
-   "role_band": "stretch",
-   "req_id": "R70855",
-   "canonical_url": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/san-antonio-tx/soc-analyst-intern--2027-internship-program-_r70855",
-   "first_seen": "2026-12-04",
-   "last_verified": "2026-12-04"
   },
   {
    "company_id": "1287",
@@ -482,6 +442,26 @@
    "canonical_url": "https://www.roberthalf.com/us/en/job/encinitas-ca/it-desktop-specialist/00400-9504439856-usen",
    "first_seen": "2026-12-13",
    "last_verified": "2026-12-13"
+  },
+  {
+   "company_id": "48",
+   "company": "Robert Half",
+   "board": null,
+   "priority": "1",
+   "sector": "IT staffing and services",
+   "title": "Help Desk/Desktop Support Analyst",
+   "location": "Help Desk/Desktop Support Analyst",
+   "location_kind": "unknown",
+   "remote": false,
+   "url": "https://www.roberthalf.com/us/en/job/seattle-wa/help-deskdesktop-support-analyst/04410-0013554109-usen",
+   "posted": null,
+   "baseline": false,
+   "system": "pagewatch",
+   "role_band": "core",
+   "req_id": null,
+   "canonical_url": "https://www.roberthalf.com/us/en/job/seattle-wa/help-deskdesktop-support-analyst/04410-0013554109-usen",
+   "first_seen": "2026-12-16",
+   "last_verified": "2026-12-16"
   },
   {
    "company_id": "172",
@@ -744,6 +724,26 @@
    "last_verified": "2026-12-05"
   },
   {
+   "company_id": "522",
+   "company": "Jack Henry & Associates",
+   "board": null,
+   "priority": "3",
+   "sector": "Financials",
+   "title": "Cybersecurity Analyst Intern - Summer 2027",
+   "location": "Cybersecurity Analyst Intern - Summer 2027",
+   "location_kind": "unknown",
+   "remote": false,
+   "url": "https://careers.jackhenry.com/job/united-states/cybersecurity-analyst-intern-summer-2027/42859/104649114944",
+   "posted": null,
+   "baseline": false,
+   "system": "pagewatch",
+   "role_band": "stretch",
+   "req_id": null,
+   "canonical_url": "https://careers.jackhenry.com/job/united-states/cybersecurity-analyst-intern-summer-2027/42859/104649114944",
+   "first_seen": "2026-12-16",
+   "last_verified": "2026-12-16"
+  },
+  {
    "company_id": "550",
    "company": "Lear",
    "board": null,
@@ -842,6 +842,26 @@
    "canonical_url": "https://careers.mantech.com/en_us/careers/jobdetail/rmf-cyber-security-analyst/67553",
    "first_seen": "2026-12-15",
    "last_verified": "2026-12-15"
+  },
+  {
+   "company_id": "575",
+   "company": "ManTech International",
+   "board": null,
+   "priority": "3",
+   "sector": "Technology",
+   "title": "Cyber Security Analyst",
+   "location": "Cyber Security Analyst",
+   "location_kind": "unknown",
+   "remote": false,
+   "url": "https://careers.mantech.com/en_US/careers/JobDetail/Cyber-Security-Analyst/67588",
+   "posted": null,
+   "baseline": false,
+   "system": "pagewatch",
+   "role_band": "stretch",
+   "req_id": null,
+   "canonical_url": "https://careers.mantech.com/en_us/careers/jobdetail/cyber-security-analyst/67588",
+   "first_seen": "2026-12-16",
+   "last_verified": "2026-12-16"
   },
   {
    "company_id": "598",
