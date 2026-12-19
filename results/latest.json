@@ -1,7 +1,7 @@
 {
- "run_at": "2026-12-18T15:12:36+00:00",
- "date": "2026-12-18",
- "count": 55,
+ "run_at": "2026-12-19T14:20:09+00:00",
+ "date": "2026-12-19",
+ "count": 52,
  "jobs": [
   {
    "company_id": "14",
@@ -684,26 +684,6 @@
    "last_verified": "2026-12-13"
   },
   {
-   "company_id": "199",
-   "company": "Autoliv",
-   "board": null,
-   "priority": "3",
-   "sector": "Motor Vehicles & Parts",
-   "title": "Business Analyst/ IT Specialist",
-   "location": "Business Analyst/ IT Specialist",
-   "location_kind": "unknown",
-   "remote": false,
-   "url": "https://careerunitedstates.autoliv.com/jobs/8398876-business-analyst-it-specialist",
-   "posted": null,
-   "baseline": false,
-   "system": "pagewatch",
-   "role_band": "adjacent",
-   "req_id": "8398876",
-   "canonical_url": "https://careerunitedstates.autoliv.com/jobs/8398876-business-analyst-it-specialist",
-   "first_seen": "2026-12-04",
-   "last_verified": "2026-12-04"
-  },
-  {
    "company_id": "244",
    "company": "C&S Wholesale Grocers",
    "board": null,
@@ -722,26 +702,6 @@
    "canonical_url": "https://careers.cswg.com/sheboygan-wi/digital-workplace-technician/899cd83c6e514b43a0de3052e8b01074/job",
    "first_seen": "2026-12-11",
    "last_verified": "2026-12-11"
-  },
-  {
-   "company_id": "279",
-   "company": "Cintas",
-   "board": null,
-   "priority": "3",
-   "sector": "Business Services",
-   "title": "IT Intern - SAP CRM",
-   "location": "IT Intern - SAP CRM",
-   "location_kind": "unknown",
-   "remote": false,
-   "url": "https://careers.cintas.com/job/Mason-IT-Intern-SAP-CRM-OH-45040/1451175800/",
-   "posted": null,
-   "baseline": false,
-   "system": "pagewatch",
-   "role_band": "core",
-   "req_id": null,
-   "canonical_url": "https://careers.cintas.com/job/mason-it-intern-sap-crm-oh-45040/1451175800",
-   "first_seen": "2026-12-04",
-   "last_verified": "2026-12-04"
   },
   {
    "company_id": "348",
@@ -782,26 +742,6 @@
    "canonical_url": "https://jobs.eastman.com/job/leuna-it-specialist-%28mwd%29-06237/1457863900",
    "first_seen": "2026-12-12",
    "last_verified": "2026-12-12"
-  },
-  {
-   "company_id": "354",
-   "company": "Edison International",
-   "board": null,
-   "priority": "3",
-   "sector": "Energy",
-   "title": "Construction Project Support Specialist",
-   "location": "Construction Project Support Specialist",
-   "location_kind": "unknown",
-   "remote": false,
-   "url": "https://www.edisoncareers.com/job/24282666/construction-project-support-specialist/",
-   "posted": null,
-   "baseline": false,
-   "system": "pagewatch",
-   "role_band": "adjacent",
-   "req_id": "24282666",
-   "canonical_url": "https://www.edisoncareers.com/job/24282666/construction-project-support-specialist",
-   "first_seen": "2026-12-04",
-   "last_verified": "2026-12-04"
   },
   {
    "company_id": "365",

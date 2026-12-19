@@ -1,0 +1,47 @@
+{
+ "run_at": "2026-12-19T14:20:09+00:00",
+ "date": "2026-12-19",
+ "count": 2,
+ "jobs": [
+  {
+   "company_id": "46",
+   "company": "Rackspace Technology",
+   "board": null,
+   "priority": "1",
+   "sector": "IT services",
+   "title": "Support Technician I",
+   "location": "Support Technician I",
+   "location_kind": "unknown",
+   "remote": false,
+   "url": "https://rackspace.wd1.myworkdayjobs.com/en-US/External/job/IND-Work-from-Home-Remote/Support-Technician-I_R-24325-1",
+   "posted": null,
+   "baseline": false,
+   "system": "workday+page",
+   "role_band": "adjacent",
+   "req_id": "R-24325",
+   "canonical_url": "https://rackspace.wd1.myworkdayjobs.com/en-us/external/job/ind-work-from-home-remote/support-technician-i_r-24325-1",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19"
+  },
+  {
+   "company_id": "498",
+   "company": "Illumina",
+   "board": null,
+   "priority": "3",
+   "sector": "Technology",
+   "title": "Staff Systems Support Engineer",
+   "location": "Staff Systems Support Engineer",
+   "location_kind": "unknown",
+   "remote": false,
+   "url": "https://illumina.wd1.myworkdayjobs.com/en-US/illumina-careers/job/England---Cambridge/Staff-Systems-Support-Engineer_43523-JOB-1",
+   "posted": null,
+   "baseline": false,
+   "system": "workday+page",
+   "role_band": "stretch",
+   "req_id": null,
+   "canonical_url": "https://illumina.wd1.myworkdayjobs.com/en-us/illumina-careers/job/england---cambridge/staff-systems-support-engineer_43523-job-1",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19"
+  }
+ ]
+}

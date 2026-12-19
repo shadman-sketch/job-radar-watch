@@ -1,45 +1,46 @@
-# Watchlist run 2026-12-18
+# Watchlist run 2026-12-19
 
-- Companies checked: 1214 of 1526 answered
-- Sources with listings extracted: 1214 · page loaded but no listings found: 228 · failed: 84
+- Companies checked: 1203 of 1526 answered
+- Sources with listings extracted: 1203 · page loaded but no listings found: 248 · failed: 75
 - Duplicates removed across sources: 2
 - Age window: 14 days (jobs with a verified older post date are kept in open_now.json only)
-- Jobs read: 58527
-- Jobs matching your roles (any location): 390
-- ...of those in DFW, remote US or Austin/Houston/San Antonio: 75
-- New matching jobs: 55
-- All open matching jobs at watched companies: 73 (see open_now.json)
+- Jobs read: 57623
+- Jobs matching your roles (any location): 343
+- ...of those in DFW, remote US or Austin/Houston/San Antonio: 63
+- New matching jobs: 52
+- All open matching jobs at watched companies: 61 (see open_now.json)
 
 | System | Companies | Listings extracted | Jobs seen |
 |---|---|---|---|
-| pagewatch | 331 | 210 | 3120 |
-| greenhouse | 313 | 313 | 21225 |
-| workday+page | 257 | 155 | 1433 |
-| ashby | 152 | 152 | 7807 |
-| lever | 77 | 77 | 3848 |
+| pagewatch | 331 | 217 | 3354 |
+| greenhouse | 313 | 313 | 21181 |
+| workday+page | 267 | 173 | 1611 |
+| ashby | 152 | 152 | 7753 |
+| lever | 77 | 77 | 3856 |
 | icims | 66 | 0 | 0 |
-| phenom | 62 | 62 | 141 |
-| smartrecruiters | 60 | 60 | 12059 |
-| jobvite | 43 | 43 | 669 |
-| oracle | 39 | 39 | 2373 |
-| workday | 30 | 24 | 1435 |
-| workable | 27 | 27 | 470 |
-| eightfold+page | 18 | 17 | 260 |
-| ultipro | 11 | 11 | 210 |
-| greenhouse+page | 9 | 3 | 81 |
-| phenom+page | 6 | 6 | 80 |
+| phenom | 62 | 62 | 139 |
+| smartrecruiters | 60 | 60 | 12092 |
+| jobvite | 43 | 43 | 677 |
+| oracle | 37 | 37 | 2199 |
+| workable+page | 27 | 1 | 3 |
+| workday | 20 | 15 | 844 |
+| eightfold+page | 18 | 16 | 249 |
+| ultipro | 11 | 11 | 218 |
+| greenhouse+page | 9 | 3 | 83 |
+| phenom+page | 6 | 6 | 70 |
 | ashby+page | 5 | 0 | 0 |
 | adp | 4 | 4 | 29 |
 | breezy | 3 | 3 | 28 |
-| ultipro+page | 2 | 2 | 537 |
-| recruitee | 2 | 2 | 43 |
+| ultipro+page | 2 | 2 | 524 |
+| recruitee | 2 | 2 | 42 |
+| oracle+page | 2 | 2 | 17 |
 | lever+page | 2 | 0 | 0 |
-| rippling | 2 | 2 | 825 |
+| rippling | 2 | 2 | 821 |
 | recruitee+page | 1 | 0 | 0 |
 | eightfold | 1 | 1 | 31 |
 | rippling+page | 1 | 0 | 0 |
 | breezy+page | 1 | 0 | 0 |
-| board | 1 | 1 | 1823 |
+| board | 1 | 1 | 1802 |
 
 ## Needs attention (priority 1-2, no listings extracted)
 
@@ -55,10 +56,9 @@
 - JPS Health Network (pagewatch): no_listings_found · last success: never
 - Motion Recruitment (pagewatch): no_listings_found · last success: never
 - NTT DATA (icims): failed - blocked by bot check · last success: never
-- Stream Data Centers (pagewatch): no_listings_found · last success: never
+- Stream Data Centers (pagewatch): failed - Error · last success: never
 - The Container Store (icims): failed - blocked by bot check · last success: never
 - Toyota North America (workday+page): no_listings_found · last success: 2026-12-17
-- World Wide Technology (pagewatch): no_listings_found · last success: 2026-12-17
 - American Airlines (pagewatch): no_listings_found · last success: never
 - Bell Textron (pagewatch): no_listings_found · last success: never
 - Cinemark Holdings (pagewatch): no_listings_found · last success: never
@@ -71,9 +71,8 @@
 - Fort Worth ISD (pagewatch): no_listings_found · last success: 2026-11-30
 - General Motors (pagewatch): no_listings_found · last success: never
 - Medical City Healthcare (HCA) (pagewatch): no_listings_found · last success: never
-- NCTCOG (pagewatch): failed - TimeoutError · last success: 2026-12-17
 - Range Resources (pagewatch): no_listings_found · last success: never
-- Southern Methodist University (pagewatch): failed - TimeoutError · last success: 2026-11-26
+- Southern Methodist University (pagewatch): no_listings_found · last success: 2026-11-26
 - Tarrant County (pagewatch): failed - TimeoutError · last success: 2026-12-17
 - Texas Christian University (pagewatch): no_listings_found · last success: never
 - TravelCenters of America (pagewatch): no_listings_found · last success: never
@@ -115,12 +114,9 @@
 - **Data Center Technician** — Amazon (Data Center Technician)  https://atoz.amazon/en-us/jobs/job/10631766
 - **Data Center Technician, DCC Communities** — Amazon (Data Center Technician, DCC Communities)  https://atoz.amazon/en-us/jobs/job/10633286
 - **Marketing Technology Specialist** — Ametek (Marketing Technology Specialist)  https://jobs.ametek.com/job/Bangalore-Marketing-Technology-Specialist-KA-560048/1440850500/
-- **Business Analyst/ IT Specialist** — Autoliv (Business Analyst/ IT Specialist)  https://careerunitedstates.autoliv.com/jobs/8398876-business-analyst-it-specialist
 - **Digital Workplace Technician** — C&S Wholesale Grocers (Digital Workplace Technician)  https://careers.cswg.com/sheboygan-wi/digital-workplace-technician/899CD83C6E514B43A0DE3052E8B01074/job/
-- **IT Intern - SAP CRM** — Cintas (IT Intern - SAP CRM)  https://careers.cintas.com/job/Mason-IT-Intern-SAP-CRM-OH-45040/1451175800/
 - **Business Support Specialist** — Eastman Chemical (Business Support Specialist)  https://jobs.eastman.com/job/Pudong-New-Area-Business-Support-Specialist-SH-201210/1457052000/
 - **IT Specialist (m/w/d)** — Eastman Chemical (IT Specialist (m/w/d))  https://jobs.eastman.com/job/Leuna-IT-Specialist-%28mwd%29-06237/1457863900/
-- **Construction Project Support Specialist** — Edison International (Construction Project Support Specialist)  https://www.edisoncareers.com/job/24282666/construction-project-support-specialist/
 - **Technical Support Representative II** — EnerSys (Technical Support Representative II)  https://jobs.enersys.com/job/Bellingham-Technical-Support-Representative-II-WA-98226/1445743433/
 - **IT Help Desk** — Ensign Group (IT Help Desk)  https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d080d90be90180dd1b6d6300d7&id=8a78839fa2397dff01a2428863246aeb&source=&lang=en
 - **Cybersecurity Analyst I-II** — Entergy (Cybersecurity Analyst I-II)  https://jobs.entergy.com/job/Woodlands-Cybersecurity-Analyst-I-II-Texa/1457876200/
