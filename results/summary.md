@@ -1,46 +1,45 @@
-# Watchlist run 2026-12-19
+# Watchlist run 2026-12-20
 
-- Companies checked: 1203 of 1526 answered
-- Sources with listings extracted: 1203 · page loaded but no listings found: 248 · failed: 75
+- Companies checked: 1220 of 1526 answered
+- Sources with listings extracted: 1220 · page loaded but no listings found: 228 · failed: 78
 - Duplicates removed across sources: 2
 - Age window: 14 days (jobs with a verified older post date are kept in open_now.json only)
-- Jobs read: 57623
-- Jobs matching your roles (any location): 343
-- ...of those in DFW, remote US or Austin/Houston/San Antonio: 63
-- New matching jobs: 52
-- All open matching jobs at watched companies: 61 (see open_now.json)
+- Jobs read: 58046
+- Jobs matching your roles (any location): 361
+- ...of those in DFW, remote US or Austin/Houston/San Antonio: 67
+- New matching jobs: 48
+- All open matching jobs at watched companies: 65 (see open_now.json)
 
 | System | Companies | Listings extracted | Jobs seen |
 |---|---|---|---|
-| pagewatch | 331 | 217 | 3354 |
-| greenhouse | 313 | 313 | 21181 |
-| workday+page | 267 | 173 | 1611 |
-| ashby | 152 | 152 | 7753 |
-| lever | 77 | 77 | 3856 |
+| pagewatch | 331 | 222 | 3400 |
+| greenhouse | 313 | 313 | 21167 |
+| workday+page | 266 | 158 | 1348 |
+| ashby | 152 | 152 | 7752 |
+| lever | 77 | 77 | 3857 |
 | icims | 66 | 0 | 0 |
-| phenom | 62 | 62 | 139 |
-| smartrecruiters | 60 | 60 | 12092 |
+| phenom | 61 | 61 | 138 |
+| smartrecruiters | 60 | 60 | 12083 |
 | jobvite | 43 | 43 | 677 |
-| oracle | 37 | 37 | 2199 |
-| workable+page | 27 | 1 | 3 |
-| workday | 20 | 15 | 844 |
-| eightfold+page | 18 | 16 | 249 |
+| oracle | 39 | 39 | 2374 |
+| workable | 27 | 27 | 469 |
+| workday | 21 | 16 | 868 |
+| eightfold+page | 18 | 17 | 257 |
 | ultipro | 11 | 11 | 218 |
 | greenhouse+page | 9 | 3 | 83 |
-| phenom+page | 6 | 6 | 70 |
+| phenom+page | 7 | 6 | 79 |
 | ashby+page | 5 | 0 | 0 |
 | adp | 4 | 4 | 29 |
 | breezy | 3 | 3 | 28 |
-| ultipro+page | 2 | 2 | 524 |
+| ultipro+page | 2 | 2 | 527 |
 | recruitee | 2 | 2 | 42 |
-| oracle+page | 2 | 2 | 17 |
 | lever+page | 2 | 0 | 0 |
 | rippling | 2 | 2 | 821 |
 | recruitee+page | 1 | 0 | 0 |
 | eightfold | 1 | 1 | 31 |
 | rippling+page | 1 | 0 | 0 |
 | breezy+page | 1 | 0 | 0 |
-| board | 1 | 1 | 1802 |
+| board | 1 | 1 | 1798 |
 
 ## Needs attention (priority 1-2, no listings extracted)
 
@@ -56,6 +55,7 @@
 - JPS Health Network (pagewatch): no_listings_found · last success: never
 - Motion Recruitment (pagewatch): no_listings_found · last success: never
 - NTT DATA (icims): failed - blocked by bot check · last success: never
+- Rackspace Technology (workday+page): no_listings_found · last success: 2026-12-19
 - Stream Data Centers (pagewatch): failed - Error · last success: never
 - The Container Store (icims): failed - blocked by bot check · last success: never
 - Toyota North America (workday+page): no_listings_found · last success: 2026-12-17
@@ -65,7 +65,6 @@
 - City of Dallas (workday+page): no_listings_found · last success: 2026-12-09
 - Core-Mark Holding (pagewatch): no_listings_found · last success: never
 - D.R. Horton (pagewatch): no_listings_found · last success: never
-- Dallas County (pagewatch): failed - TimeoutError · last success: 2026-12-17
 - Dallas ISD (pagewatch): no_listings_found · last success: 2026-11-30
 - E*Trade Financial (pagewatch): failed - Error · last success: never
 - Fort Worth ISD (pagewatch): no_listings_found · last success: 2026-11-30
@@ -73,10 +72,11 @@
 - Medical City Healthcare (HCA) (pagewatch): no_listings_found · last success: never
 - Range Resources (pagewatch): no_listings_found · last success: never
 - Southern Methodist University (pagewatch): no_listings_found · last success: 2026-11-26
-- Tarrant County (pagewatch): failed - TimeoutError · last success: 2026-12-17
 - Texas Christian University (pagewatch): no_listings_found · last success: never
+- Texas Instruments (pagewatch): no_listings_found · last success: 2026-12-19
 - TravelCenters of America (pagewatch): no_listings_found · last success: never
 - University of Texas at Dallas (pagewatch): no_listings_found · last success: never
+- Vanguard (workday+page): no_listings_found · last success: 2026-12-19
 
 ## New matches
 
@@ -100,6 +100,7 @@
 - **IT Helpdesk Specialist 2** — Natera (Austin, TX) 2026-12-08 https://job-boards.greenhouse.io/natera/jobs/6279967004
 - **IT Service Desk Technician** — Primoris Services (Pearland, TX) 2026-12-17 https://prim.wd108.myworkdayjobs.com/Primoris/job/Pearland-TX/IT-Service-Desk-Technician_JR103718
 - **EDI Business Support Specialist** — AbbVie (Austin, TX, us) 2026-12-14 https://jobs.smartrecruiters.com/abbvie/3743990017428686
+- **Property Systems Technician** — Marriott International (San Antonio, TX, United States) 2026-12-18 https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26164354
 - **Site Support Specialist** — Vertiv Holdings (Red Oak, TX, United States) 2026-12-09 https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285693
 - **Graduate Cyber Security Analyst (Cyber Academy)** — McKesson (Graduate Cyber Security Analyst (Cyber Academy))  https://careers.mckesson.com/en/job/cork/graduate-cyber-security-analyst-cyber-academy/733/104755335104
 - **Desktop Support Analyst** — Robert Half (Desktop Support Analyst)  https://www.roberthalf.com/us/en/job/houston-tx/desktop-support-analyst/04130-0013549054-usen
@@ -117,14 +118,9 @@
 - **Digital Workplace Technician** — C&S Wholesale Grocers (Digital Workplace Technician)  https://careers.cswg.com/sheboygan-wi/digital-workplace-technician/899CD83C6E514B43A0DE3052E8B01074/job/
 - **Business Support Specialist** — Eastman Chemical (Business Support Specialist)  https://jobs.eastman.com/job/Pudong-New-Area-Business-Support-Specialist-SH-201210/1457052000/
 - **IT Specialist (m/w/d)** — Eastman Chemical (IT Specialist (m/w/d))  https://jobs.eastman.com/job/Leuna-IT-Specialist-%28mwd%29-06237/1457863900/
-- **Technical Support Representative II** — EnerSys (Technical Support Representative II)  https://jobs.enersys.com/job/Bellingham-Technical-Support-Representative-II-WA-98226/1445743433/
-- **IT Help Desk** — Ensign Group (IT Help Desk)  https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d080d90be90180dd1b6d6300d7&id=8a78839fa2397dff01a2428863246aeb&source=&lang=en
 - **Cybersecurity Analyst I-II** — Entergy (Cybersecurity Analyst I-II)  https://jobs.entergy.com/job/Woodlands-Cybersecurity-Analyst-I-II-Texa/1457876200/
 - **APPLICATION SUPPORT & HARDWARE TECHNICIAN (F/M/D) Woking, GBR** — IDEX (APPLICATION SUPPORT & HARDWARE TECHNICIAN (F/M/D) Woking, GBR)  https://idexcorporation.jobs/woking-gbr/application-support-hardware-technician-fmd/2719151237394615865E31642920CA68/job/
-- **Technical Support Representative - Jack Henry Deposit Escrow and Sweeps** — Jack Henry & Associates (Technical Support Representative - Jack Henry Deposit Escrow and Sweeps)  https://careers.jackhenry.com/job/monett/technical-support-representative-jack-henry-deposit-escrow-and-sweeps/42859/104189320640
-- **Technical Support Representative: ImageCenter Support** — Jack Henry & Associates (Technical Support Representative: ImageCenter Support)  https://careers.jackhenry.com/job/allen/technical-support-representative-imagecenter-support/42859/103418454192
 - **Cybersecurity Analyst Intern - Summer 2027** — Jack Henry & Associates (Cybersecurity Analyst Intern - Summer 2027)  https://careers.jackhenry.com/job/united-states/cybersecurity-analyst-intern-summer-2027/42859/104649114944
-- **Site IT Support Analyst I** — Lear (Site IT Support Analyst I)  https://jobs.lear.com/job/San-Luis-Potosi-Site-IT-Support-Analyst-I-San-78395/1463630633/
 - **Site IT Support Analyst** — Lear (Site IT Support Analyst)  https://jobs.lear.com/job/Detroit-Site-IT-Support-Analyst-MI-48234/1463960133/
 - **IT Specialist** — Lear (IT Specialist)  https://jobs.lear.com/job/Plavecky-Stvrtok-IT-Specialist-900-68/1465050933/
 - **Cross Domain Solution/Computer Network Technician** — Leidos Holdings (Cross Domain Solution/Computer Network Technician)  https://careers.leidos.com/job/john-c-stennis-space-center/cross-domain-solution-computer-network-technician/46819/104759587520
