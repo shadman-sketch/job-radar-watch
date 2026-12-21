@@ -1,0 +1,27 @@
+{
+ "run_at": "2026-12-21T18:00:06+00:00",
+ "date": "2026-12-21",
+ "count": 1,
+ "jobs": [
+  {
+   "company_id": "1086",
+   "company": "Cubic corporation",
+   "board": null,
+   "priority": "4",
+   "sector": "Technology / media / other",
+   "title": "Service Desk Technician",
+   "location": "Service Desk Technician",
+   "location_kind": "unknown",
+   "remote": false,
+   "url": "https://cubic.wd1.myworkdayjobs.com/en-US/cubic_global_careers/job/IND-Hyderabad-Aparna/Service-Desk-Technician_REQ_49989",
+   "posted": null,
+   "baseline": false,
+   "system": "workday+page",
+   "role_band": "core",
+   "req_id": null,
+   "canonical_url": "https://cubic.wd1.myworkdayjobs.com/en-us/cubic_global_careers/job/ind-hyderabad-aparna/service-desk-technician_req_49989",
+   "first_seen": "2026-12-21",
+   "last_verified": "2026-12-21"
+  }
+ ]
+}

@@ -1,63 +1,63 @@
-# Watchlist run 2026-12-20
+# Watchlist run 2026-12-21
 
-- Companies checked: 1220 of 1526 answered
-- Sources with listings extracted: 1220 · page loaded but no listings found: 228 · failed: 78
+- Companies checked: 1234 of 1526 answered
+- Sources with listings extracted: 1234 · page loaded but no listings found: 213 · failed: 79
 - Duplicates removed across sources: 2
 - Age window: 14 days (jobs with a verified older post date are kept in open_now.json only)
-- Jobs read: 58046
-- Jobs matching your roles (any location): 361
-- ...of those in DFW, remote US or Austin/Houston/San Antonio: 67
+- Jobs read: 58091
+- Jobs matching your roles (any location): 346
+- ...of those in DFW, remote US or Austin/Houston/San Antonio: 61
 - New matching jobs: 48
-- All open matching jobs at watched companies: 65 (see open_now.json)
+- All open matching jobs at watched companies: 59 (see open_now.json)
 
 | System | Companies | Listings extracted | Jobs seen |
 |---|---|---|---|
-| pagewatch | 331 | 222 | 3400 |
-| greenhouse | 313 | 313 | 21167 |
-| workday+page | 266 | 158 | 1348 |
-| ashby | 152 | 152 | 7752 |
-| lever | 77 | 77 | 3857 |
+| pagewatch | 331 | 223 | 3359 |
+| greenhouse | 313 | 313 | 21125 |
+| workday+page | 268 | 172 | 1523 |
+| ashby | 152 | 152 | 7700 |
+| lever | 77 | 77 | 3862 |
 | icims | 66 | 0 | 0 |
-| phenom | 61 | 61 | 138 |
-| smartrecruiters | 60 | 60 | 12083 |
-| jobvite | 43 | 43 | 677 |
-| oracle | 39 | 39 | 2374 |
-| workable | 27 | 27 | 469 |
-| workday | 21 | 16 | 868 |
-| eightfold+page | 18 | 17 | 257 |
-| ultipro | 11 | 11 | 218 |
-| greenhouse+page | 9 | 3 | 83 |
+| phenom | 61 | 61 | 139 |
+| smartrecruiters | 60 | 60 | 12062 |
+| jobvite | 43 | 43 | 674 |
+| oracle | 39 | 39 | 2382 |
+| workable | 27 | 27 | 472 |
+| workday | 19 | 15 | 865 |
+| eightfold+page | 18 | 17 | 258 |
+| ultipro | 11 | 11 | 219 |
+| greenhouse+page | 9 | 3 | 84 |
 | phenom+page | 7 | 6 | 79 |
 | ashby+page | 5 | 0 | 0 |
 | adp | 4 | 4 | 29 |
 | breezy | 3 | 3 | 28 |
-| ultipro+page | 2 | 2 | 527 |
+| ultipro+page | 2 | 2 | 523 |
 | recruitee | 2 | 2 | 42 |
 | lever+page | 2 | 0 | 0 |
-| rippling | 2 | 2 | 821 |
+| rippling | 2 | 2 | 810 |
 | recruitee+page | 1 | 0 | 0 |
-| eightfold | 1 | 1 | 31 |
+| eightfold | 1 | 1 | 30 |
 | rippling+page | 1 | 0 | 0 |
 | breezy+page | 1 | 0 | 0 |
-| board | 1 | 1 | 1798 |
+| board | 1 | 1 | 1826 |
 
 ## Needs attention (priority 1-2, no listings extracted)
 
 - AT&T (workday+page): no_listings_found · last success: 2026-12-09
-- Allied Universal (icims): failed - blocked by bot check · last success: never
+- Allied Universal (icims): failed - Error · last success: never
 - Bank of America (workday+page): no_listings_found · last success: 2026-11-05
 - Calance (pagewatch): no_listings_found · last success: never
-- Charles Schwab (icims): failed - blocked by bot check · last success: never
+- Charles Schwab (icims): failed - Error · last success: never
 - CompuCom (pagewatch): no_listings_found · last success: never
 - Genesis10 (pagewatch): no_listings_found · last success: never
 - Insight Enterprises (pagewatch): no_listings_found · last success: never
 - JPMorgan Chase (pagewatch): no_listings_found · last success: never
 - JPS Health Network (pagewatch): no_listings_found · last success: never
 - Motion Recruitment (pagewatch): no_listings_found · last success: never
-- NTT DATA (icims): failed - blocked by bot check · last success: never
+- NTT DATA (icims): failed - Error · last success: never
 - Rackspace Technology (workday+page): no_listings_found · last success: 2026-12-19
 - Stream Data Centers (pagewatch): failed - Error · last success: never
-- The Container Store (icims): failed - blocked by bot check · last success: never
+- The Container Store (icims): failed - Error · last success: never
 - Toyota North America (workday+page): no_listings_found · last success: 2026-12-17
 - American Airlines (pagewatch): no_listings_found · last success: never
 - Bell Textron (pagewatch): no_listings_found · last success: never
@@ -73,7 +73,6 @@
 - Range Resources (pagewatch): no_listings_found · last success: never
 - Southern Methodist University (pagewatch): no_listings_found · last success: 2026-11-26
 - Texas Christian University (pagewatch): no_listings_found · last success: never
-- Texas Instruments (pagewatch): no_listings_found · last success: 2026-12-19
 - TravelCenters of America (pagewatch): no_listings_found · last success: never
 - University of Texas at Dallas (pagewatch): no_listings_found · last success: never
 - Vanguard (workday+page): no_listings_found · last success: 2026-12-19
