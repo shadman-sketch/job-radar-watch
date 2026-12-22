@@ -1,18 +1,33 @@
-name: Diagnostic probe (no commits)
+name: Dry run on a claude/ branch (no commits)
 on:
   push:
     branches: ["claude/**"]
-    paths: ["tools/**", ".github/workflows/probe.yml"]
-  workflow_dispatch:
+    paths: ["checker/**", "data/settings.json", ".github/workflows/probe.yml"]
 permissions:
   contents: read
 jobs:
-  probe:
+  dryrun:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: {python-version: "3.12"}
-      - run: pip install requests==2.32.3 playwright==1.47.0 && python -m playwright install --with-deps chromium
-      - run: python tools/wd_test.py 2>&1 | grep PART | cut -c1-900 | sed "s/^/::notice::/"
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
+      - run: python checker/run.py > /dev/null 2>&1 || true
+      - name: Report (annotations)
+        run: |
+          python3 - <<'PY'
+          import json, collections
+          s = open("results/summary.md").read().splitlines()
+          keep = [l for l in s if l.startswith("- ")][:9]
+          print("::notice::SUMMARY " + " || ".join(keep)[:900])
+          st = json.load(open("results/status.json"))
+          fe = sum(1 for v in st.values() if v.get("feed_error"))
+          print("::notice::STATUS states " + json.dumps(collections.Counter(v["state"] for v in st.values())) + f" | with feed_error {fe}")
+          r = json.load(open("results/relocation.json"))
+          print("::notice::RELOCATION " + json.dumps({"count": r["count"], "by_metro": collections.Counter(j["metro"] for j in r["jobs"])}))
+          l = json.load(open("results/latest.json")); o = json.load(open("results/open_now.json"))
+          print("::notice::FORMAT latest keys " + ",".join(sorted(l)) + " | job keys " + ",".join(sorted(l["jobs"][0])) if l["jobs"] else "::notice::FORMAT latest has no jobs")
+          print("::notice::FORMAT open_now keys " + ",".join(sorted(o)) + " | job keys " + ",".join(sorted(o["jobs"][0]) if o["jobs"] else ""))
+          PY
