@@ -157,8 +157,15 @@ def main():
 
     results = {}
     started = time.time()
-    with ThreadPoolExecutor(20) as ex:
-        for c, cfg, jobs, err in ex.map(lambda a: fetch(*a), feed_items):
+    # Workday gets its own slow lane (4 workers) so it doesn't trip rate limits; everything else stays at 20.
+    wd_items = [x for x in feed_items if x[1].get("adapter") == "workday"]
+    other_items = [x for x in feed_items if x[1].get("adapter") != "workday"]
+    with ThreadPoolExecutor(20) as ex, ThreadPoolExecutor(4) as wd_ex:
+        wd_futs = [wd_ex.submit(fetch, *a) for a in wd_items]
+        for c, cfg, jobs, err in ex.map(lambda a: fetch(*a), other_items):
+            results[c["id"]] = (cfg, jobs, err)
+        for f in wd_futs:
+            c, cfg, jobs, err = f.result()
             results[c["id"]] = (cfg, jobs, err)
     print(f"feeds: {len(feed_items)} companies in {time.time() - started:.0f}s")
     failed = [cid for cid, (cfg, jobs, err) in results.items() if err]
@@ -170,7 +177,7 @@ def main():
     for cid, (jobs, err) in pagewatch(page_items).items():
         prev = results.get(cid)
         if prev and prev[2] and err is None:  # fallback worked for a failed feed
-            results[cid] = ({"adapter": prev[0]["adapter"] + "+page"}, jobs, None)
+            results[cid] = ({"adapter": prev[0]["adapter"] + "+page", "feed_error": prev[2]}, jobs, None)
         elif not prev:
             results[cid] = ({"adapter": "icims" if cid in icims else "pagewatch"}, jobs, err)
     print(f"pages: {len(page_items)} companies in {time.time() - started:.0f}s")
@@ -203,6 +210,8 @@ def main():
         st = {"company": c["company"], "adapter": adapter, "ok": err is None, "state": state,
               "extracted": extracted, "last_success": last_ok, "error": err, "jobs": len(jobs or []),
               "role_matches": 0, "matches": 0, "dupes": 0, "priority": c.get("priority")}
+        if cfg.get("feed_error"):
+            st["feed_error"] = cfg["feed_error"]  # the feed failed; listings (if any) came from the page fallback
         for j in jobs or []:
             title = (j.get("title") or "").strip()
             if not title_ok(title):

@@ -9,10 +9,10 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install requests==2.32.3
-      - run: python tools/wd_probe.py 40 2>&1 | cut -c1-900 | sed "s/^/::notice::/"
+      - run: python tools/wd_test.py 2>&1 | tail -3 | cut -c1-900 | sed "s/^/::notice::/"
