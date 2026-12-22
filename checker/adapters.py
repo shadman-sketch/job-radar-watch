@@ -3,7 +3,6 @@
 import html
 import json
 import re
-import time
 from urllib.parse import urljoin, urlparse, quote
 
 SEARCH_TERMS = ["help desk", "service desk", "desktop support", "IT support", "IT technician",
@@ -155,37 +154,14 @@ def rippling(s, c):
 
 # ---------- keyword-search systems (query a few terms instead of downloading everything) ----------
 
-# Workday rate-limits bare API calls from cloud IPs (HTTP 429 on wd1/wd3/wd5 since mid-Nov 2026).
-# A request that first loads the careers page (cookies) and sends Origin/Referer is answered normally,
-# and a 429 clears after about a minute. Fewer, broader terms keep the request count down.
-WORKDAY_TERMS = ["help desk", "service desk", "desktop support", "IT support", "technician",
-                 "technical support", "IT specialist", "IT intern"]
-
-
-class RateLimited(Exception):
-    pass
-
-
 def workday(s, c):
     host, tenant, site = c["host"], c["tenant"], c["site"]
     api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
-    page = f"https://{host}/{site}"
-    try:
-        s.get(page, timeout=TIMEOUT, headers={"Accept": "text/html"})  # sets the session cookies
-    except Exception:  # noqa: BLE001 - the API call below decides success
-        pass
-    hdr = {"Accept": "application/json", "Content-Type": "application/json", "Origin": f"https://{host}", "Referer": page}
     seen, out = set(), []
-    for term in WORKDAY_TERMS:
-        for attempt in range(3):
-            r = s.post(api, json={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": term}, headers=hdr, timeout=TIMEOUT)
-            if r.status_code != 429:
-                break
-            time.sleep(30 * (attempt + 1))
-        if r.status_code == 429:
-            raise RateLimited(f"HTTP 429 from {host} after retries")
-        r.raise_for_status()
-        for j in r.json().get("jobPostings", []) or []:
+    for term in SEARCH_TERMS:
+        data = _post(s, api, {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": term},
+                     headers={"Accept": "application/json"}).json()
+        for j in data.get("jobPostings", []) or []:
             path = j.get("externalPath")
             if not path or path in seen:
                 continue
@@ -195,7 +171,6 @@ def workday(s, c):
                 "remote": "remote" in (j.get("locationsText", "") + " " + j.get("remoteType", "")).lower(),
                 "url": f"https://{host}/{site}{path}", "posted": j.get("postedOn"),
             })
-        time.sleep(0.5)
     return out
 
 
