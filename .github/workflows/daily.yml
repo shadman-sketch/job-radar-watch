@@ -2,7 +2,11 @@ name: Daily watchlist check
 
 on:
   schedule:
-    - cron: "15 8 * * *"    # 08:15 UTC = 3:15 AM CDT / 2:15 AM CST, well before the 6:52 AM dashboard update
+    # GitHub starts scheduled runs 6-13 hours late on busy days (seen Nov-Dec 2026), so a single
+    # nightly slot often finished after the 6:52 AM CT dashboard run. Offer a slot every 4 hours;
+    # the gate step below skips any slot that comes less than 10 hours after the last completed run,
+    # so this still does about two real checks a day.
+    - cron: "7 */4 * * *"
   push:
     branches: [main]
     paths: ["checker/**", "data/companies.csv", ".github/workflows/**", "requirements.txt"]
@@ -27,23 +31,36 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Gate (skip a scheduled slot if results are under 10 hours old)
+        id: gate
+        run: |
+          last=$(python3 -c "import json,datetime as d;print(int(d.datetime.fromisoformat(json.load(open('results/latest.json'))['run_at']).timestamp()))" 2>/dev/null || echo 0)
+          age=$(( $(date +%s) - last ))
+          echo "last run $(( age / 3600 )) h ago"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$age" -lt 36000 ]; then echo "skip=true" >> "$GITHUB_OUTPUT"; else echo "skip=false" >> "$GITHUB_OUTPUT"; fi
+
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.skip != 'true'
         with:
           python-version: "3.12"
           cache: pip
 
       - name: Install
+        if: steps.gate.outputs.skip != 'true'
         run: |
           pip install -r requirements.txt
           python -m playwright install --with-deps chromium
 
       - name: Detect job systems (new or unresolved companies only)
+        if: steps.gate.outputs.skip != 'true'
         run: python checker/discover.py ${{ github.event.inputs.rediscover_all == 'true' && '--all' || '' }}
 
       - name: Check every company
+        if: steps.gate.outputs.skip != 'true'
         run: python checker/run.py
 
       - name: Save results
+        if: steps.gate.outputs.skip != 'true'
         run: |
           git config user.name "watchlist-bot"
           git config user.email "watchlist-bot@users.noreply.github.com"

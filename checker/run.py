@@ -28,6 +28,17 @@ RES = ROOT / "results"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
 SETTINGS = json.loads((ROOT / "data/settings.json").read_text()) if (ROOT / "data/settings.json").exists() else {}
 FRESH_DAYS = int(SETTINGS.get("fresh_days", 14))
+# Relocation destinations (only for roles starting after graduation). Matches go to results/relocation.json,
+# a separate file, so latest.json / open_now.json keep exactly their existing meaning for other readers.
+RELOC = {m: re.compile("|".join(p for p in pats), re.I) for m, pats in (SETTINGS.get("relocation_metros") or {}).items()}
+
+
+def relocation_metro(location):
+    loc = location or ""
+    for metro, rx in RELOC.items():
+        if rx.search(loc):
+            return metro
+    return None
 NAV_WORDS = re.compile(r"^(jobs?|careers?|search( jobs)?|view (all )?(jobs|openings)|apply( now)?|join (us|our team)|"
                        r"open positions|all jobs|benefits|culture|students?|internships?|life at .*|our teams?)$", re.I)
 
@@ -195,7 +206,7 @@ def main():
             print(f"board {bd['name']}: {len(jobs or [])} jobs in {time.time() - started:.0f}s {err or ''}")
 
     prev_status = json.loads((RES / "status.json").read_text()) if (RES / "status.json").exists() else {}
-    latest, status, open_now = [], {}, []
+    latest, status, open_now, relocation = [], {}, [], []
     canon_seen = {}
     dupes_removed = 0
     for cid, (cfg, jobs, err) in results.items():
@@ -222,6 +233,13 @@ def main():
                 if kind is None and not other_place(j.get("location") or title):
                     kind = "unknown"
             if kind is None:
+                metro = relocation_metro(j.get("location"))
+                if metro:
+                    relocation.append({"company": j.get("company") or c["company"], "board": c.get("board"), "priority": c["priority"],
+                                       "title": title, "role_band": role_band(title), "location": j.get("location") or "", "metro": metro,
+                                       "url": j.get("url"), "canonical_url": canon_url(j.get("url")), "req_id": req_id(j.get("url")),
+                                       "posted": None if page_only else parse_date(j.get("posted")), "last_verified": today.isoformat(),
+                                       "system": adapter})
                 continue
             st["matches"] += 1
             co_name = j.get("company") or c["company"]
@@ -292,6 +310,7 @@ def main():
     open_now.sort(key=lambda x: (order.get(x["location_kind"], 9), x["priority"], x["company"]))
     (RES / "open_now.json").write_text(json.dumps({"date": today.isoformat(), "count": len(open_now), "jobs": open_now}, indent=1))
     (RES / "status.json").write_text(json.dumps(status, indent=1, sort_keys=True))
+    (RES / "relocation.json").write_text(json.dumps({"date": today.isoformat(), "note": "Open matching roles in approved relocation metros; for starts after May 2027 graduation.", "count": len(relocation), "jobs": relocation}, indent=1))
 
     ok = sum(1 for s in status.values() if s["extracted"])
     no_list = [s for s in status.values() if s["state"] == "no_listings_found"]

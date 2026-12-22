@@ -1,1 +1,61 @@
-{"fresh_days": 14}
+{
+ "fresh_days": 14,
+ "relocation_metros": {
+  "New York": [
+   "new york",
+   "nyc",
+   "brooklyn",
+   "manhattan",
+   "queens",
+   "bronx",
+   "jersey city"
+  ],
+  "Virginia / DC": [
+   "virginia",
+   "\\bva\\b",
+   "arlington, va",
+   "reston",
+   "herndon",
+   "mclean",
+   "alexandria",
+   "richmond",
+   "norfolk",
+   "chantilly",
+   "fairfax",
+   "washington, dc",
+   "washington dc",
+   "\\bd\\.?c\\.?\\b"
+  ],
+  "San Diego": [
+   "san diego"
+  ],
+  "San Francisco Bay Area": [
+   "san francisco",
+   "oakland",
+   "san jose",
+   "palo alto",
+   "mountain view",
+   "sunnyvale",
+   "santa clara",
+   "redwood city"
+  ],
+  "Florida": [
+   "florida",
+   "\\bfl\\b",
+   "miami",
+   "orlando",
+   "tampa",
+   "jacksonville",
+   "fort lauderdale"
+  ],
+  "Arizona": [
+   "arizona",
+   "\\baz\\b",
+   "phoenix",
+   "scottsdale",
+   "tempe",
+   "chandler",
+   "mesa"
+  ]
+ }
+}
