@@ -1,0 +1,26 @@
+# Isolated test workflow. Runs only when lab/run_* changes on claude/discovery-v2. Never touches main or results/.
+name: Discovery v2 lab (isolated)
+on:
+  push:
+    branches: ["claude/discovery-v2"]
+    paths: ["lab/run_*"]
+permissions:
+  contents: write
+concurrency: {group: discovery-v2-lab, cancel-in-progress: false}
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
+      - run: bash lab/run_current.sh
+      - name: Save output to the data branch only
+        if: always()
+        run: |
+          git config user.name "watchlist-bot"; git config user.email "watchlist-bot@users.noreply.github.com"
+          mv lab_out /tmp/lab_out; git fetch origin claude/discovery-v2-data || true
+          if git rev-parse -q --verify origin/claude/discovery-v2-data; then git checkout -f -B claude/discovery-v2-data origin/claude/discovery-v2-data; else git checkout --orphan claude/discovery-v2-data; git rm -rfq .; fi
+          cp /tmp/lab_out/* . ; git add *.json* ; git commit -m "Lab output $(date -u +%FT%TZ)"; git push origin claude/discovery-v2-data
