@@ -1,0 +1,352 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Sync pilot (synthetic data only)",
+ "oneOf": [
+  {
+   "$ref": "#/$defs/handoff"
+  },
+  {
+   "$ref": "#/$defs/status"
+  }
+ ],
+ "$defs": {
+  "time": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d(:\\d\\d)?(Z|[+-]\\d\\d:\\d\\d)$"
+  },
+  "job_id": {
+   "type": "string",
+   "pattern": "^pilot:example-\\d\\d:\\d{4}$"
+  },
+  "job": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "job_id",
+    "also_known_as",
+    "similar_key",
+    "employer",
+    "title",
+    "requisition_id",
+    "url",
+    "location",
+    "listing",
+    "qualification",
+    "eligibility",
+    "readiness",
+    "hold",
+    "priority"
+   ],
+   "properties": {
+    "job_id": {
+     "$ref": "#/$defs/job_id"
+    },
+    "also_known_as": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "similar_key": {
+     "type": "string"
+    },
+    "employer": {
+     "type": "string",
+     "pattern": "\\(synthetic\\)$"
+    },
+    "title": {
+     "type": "string"
+    },
+    "requisition_id": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "url": {
+     "type": "string",
+     "pattern": "^https://example\\.com/"
+    },
+    "location": {
+     "type": "string"
+    },
+    "listing": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "status",
+      "last_verified"
+     ],
+     "properties": {
+      "status": {
+       "enum": [
+        "verified_open",
+        "unconfirmed",
+        "confirmed_closed"
+       ]
+      },
+      "last_verified": {
+       "$ref": "#/$defs/time"
+      }
+     }
+    },
+    "qualification": {
+     "enum": [
+      "qualified",
+      "open_points",
+      "not_reviewed"
+     ]
+    },
+    "eligibility": {
+     "enum": [
+      "no_conflict_found",
+      "unknown",
+      "needs_answer"
+     ]
+    },
+    "readiness": {
+     "enum": [
+      "ready",
+      "not_ready"
+     ]
+    },
+    "hold": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "priority": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 3
+    }
+   }
+  },
+  "event": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "event_id",
+    "job_id",
+    "state",
+    "occurred_at",
+    "recorded_at",
+    "evidence",
+    "write_mode"
+   ],
+   "properties": {
+    "event_id": {
+     "type": "string",
+     "pattern": "^J-\\d{4,}$"
+    },
+    "job_id": {
+     "type": "string"
+    },
+    "state": {
+     "enum": [
+      "received",
+      "started",
+      "skipped",
+      "submitted",
+      "interviewing",
+      "rejected"
+     ]
+    },
+    "occurred_at": {
+     "$ref": "#/$defs/time"
+    },
+    "recorded_at": {
+     "$ref": "#/$defs/time"
+    },
+    "evidence": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "write_mode": {
+     "enum": [
+      "attended",
+      "scheduled"
+     ]
+    }
+   }
+  },
+  "handoff": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "schema",
+    "synthetic",
+    "written_by",
+    "revision",
+    "previous_revision",
+    "updated_at",
+    "job_count",
+    "jobs",
+    "acknowledged"
+   ],
+   "properties": {
+    "schema": {
+     "const": "sync-pilot-handoff/1"
+    },
+    "synthetic": {
+     "const": true
+    },
+    "written_by": {
+     "const": "claude"
+    },
+    "revision": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "previous_revision": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "updated_at": {
+     "$ref": "#/$defs/time"
+    },
+    "job_count": {
+     "type": "integer"
+    },
+    "jobs": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/job"
+     }
+    },
+    "acknowledged": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "status_revision",
+      "events_applied",
+      "events_refused"
+     ],
+     "properties": {
+      "status_revision": {
+       "type": "integer"
+      },
+      "events_applied": {
+       "type": "integer"
+      },
+      "events_refused": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "event_id",
+         "reason"
+        ],
+        "properties": {
+         "event_id": {
+          "type": "string"
+         },
+         "reason": {
+          "type": "string"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "status": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "schema",
+    "synthetic",
+    "written_by",
+    "revision",
+    "previous_revision",
+    "updated_at",
+    "handoff_revision_read",
+    "event_count",
+    "events",
+    "tests"
+   ],
+   "properties": {
+    "schema": {
+     "const": "sync-pilot-status/1"
+    },
+    "synthetic": {
+     "const": true
+    },
+    "written_by": {
+     "const": "jarvis"
+    },
+    "revision": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "previous_revision": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "updated_at": {
+     "$ref": "#/$defs/time"
+    },
+    "handoff_revision_read": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "event_count": {
+     "type": "integer"
+    },
+    "events": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/event"
+     }
+    },
+    "tests": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "test",
+       "result",
+       "note"
+      ],
+      "properties": {
+       "test": {
+        "enum": [
+         "T1",
+         "T2",
+         "T3",
+         "T4",
+         "T5",
+         "T6",
+         "T7"
+        ]
+       },
+       "result": {
+        "enum": [
+         "pass",
+         "fail",
+         "not_run"
+        ]
+       },
+       "note": {
+        "type": "string",
+        "maxLength": 300
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "schema": "sync-pilot-status/1",
+ "synthetic": true,
+ "written_by": "jarvis",
+ "revision": 0,
+ "previous_revision": null,
+ "updated_at": "2026-12-24T11:39:13+00:00",
+ "handoff_revision_read": null,
+ "event_count": 0,
+ "events": [],
+ "tests": []
+}

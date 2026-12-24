@@ -1,0 +1,436 @@
+{
+ "schema": "sync-pilot-handoff/1",
+ "synthetic": true,
+ "written_by": "claude",
+ "revision": 1,
+ "previous_revision": null,
+ "updated_at": "2026-12-24T11:39:13+00:00",
+ "job_count": 20,
+ "jobs": [
+  {
+   "job_id": "pilot:example-01:1001",
+   "also_known_as": [
+    "key:exampleemployer01|1001"
+   ],
+   "similar_key": "exampleemployer01|helpdeskanalyst|1",
+   "employer": "Example Employer 01 (synthetic)",
+   "title": "Help Desk Analyst",
+   "requisition_id": "1001",
+   "url": "https://example.com/jobs/1001",
+   "location": "Test Town, NY",
+   "listing": {
+    "status": "verified_open",
+    "last_verified": "2026-12-24T11:39:13+00:00"
+   },
+   "qualification": "qualified",
+   "eligibility": "no_conflict_found",
+   "readiness": "ready",
+   "hold": null,
+   "priority": 2
+  },
+  {
+   "job_id": "pilot:example-01:1002",
+   "also_known_as": [
+    "key:exampleemployer01|1002"
+   ],
+   "similar_key": "exampleemployer01|systemsanalyst|2",
+   "employer": "Example Employer 01 (synthetic)",
+   "title": "Systems Analyst",
+   "requisition_id": "1002",
+   "url": "https://example.com/jobs/1002",
+   "location": "Demo Beach, FL",
+   "listing": {
+    "status": "verified_open",
+    "last_verified": "2026-12-24T11:39:13+00:00"
+   },
+   "qualification": "qualified",
+   "eligibility": "no_conflict_found",
+   "readiness": "ready",
+   "hold": null,
+   "priority": 3
+  },
+  {
+   "job_id": "pilot:example-02:1003",
+   "also_known_as": [
+    "key:exampleemployer02|1003"
+   ],
+   "similar_key": "exampleemployer02|dataanalyst|3",
+   "employer": "Example Employer 02 (synthetic)",
+   "title": "Data Analyst",
+   "requisition_id": "1003",
+   "url": "https://example.com/jobs/1003",
+   "location": "Remote (US)",
+   "listing": {
+    "status": "verified_open",
+    "last_verified": "2026-12-24T11:39:13+00:00"
+   },
+   "qualification": "qualified",
+   "eligibility": "no_conflict_found",
+   "readiness": "ready",
+   "hold": null,
+   "priority": 1
+  },
+  {
+   "job_id": "pilot:example-02:1004",
+   "also_known_as": [
+    "key:exampleemployer02|1004"
+   ],
+   "similar_key": "exampleemployer02|dataanalyst|3",
+   "employer": "Example Employer 02 (synthetic)",
+   "title": "Data Analyst",
+   "requisition_id": "1004",
+   "url": "https://example.com/jobs/1004",
+   "location": "Sample City, TX",
+   "listing": {
+    "status": "verified_open",
+    "last_verified": "2026-12-24T11:39:13+00:00"
+   },
+   "qualification": "qualified",
+   "eligibility": "no_conflict_found",
+   "readiness": "ready",
+   "hold": null,
+   "priority": 2
+  },
+  {
+   "job_id": "pilot:example-03:1005",
+   "also_known_as": [
+    "key:exampleemployer03|1005"
+   ],
+   "similar_key": "exampleemployer03|itsupporttechnician|5",
+   "employer": "Example Employer 03 (synthetic)",
+   "title": "IT Support Technician",
+   "requisition_id": "1005",
+   "url": "https://example.com/jobs/1005",
+   "location": "Test Town, NY",
+   "listing": {
+    "status": "verified_open",
+    "last_verified": "2026-12-24T11:39:13+00:00"
+   },
+   "qualification": "qualified",
+   "eligibility": "no_conflict_found",
+   "readiness": "ready",
+   "hold": null,
+   "priority": 3
+  },
+  {
+   "job_id": "pilot:example-03:1006",
+   "also_known_as": [
+    "key:exampleemployer03|1006"
+   ],
+   "similar_key": "exampleemployer03|helpdeskanalyst|6",
+   "employer": "Example Employer 03 (synthetic)",
+   "title": "Help Desk Analyst",
+   "requisition_id": null,
+   "url": "https://example.com/jobs/1006",
+   "location": "Demo Beach, FL",
+   "listing": {
+    "status": "verified_open",
+    "last_verified": "2026-12-24T11:39:13+00:00"
+   },
+   "qualification": "qualified",
+   "eligibility": "no_conflict_found",
+   "readiness": "ready",
+   "hold": null,
+   "priority": 1
+  },
+  {
+   "job_id": "pilot:example-04:1007",
+   "also_known_as": [
+    "key:exampleemployer04|1007"
+   ],
+   "similar_key": "exampleemployer04|systemsanalyst|7",
+   "employer": "Example Employer 04 (synthetic)",
+   "title": "Systems Analyst",
+   "requisition_id": "1007",
+   "url": "https://example.com/jobs/1007",
+   "location": "Remote (US)",
+   "listing": {
+    "status": "verified_open",
+    "last_verified": "2026-12-24T11:39:13+00:00"
+   },
+   "qualification": "qualified",
+   "eligibility": "no_conflict_found",
+   "readiness": "ready",
+   "hold": null,
+   "priority": 2
+  },
+  {
+   "job_id": "pilot:example-04:1008",
+   "also_known_as": [
+    "key:exampleemployer04|1008"
+   ],
+   "similar_key": "exampleemployer04|dataanalyst|8",
+   "employer": "Example Employer 04 (synthetic)",
+   "title": "Data Analyst",
+   "requisition_id": "1008",
+   "url": "https://example.com/jobs/1008",
+   "location": "Sample City, TX",
+   "listing": {
+    "status": "unconfirmed",
+    "last_verified": "2026-12-24T11:39:13+00:00"
+   },
+   "qualification": "qualified",
+   "eligibility": "no_conflict_found",
+   "readiness": "not_ready",
+   "hold": null,
+   "priority": 3
+  },
+  {
+   "job_id": "pilot:example-05:1009",
+   "also_known_as": [
+    "key:exampleemployer05|1009"
+   ],
+   "similar_key": "exampleemployer05|graduatetechnologyprogram|9",
+   "employer": "Example Employer 05 (synthetic)",
+   "title": "Graduate Technology Program",
+   "requisition_id": "1009",
+   "url": "https://example.com/jobs/1009",
+   "location": "Test Town, NY",
+   "listing": {
+    "status": "verified_open",
+    "last_verified": "2026-12-24T11:39:13+00:00"
+   },
+   "qualification": "qualified",
+   "eligibility": "no_conflict_found",
+   "readiness": "ready",
+   "hold": null,
+   "priority": 1
+  },
+  {
+   "job_id": "pilot:example-05:1010",
+   "also_known_as": [
+    "key:exampleemployer05|1010"
+   ],
+   "similar_key": "exampleemployer05|itsupporttechnician|10",
+   "employer": "Example Employer 05 (synthetic)",
+   "title": "IT Support Technician",
+   "requisition_id": "1010",
+   "url": "https://example.com/jobs/1010",
+   "location": "Demo Beach, FL",
+   "listing": {
+    "status": "verified_open",
+    "last_verified": "2026-12-24T11:39:13+00:00"
+   },
+   "qualification": "open_points",
+   "eligibility": "no_conflict_found",
+   "readiness": "not_ready",
+   "hold": null,
+   "priority": 2
+  },
+  {
+   "job_id": "pilot:example-06:1011",
+   "also_known_as": [
+    "key:exampleemployer06|1011"
+   ],
+   "similar_key": "exampleemployer06|helpdeskanalyst|11",
+   "employer": "Example Employer 06 (synthetic)",
+   "title": "Help Desk Analyst",
+   "requisition_id": "1011",
+   "url": "https://example.com/jobs/1011",
+   "location": "Remote (US)",
+   "listing": {
+    "status": "verified_open",
+    "last_verified": "2026-12-24T11:39:13+00:00"
+   },
+   "qualification": "qualified",
+   "eligibility": "no_conflict_found",
+   "readiness": "ready",
+   "hold": null,
+   "priority": 3
+  },
+  {
+   "job_id": "pilot:example-06:1012",
+   "also_known_as": [
+    "key:exampleemployer06|1012"
+   ],
+   "similar_key": "exampleemployer06|systemsanalyst|12",
+   "employer": "Example Employer 06 (synthetic)",
+   "title": "Systems Analyst",
+   "requisition_id": "1012",
+   "url": "https://example.com/jobs/1012",
+   "location": "Sample City, TX",
+   "listing": {
+    "status": "verified_open",
+    "last_verified": "2026-12-24T11:39:13+00:00"
+   },
+   "qualification": "qualified",
+   "eligibility": "needs_answer",
+   "readiness": "not_ready",
+   "hold": "Synthetic question to settle first",
+   "priority": 1
+  },
+  {
+   "job_id": "pilot:example-07:1013",
+   "also_known_as": [
+    "key:exampleemployer07|1013"
+   ],
+   "similar_key": "exampleemployer07|dataanalyst|13",
+   "employer": "Example Employer 07 (synthetic)",
+   "title": "Data Analyst",
+   "requisition_id": "1013",
+   "url": "https://example.com/jobs/1013",
+   "location": "Test Town, NY",
+   "listing": {
+    "status": "verified_open",
+    "last_verified": "2026-12-24T11:39:13+00:00"
+   },
+   "qualification": "qualified",
+   "eligibility": "no_conflict_found",
+   "readiness": "ready",
+   "hold": null,
+   "priority": 2
+  },
+  {
+   "job_id": "pilot:example-07:1014",
+   "also_known_as": [
+    "key:exampleemployer07|1014"
+   ],
+   "similar_key": "exampleemployer07|graduatetechnologyprogram|14",
+   "employer": "Example Employer 07 (synthetic)",
+   "title": "Graduate Technology Program",
+   "requisition_id": "1014",
+   "url": "https://example.com/jobs/1014",
+   "location": "Demo Beach, FL",
+   "listing": {
+    "status": "verified_open",
+    "last_verified": "2026-12-24T11:39:13+00:00"
+   },
+   "qualification": "qualified",
+   "eligibility": "unknown",
+   "readiness": "ready",
+   "hold": null,
+   "priority": 3
+  },
+  {
+   "job_id": "pilot:example-08:1015",
+   "also_known_as": [
+    "key:exampleemployer08|1015"
+   ],
+   "similar_key": "exampleemployer08|itsupporttechnician|15",
+   "employer": "Example Employer 08 (synthetic)",
+   "title": "IT Support Technician",
+   "requisition_id": "1015",
+   "url": "https://example.com/jobs/1015",
+   "location": "Remote (US)",
+   "listing": {
+    "status": "verified_open",
+    "last_verified": "2026-12-24T11:39:13+00:00"
+   },
+   "qualification": "qualified",
+   "eligibility": "no_conflict_found",
+   "readiness": "ready",
+   "hold": null,
+   "priority": 1
+  },
+  {
+   "job_id": "pilot:example-08:1016",
+   "also_known_as": [
+    "key:exampleemployer08|1016"
+   ],
+   "similar_key": "exampleemployer08|helpdeskanalyst|16",
+   "employer": "Example Employer 08 (synthetic)",
+   "title": "Help Desk Analyst",
+   "requisition_id": "1016",
+   "url": "https://example.com/jobs/1016",
+   "location": "Sample City, TX",
+   "listing": {
+    "status": "confirmed_closed",
+    "last_verified": "2026-12-24T11:39:13+00:00"
+   },
+   "qualification": "qualified",
+   "eligibility": "no_conflict_found",
+   "readiness": "not_ready",
+   "hold": null,
+   "priority": 2
+  },
+  {
+   "job_id": "pilot:example-09:1017",
+   "also_known_as": [
+    "key:exampleemployer09|1017"
+   ],
+   "similar_key": "exampleemployer09|systemsanalyst|17",
+   "employer": "Example Employer 09 (synthetic)",
+   "title": "Systems Analyst",
+   "requisition_id": "1017",
+   "url": "https://example.com/jobs/1017",
+   "location": "Test Town, NY",
+   "listing": {
+    "status": "verified_open",
+    "last_verified": "2026-12-24T11:39:13+00:00"
+   },
+   "qualification": "qualified",
+   "eligibility": "no_conflict_found",
+   "readiness": "ready",
+   "hold": null,
+   "priority": 3
+  },
+  {
+   "job_id": "pilot:example-09:1018",
+   "also_known_as": [
+    "key:exampleemployer09|1018"
+   ],
+   "similar_key": "exampleemployer09|dataanalyst|18",
+   "employer": "Example Employer 09 (synthetic)",
+   "title": "Data Analyst",
+   "requisition_id": "1018",
+   "url": "https://example.com/jobs/1018",
+   "location": "Demo Beach, FL",
+   "listing": {
+    "status": "verified_open",
+    "last_verified": "2026-12-24T11:39:13+00:00"
+   },
+   "qualification": "qualified",
+   "eligibility": "no_conflict_found",
+   "readiness": "ready",
+   "hold": null,
+   "priority": 1
+  },
+  {
+   "job_id": "pilot:example-10:1019",
+   "also_known_as": [
+    "key:exampleemployer10|1019"
+   ],
+   "similar_key": "exampleemployer10|graduatetechnologyprogram|19",
+   "employer": "Example Employer 10 (synthetic)",
+   "title": "Graduate Technology Program",
+   "requisition_id": "1019",
+   "url": "https://example.com/jobs/1019",
+   "location": "Remote (US)",
+   "listing": {
+    "status": "verified_open",
+    "last_verified": "2026-12-24T11:39:13+00:00"
+   },
+   "qualification": "qualified",
+   "eligibility": "no_conflict_found",
+   "readiness": "ready",
+   "hold": null,
+   "priority": 2
+  },
+  {
+   "job_id": "pilot:example-10:1020",
+   "also_known_as": [
+    "key:exampleemployer10|1020"
+   ],
+   "similar_key": "exampleemployer10|itsupporttechnician|20",
+   "employer": "Example Employer 10 (synthetic)",
+   "title": "IT Support Technician",
+   "requisition_id": "1020",
+   "url": "https://example.com/jobs/1020",
+   "location": "Sample City, TX",
+   "listing": {
+    "status": "verified_open",
+    "last_verified": "2026-12-24T11:39:13+00:00"
+   },
+   "qualification": "qualified",
+   "eligibility": "no_conflict_found",
+   "readiness": "ready",
+   "hold": null,
+   "priority": 3
+  }
+ ],
+ "acknowledged": {
+  "status_revision": 0,
+  "events_applied": 0,
+  "events_refused": []
+ }
+}
