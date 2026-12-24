@@ -2,7 +2,9 @@
 
 States (shared with the private eligibility step, which may only narrow them further):
   Verified active | Verification required | Eligibility review required | Suitable but not currently actionable |
-  Confirmed incompatible | Confirmed closed | Duplicate
+  Confirmed incompatible | Confirmed closed | Duplicate | Out of scope
+Out of scope covers another occupation, a senior title or a place outside the list. It is not an eligibility finding.
+"Confirmed incompatible" is reserved for the private step: a mandatory employer requirement, quoted, that conflicts with the candidate.
 This public step never uses Eligibility review required or Suitable but not currently actionable: those depend on the
 candidate, whose details are not kept in this repository. A read failure is a source status, never a closed job.
 """
@@ -14,7 +16,7 @@ from datetime import date
 from .geo import parse as geo_parse
 from .titles import classify, normalize
 
-ACTIVE, VERIFY, INCOMPAT, CLOSED, DUP = "Verified active", "Verification required", "Confirmed incompatible", "Confirmed closed", "Duplicate"
+ACTIVE, VERIFY, INCOMPAT, CLOSED, DUP = "Verified active", "Verification required", "Out of scope", "Confirmed closed", "Duplicate"
 FULL_FEED = {"greenhouse", "lever", "ashby", "smartrecruiters", "workable", "recruitee", "breezy", "rippling", "bamboohr", "jobvite", "paylocity", "adp", "personio", "teamtailor", "pinpoint", "jazzhr", "dayforce"}
 IN_AREA = ("primary", "secondary", "relocation", "remote_us")
 NAV = re.compile(r"^(jobs?|careers?|search( jobs)?|view (all )?(jobs|openings)|apply( now)?|join (us|our team)|open positions|all jobs|benefits|culture|students?|internships?|early careers?|university( students)?|graduates?|life at .*|our (teams?|people|story)|locations?|learn more.*|read more.*|see (all|open).*|.*\bproducts?\b.*\bpricing\b.*|campus recruiting|new grads?|information technology|technology|it|data (&|and) analytics|customer support|technical support|support|contact( us)?|it support|help desk|cybersecurity|"

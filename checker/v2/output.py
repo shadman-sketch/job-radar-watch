@@ -35,7 +35,7 @@ def write(res_dir, results, companies, today, stamp, parse_date, mode):
     verify = [as_latest(r) for r in recent if r["state"] == P.VERIFY]
     head = {"run_at": stamp, "date": today, "mode": mode}
 
-    def dump(name, obj): (out / name).write_text(json.dumps(obj, indent=1))
+    def dump(name, obj): (out / name).write_text(json.dumps(obj, separators=(",", ":")))
     dump("active.json", dict(head, count=len(active), jobs=active))
     dump("verification_queue.json", dict(head, count=len(verify), by_reason=dict(Counter(r["reason_code"] for r in verify)), jobs=verify, no_longer_listed=gone))
     dump("summary.json", dict(head, **P.ledger_counts(records), new_this_run=len(fresh), all_open_in_scope=len(keep), source_states=dict(Counter(s["state"] for s in sources.values()))))
