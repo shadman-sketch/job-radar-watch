@@ -101,7 +101,7 @@ def extract(text):
             if name == "sponsorship_question":
                 if any(p.search(s) for p in pats): out["flags"][name] = q
                 continue
-            if name == "us_person_required" and re.search(r"\bmay (need|be required|require)\b|\bcertain positions\b|or be eligible to obtain|otherwise (authori[sz]ed|eligible)", s, re.I): out["flags"].setdefault("export_control_mentioned", q); continue
+            if name == "us_person_required" and re.search(r"us person|\bitar\b|export|us citizen|permanent resident", s, re.I) and re.search(r"\bmay (need|be required|require)\b|\bcertain positions\b|or be eligible to obtain|otherwise (authori[sz]ed|eligible)", s, re.I): out["flags"].setdefault("export_control_mentioned", q); continue
             if ques and name not in ("work_authorization_stated",):
                 if name == "citizen_required" and re.search(r"citizen", s, re.I): out["flags"].setdefault("citizenship_question", q)
                 continue
