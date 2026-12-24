@@ -1,0 +1,349 @@
+[
+ {
+  "cid": "1096",
+  "company": "Demonware",
+  "priority": "4",
+  "kind": "phenom",
+  "base": "https://careers.demonware.net",
+  "maps": null,
+  "batch": "tested 27"
+ },
+ {
+  "cid": "16",
+  "company": "Citi",
+  "priority": "1",
+  "kind": "sitemap",
+  "base": "https://jobs.citi.com",
+  "maps": [],
+  "batch": "tested 27"
+ },
+ {
+  "cid": "173",
+  "company": "Amgen",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://careers.amgen.com",
+  "maps": [],
+  "batch": "tested 27"
+ },
+ {
+  "cid": "202",
+  "company": "Avis Budget Group",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://www.avisbudgetgroup.jobs",
+  "maps": [],
+  "batch": "tested 27"
+ },
+ {
+  "cid": "225",
+  "company": "Boeing",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://jobs.boeing.com",
+  "maps": [],
+  "batch": "tested 27"
+ },
+ {
+  "cid": "25",
+  "company": "Equinix",
+  "priority": "1",
+  "kind": "sitemap",
+  "base": "https://careers.equinix.com",
+  "maps": [],
+  "batch": "tested 27"
+ },
+ {
+  "cid": "259",
+  "company": "CDK Global",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://careers.cdkglobal.com",
+  "maps": [
+   "https://careers.cdkglobal.com/sitemap_index.xml"
+  ],
+  "batch": "tested 27"
+ },
+ {
+  "cid": "28",
+  "company": "Frost Bank",
+  "priority": "1",
+  "kind": "phenom",
+  "base": "https://careers.frostbank.com/us",
+  "maps": null,
+  "batch": "tested 27"
+ },
+ {
+  "cid": "287",
+  "company": "Cloud Software Group",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://careers.cloud.com",
+  "maps": [
+   "https://careers.cloud.com/sitemap.xml"
+  ],
+  "batch": "tested 27"
+ },
+ {
+  "cid": "294",
+  "company": "Comcast",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://jobs.comcast.com",
+  "maps": [],
+  "batch": "tested 27"
+ },
+ {
+  "cid": "359",
+  "company": "Elevance Health",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://careers.elevancehealth.com",
+  "maps": [],
+  "batch": "tested 27"
+ },
+ {
+  "cid": "381",
+  "company": "Extra Space Storage",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://careers.extraspace.com",
+  "maps": [
+   "https://careers.extraspace.com/sitemap.xml"
+  ],
+  "batch": "tested 27"
+ },
+ {
+  "cid": "424",
+  "company": "GE Vernova",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://careers.gevernova.com",
+  "maps": [
+   "https://careers.gevernova.com/sitemap.xml"
+  ],
+  "batch": "tested 27"
+ },
+ {
+  "cid": "459",
+  "company": "H.B. Fuller",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://jobs.hbfuller.com",
+  "maps": [],
+  "batch": "tested 27"
+ },
+ {
+  "cid": "531",
+  "company": "Kenvue",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://jobs.kenvue.com",
+  "maps": [],
+  "batch": "tested 27"
+ },
+ {
+  "cid": "545",
+  "company": "Lamb Weston Holdings",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://careers.lambweston.com",
+  "maps": [],
+  "batch": "tested 27"
+ },
+ {
+  "cid": "546",
+  "company": "Land O'Lakes",
+  "priority": "3",
+  "kind": "phenom",
+  "base": "https://careers.landolakesinc.com/us",
+  "maps": null,
+  "batch": "tested 27"
+ },
+ {
+  "cid": "582",
+  "company": "Mastercard",
+  "priority": "3",
+  "kind": "phenom",
+  "base": "https://careers.mastercard.com/us",
+  "maps": null,
+  "batch": "tested 27"
+ },
+ {
+  "cid": "59",
+  "company": "Toyota North America",
+  "priority": "1",
+  "kind": "phenom",
+  "base": "https://careers.toyota.com/us",
+  "maps": null,
+  "batch": "tested 27"
+ },
+ {
+  "cid": "591",
+  "company": "Merck",
+  "priority": "3",
+  "kind": "phenom",
+  "base": "https://jobs.merck.com/us",
+  "maps": null,
+  "batch": "tested 27"
+ },
+ {
+  "cid": "6",
+  "company": "AT&T",
+  "priority": "1",
+  "kind": "sitemap",
+  "base": "https://www.att.jobs",
+  "maps": [],
+  "batch": "tested 27"
+ },
+ {
+  "cid": "671",
+  "company": "OneMain Holdings",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://jobs.onemainfinancial.com",
+  "maps": [],
+  "batch": "tested 27"
+ },
+ {
+  "cid": "693",
+  "company": "Patterson",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://jobs.pattersoncompanies.com",
+  "maps": [],
+  "batch": "tested 27"
+ },
+ {
+  "cid": "820",
+  "company": "Stryker",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://careers.stryker.com",
+  "maps": [],
+  "batch": "tested 27"
+ },
+ {
+  "cid": "831",
+  "company": "T-Mobile US",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://careers.t-mobile.com",
+  "maps": [],
+  "batch": "tested 27"
+ },
+ {
+  "cid": "91",
+  "company": "Flowserve",
+  "priority": "2",
+  "kind": "sitemap",
+  "base": "https://careers.flowserve.com",
+  "maps": [
+   "https://careers.flowserve.com/sitemaps/index.xml"
+  ],
+  "batch": "tested 27"
+ },
+ {
+  "cid": "936",
+  "company": "Wyndham Destinations",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://careers.travelandleisureco.com",
+  "maps": [
+   "https://careers.travelandleisureco.com/sitemap.xml"
+  ],
+  "batch": "tested 27"
+ },
+ {
+  "cid": "97",
+  "company": "Invitation Homes",
+  "priority": "2",
+  "kind": "sitemap",
+  "base": "https://careers.invitationhomes.com",
+  "maps": [],
+  "batch": "tested 27"
+ },
+ {
+  "cid": "1507",
+  "company": "Dallas College",
+  "priority": "2",
+  "kind": "phenom",
+  "base": "https://careers.dallascollege.edu/us",
+  "maps": null,
+  "batch": "new"
+ },
+ {
+  "cid": "277",
+  "company": "Cigna",
+  "priority": "3",
+  "kind": "phenom",
+  "base": "https://jobs.thecignagroup.com/us",
+  "maps": null,
+  "batch": "new"
+ },
+ {
+  "cid": "389",
+  "company": "FedEx",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://careers.fedex.com",
+  "maps": [],
+  "batch": "new"
+ },
+ {
+  "cid": "431",
+  "company": "Genuine Parts",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://jobs.genpt.com",
+  "maps": [],
+  "batch": "new"
+ },
+ {
+  "cid": "646",
+  "company": "Nike",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://careers.nike.com",
+  "maps": [
+   "https://careers.nike.com/sitemap.xml"
+  ],
+  "batch": "new"
+ },
+ {
+  "cid": "687",
+  "company": "Palo Alto Networks",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://jobs.paloaltonetworks.com",
+  "maps": [],
+  "batch": "new"
+ },
+ {
+  "cid": "939",
+  "company": "Xcel Energy",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://jobs.xcelenergy.com",
+  "maps": [],
+  "batch": "new"
+ },
+ {
+  "cid": "959",
+  "company": "Activision",
+  "priority": "4",
+  "kind": "phenom",
+  "base": "https://careers.activision.com",
+  "maps": null,
+  "batch": "new"
+ },
+ {
+  "cid": "1258",
+  "company": "King",
+  "priority": "4",
+  "kind": "phenom",
+  "base": "https://careers.king.com/us",
+  "maps": null,
+  "batch": "new"
+ }
+]
