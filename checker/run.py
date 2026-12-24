@@ -59,6 +59,9 @@ def session():
 
 def fetch(company, cfg):
     fn = ADAPTERS.get(cfg.get("adapter"))
+    if SETTINGS.get("reader_fixes"):  # off by default
+        from v2.readers import FIXED
+        fn = FIXED.get(cfg.get("adapter"), fn)
     if not fn:
         return company, cfg, None, "no adapter"
     last = None

@@ -135,7 +135,8 @@ def extract(text):
     return out
 
 
-# What kind of work the description is about. Used only to settle unclear titles.
+# What kind of work the description is about. A reading-order hint for unclear titles, never a decision: on 68 hand-labelled
+# postings it agreed with a human too rarely (precision 0.45, recall 0.56).
 SIGNALS = {
     "support": r"help ?desk|service desk|troubleshoot\w*|ticket\w*|end[- ]users?|active directory|entra|okta|windows|macos|laptops?|desktops?|hardware|printers?|zendesk|intercom|jira service|sla\b|slas\b|escalat\w*|technical support|password|remote support|knowledge base|root cause",
     "data": r"\bsql\b|tableau|power ?bi|looker|dashboards?|data analysis|data quality|\betl\b|snowflake|excel\b|python\b|analytics",
