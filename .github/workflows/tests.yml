@@ -1,0 +1,25 @@
+# Runs on pull requests only. Read-only: it never commits, never runs the daily check and never contacts an employer.
+name: Tests
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: head}
+      - uses: actions/checkout@v4
+        with: {path: base, ref: "${{ github.event.pull_request.base.sha }}"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r head/requirements.txt
+      - name: Discovery v2 rules
+        run: python head/checker/v2/test_v2.py
+      - name: Off by default, production results unchanged
+        run: python head/tests/test_default_off.py base head
+      - name: Privacy check
+        run: python head/tests/privacy_check.py

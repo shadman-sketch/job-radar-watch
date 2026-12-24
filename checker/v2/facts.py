@@ -33,7 +33,7 @@ RULES = {
     "no_sponsorship_now_or_future": [
         _r(r"(not|no|unable|cannot|can't|won't|without|ineligible)[^.]{0,80}" + S + r"[^.]{0,60}"), _r(r"without (the need|needing|requiring|need)[^.]{0,60}sponsor"), _r(r"sponsor\w*[^.]{0,80}\b(not|cannot|won't|ineligible|unable)\b"), _r(r"\b(no|not)\b[^.]{0,40}immigration (support|assistance)")],
     "no_sponsorship": [
-        _r(r"\b(not|unable to|cannot|can't|won't|doesn't|don't|does not|do not|will not|no longer)\b[^.]{0,60}\b" + S), _r(r"\bno\b (\w+[ -]){0,3}sponsor"), _r(r"\bsponsorship\b[^.]{0,40}\b(not|unavailable|isn't|n/a|none)\b"),
+        _r(r"\b(not|unable to|cannot|can't|won't|doesn't|don't|does not|do not|will not|no longer)\b[^.]{0,60}\b" + S), _r(r"\bno\b (\w+[ -]){0,3}sponsor"), _r(r"\bsponsorship\b[^.]{0,160}\b(not|unavailable|isn't|n/a|none)\b"),
         _r(r"\bwithout\b (\w+[ -]){0,5}sponsor"), _r(r"\b(requir\w+|need\w*)\b[^.]{0,30}sponsor\w*[^.]{0,60}\b(not|cannot)\b"), _r(r"\b(no|not)\b[^.]{0,40}immigration (support|assistance)"), _r(r"\bineligible for (\w+ ){0,3}sponsor")],
     "sponsorship_offered": [_r(r"\b(visa|immigration|h-?1b) sponsorship (is |may be |will be )?(available|offered|provided|considered|possible)"), _r(r"\bsponsorship ?(is|may be|will be|can be|:) ?(available|offered|provided|considered|possible)\b"), _r(r"\b(we|will|can|do|may|willing to|able to|happy to|open to) (\w+ )?(sponsor|provide (visa |immigration )?sponsorship|offer (visa |immigration )?sponsorship)\b(?! (events|programs?))")],
     "excludes_student_authorization": [_r(r"\b(not|unable|cannot|no)\b[^.]{0,60}\b(sponsor|support)\w*.{0,220}\b(stem opt|opt|cpt)\b"), _r(r"\b(not|no|unable|cannot|does not|do not|exclud\w+|ineligible)\b[^.]{0,90}\b(stem opt|opt\b|cpt\b|f-?1\b)"), _r(r"\b(stem opt|opt|cpt|f-?1)\b[^.]{0,60}\b(not|ineligible|cannot|won't|no longer)\b"), _r(r"\b(sponsorship|sponsor)[^.]{0,40}\bincluding\b[^.]{0,20}\b(opt|cpt)\b")],
@@ -101,7 +101,7 @@ def extract(text):
             if name == "sponsorship_question":
                 if any(p.search(s) for p in pats): out["flags"][name] = q
                 continue
-            if name == "us_person_required" and re.search(r"\bmay (need|be required|require)\b|\bcertain positions\b|or be eligible to obtain|otherwise (authori[sz]ed|eligible)", s, re.I): out["flags"].setdefault("export_control_mentioned", q); continue
+            if name == "us_person_required" and re.search(r"us person|\bitar\b|export|us citizen|permanent resident", s, re.I) and re.search(r"\bmay (need|be required|require)\b|\bcertain positions\b|or be eligible to obtain|otherwise (authori[sz]ed|eligible)", s, re.I): out["flags"].setdefault("export_control_mentioned", q); continue
             if ques and name not in ("work_authorization_stated",):
                 if name == "citizen_required" and re.search(r"citizen", s, re.I): out["flags"].setdefault("citizenship_question", q)
                 continue
