@@ -30,6 +30,8 @@ After a failure the files in `results/v2/` are those of the last good run. `stat
 
 **Note:** the daily workflow also starts when `checker/` changes on `main`, so merging starts one normal run straight away.
 
+**Before merging on the website:** GitHub signs web merges with your account's email address. Turn on "Keep my email addresses private" in your GitHub email settings first.
+
 ## Rollback
 
 1. **Switch off (no code change):** remove `discovery_mode` and `reader_fixes` from `data/settings.json` and commit. The next run is the old behaviour.
