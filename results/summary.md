@@ -1,45 +1,45 @@
-# Watchlist run 2026-12-23
+# Watchlist run 2026-12-24
 
-- Companies checked: 1231 of 1526 answered
-- Sources with listings extracted: 1231 · page loaded but no listings found: 215 · failed: 80
+- Companies checked: 1237 of 1526 answered
+- Sources with listings extracted: 1237 · page loaded but no listings found: 209 · failed: 80
 - Duplicates removed across sources: 2
 - Age window: 14 days (jobs with a verified older post date are kept in open_now.json only)
-- Jobs read: 58284
-- Jobs matching your roles (any location): 347
-- ...of those in DFW, remote US or Austin/Houston/San Antonio: 65
-- New matching jobs: 50
-- All open matching jobs at watched companies: 63 (see open_now.json)
+- Jobs read: 58309
+- Jobs matching your roles (any location): 344
+- ...of those in DFW, remote US or Austin/Houston/San Antonio: 67
+- New matching jobs: 48
+- All open matching jobs at watched companies: 65 (see open_now.json)
 
 | System | Companies | Listings extracted | Jobs seen |
 |---|---|---|---|
-| pagewatch | 327 | 220 | 3455 |
-| greenhouse | 314 | 314 | 21180 |
-| workday+page | 266 | 168 | 1460 |
-| ashby | 153 | 153 | 7752 |
-| lever | 77 | 77 | 3843 |
+| pagewatch | 327 | 220 | 3507 |
+| greenhouse | 313 | 313 | 21172 |
+| workday+page | 269 | 178 | 1647 |
+| ashby | 153 | 153 | 7763 |
+| lever | 77 | 77 | 3866 |
 | icims | 66 | 0 | 0 |
-| phenom | 61 | 61 | 140 |
-| smartrecruiters | 60 | 60 | 12095 |
-| jobvite | 43 | 43 | 673 |
-| oracle | 39 | 39 | 2326 |
-| workable | 27 | 27 | 468 |
-| workday | 23 | 18 | 1079 |
-| eightfold+page | 18 | 16 | 243 |
-| ultipro | 11 | 11 | 220 |
-| greenhouse+page | 9 | 3 | 82 |
+| phenom | 61 | 61 | 137 |
+| smartrecruiters | 60 | 60 | 12044 |
+| jobvite | 43 | 43 | 669 |
+| oracle | 39 | 39 | 2335 |
+| workable | 27 | 27 | 462 |
+| workday | 20 | 15 | 844 |
+| eightfold+page | 18 | 16 | 253 |
+| ultipro | 11 | 11 | 219 |
+| greenhouse+page | 10 | 3 | 82 |
 | phenom+page | 7 | 6 | 80 |
 | ashby+page | 5 | 0 | 0 |
 | adp | 4 | 4 | 27 |
 | breezy | 3 | 3 | 29 |
-| ultipro+page | 2 | 2 | 510 |
-| recruitee | 2 | 2 | 42 |
+| ultipro+page | 2 | 2 | 511 |
+| recruitee | 2 | 2 | 44 |
 | lever+page | 2 | 0 | 0 |
-| rippling | 2 | 2 | 804 |
+| rippling | 2 | 2 | 805 |
 | recruitee+page | 1 | 0 | 0 |
 | eightfold | 1 | 1 | 30 |
 | rippling+page | 1 | 0 | 0 |
 | breezy+page | 1 | 0 | 0 |
-| board | 1 | 1 | 1746 |
+| board | 1 | 1 | 1783 |
 
 ## Needs attention (priority 1-2, no listings extracted)
 
@@ -55,10 +55,10 @@
 - JPS Health Network (pagewatch): no_listings_found · last success: never
 - Motion Recruitment (pagewatch): no_listings_found · last success: never
 - NTT DATA (icims): failed - Error · last success: never
-- Rackspace Technology (workday+page): no_listings_found · last success: 2026-12-19
 - Stream Data Centers (pagewatch): failed - Error · last success: never
 - The Container Store (icims): failed - Error · last success: never
 - Toyota North America (workday+page): no_listings_found · last success: 2026-12-17
+- World Wide Technology (pagewatch): no_listings_found · last success: 2026-12-23
 - American Airlines (pagewatch): no_listings_found · last success: never
 - Bell Textron (pagewatch): no_listings_found · last success: never
 - Cinemark Holdings (pagewatch): no_listings_found · last success: never
@@ -98,9 +98,7 @@
 - **EDI Business Support Specialist** — AbbVie (Austin, TX, us) 2026-12-14 https://jobs.smartrecruiters.com/abbvie/3743990017428686
 - **Engine Workshop Technician - Level II** — Cummins (San Antonio, TX, United States) 2026-12-22 https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444430
 - **Property Systems Technician** — Marriott International (San Antonio, TX, United States) 2026-12-18 https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26164354
-- **Site Support Specialist** — Vertiv Holdings (Red Oak, TX, United States) 2026-12-09 https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285693
 - **Graduate Cyber Security Analyst (Cyber Academy)** — McKesson (Graduate Cyber Security Analyst (Cyber Academy))  https://careers.mckesson.com/en/job/cork/graduate-cyber-security-analyst-cyber-academy/733/104755335104
-- **Desktop Support Analyst** — Robert Half (Desktop Support Analyst)  https://www.roberthalf.com/us/en/job/houston-tx/desktop-support-analyst/04130-0013549054-usen
 - **Desktop Support Analyst** — Robert Half (Desktop Support Analyst)  https://www.roberthalf.com/us/en/job/malvern-pa/desktop-support-analyst/03710-0013554219-usen
 - **IT Desktop Specialist** — Robert Half (IT Desktop Specialist)  https://www.roberthalf.com/us/en/job/encinitas-ca/it-desktop-specialist/00400-9504439856-usen
 - **Help Desk/Desktop Support Analyst** — Robert Half (Help Desk/Desktop Support Analyst)  https://www.roberthalf.com/us/en/job/seattle-wa/help-deskdesktop-support-analyst/04410-0013554109-usen
@@ -117,7 +115,6 @@
 - **Marketing Technology Specialist** — Ametek (Marketing Technology Specialist)  https://jobs.ametek.com/job/Bangalore-Marketing-Technology-Specialist-KA-560048/1440850500/
 - **Digital Workplace Technician** — C&S Wholesale Grocers (Digital Workplace Technician)  https://careers.cswg.com/sheboygan-wi/digital-workplace-technician/899CD83C6E514B43A0DE3052E8B01074/job/
 - **Direct Sale Support Specialist** — Cintas (Direct Sale Support Specialist)  https://careers.cintas.com/job/Fulton-Direct-Sale-Support-Specialist-GA-30336/1451391700/
-- **Business Support Specialist** — Eastman Chemical (Business Support Specialist)  https://jobs.eastman.com/job/Pudong-New-Area-Business-Support-Specialist-SH-201210/1457052000/
 - **IT Specialist (m/w/d)** — Eastman Chemical (IT Specialist (m/w/d))  https://jobs.eastman.com/job/Leuna-IT-Specialist-%28mwd%29-06237/1457863900/
 - **Cybersecurity Analyst I-II** — Entergy (Cybersecurity Analyst I-II)  https://jobs.entergy.com/job/Woodlands-Cybersecurity-Analyst-I-II-Texa/1457876200/
 - **APPLICATION SUPPORT & HARDWARE TECHNICIAN (F/M/D) Woking, GBR** — IDEX (APPLICATION SUPPORT & HARDWARE TECHNICIAN (F/M/D) Woking, GBR)  https://idexcorporation.jobs/woking-gbr/application-support-hardware-technician-fmd/2719151237394615865E31642920CA68/job/
@@ -128,3 +125,4 @@
 - **Cyber Security Analyst** — ManTech International (Cyber Security Analyst)  https://careers.mantech.com/en_US/careers/JobDetail/Cyber-Security-Analyst/67588
 - **Virtual Desktop Infrastructure Engineer** — ManTech International (Virtual Desktop Infrastructure Engineer)  https://careers.mantech.com/en_US/careers/JobDetail/Virtual-Desktop-Infrastructure-Engineer/67638
 - **Application Support Specialist** — Mettler Toledo (Application Support Specialist)  https://careers.mt.com/en_US/careers/JobDetail/1/24037
+- **IT Intern** — Molson Coors Beverage (IT Intern)  https://jobs.molsoncoors.com/job/Milwaukee-IT-Intern-WI-53201/1445829733/

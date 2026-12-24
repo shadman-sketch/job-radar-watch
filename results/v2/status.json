@@ -1,0 +1,19 @@
+{
+ "run_at": "2026-12-24T11:22:17+00:00",
+ "date": "2026-12-24",
+ "mode": "shadow",
+ "ok": true,
+ "stage": "done",
+ "error": null,
+ "problems": [],
+ "last_good": {
+  "run_at": "2026-12-24T11:22:17+00:00",
+  "listings": 58309,
+  "active": 342,
+  "to_verify": 1309,
+  "sources_read": 939,
+  "in_scope": 1651
+ },
+ "failures_in_a_row": 0,
+ "note": "When ok is false, the other files in this folder are from last_good, not from this run."
+}
