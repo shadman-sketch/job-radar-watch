@@ -16,4 +16,10 @@ ok("a GitHub token is stopped", "credential" in scan_text("gh" + "p_" + "a1" * 1
 T = private_terms("Jane Q. Example\n123456789")
 ok("a private term is stopped, whatever its case", "private term" in scan_text("notes for JANE Q. EXAMPLE", T))
 ok("findings never contain the matched text", all("jane" not in str(x).lower() for x in check_file("active.json", wrap(dict(GOOD, title="Jane Q. Example")), T)))
+from v2.health import sanity  # noqa: E402
+good = {"last_good": {"sources_read": 1000, "in_scope": 1800}}
+S = lambda n=100, read=950, scope=1700: {"listings": n, "by_state": {"x": n}, "source_states": {"read": read}, "all_open_in_scope": scope}
+ok("a normal run raises no alarm", not sanity(S(), {}, 100, good)); ok("a first run, with nothing to compare, raises no alarm", not sanity(S(), {}, 100, {}))
+ok("far fewer sources read raises an alarm", sanity(S(read=400), {}, 100, good)); ok("far fewer jobs in scope raises an alarm", sanity(S(scope=300), {}, 100, good))
+ok("missing listings raise an alarm", sanity(S(n=95), {}, 100, good)); ok("no listings at all raises an alarm", sanity(S(n=0), {}, 0, good))
 sys.exit(bool(F))
