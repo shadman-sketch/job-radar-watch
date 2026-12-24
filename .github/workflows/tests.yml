@@ -21,6 +21,8 @@ jobs:
         run: python head/checker/v2/test_v2.py
       - name: Off by default, production results unchanged
         run: python head/tests/test_default_off.py base head
+      - name: Dashboard feed rules
+        run: python head/tests/test_dashboard_feed.py
       - name: Output guard
         run: python head/tests/test_guard.py
       - name: Production integration, real workflow steps with faults
