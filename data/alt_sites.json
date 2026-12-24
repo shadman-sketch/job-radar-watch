@@ -345,5 +345,32 @@
   "base": "https://careers.king.com/us",
   "maps": null,
   "batch": "new"
+ },
+ {
+  "cid": "136",
+  "company": "Abbott Laboratories",
+  "priority": "3",
+  "kind": "phenom",
+  "base": "https://www.jobs.abbott/us",
+  "maps": null,
+  "batch": "new 2"
+ },
+ {
+  "cid": "427",
+  "company": "Generac Holdings",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://careers.generac.com",
+  "maps": null,
+  "batch": "new 2"
+ },
+ {
+  "cid": "465",
+  "company": "Hartford Financial Services Group",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://www.jointhehartford.com",
+  "maps": null,
+  "batch": "new 2"
  }
 ]
