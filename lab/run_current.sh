@@ -1,2 +1,1 @@
-set -x
-python lab/open6.py
+bash lab/shadow.sh  # shadow run 1
