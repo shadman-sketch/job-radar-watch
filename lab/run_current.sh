@@ -1,2 +1,2 @@
 set -x
-python lab/readers_run.py
+python lab/open4.py
