@@ -1,7 +1,7 @@
 {
- "run_at": "2026-12-23T15:52:28+00:00",
- "date": "2026-12-23",
- "count": 50,
+ "run_at": "2026-12-24T15:46:54+00:00",
+ "date": "2026-12-24",
+ "count": 48,
  "jobs": [
   {
    "company_id": "14",
@@ -404,26 +404,6 @@
    "last_verified": "2026-12-20"
   },
   {
-   "company_id": "897",
-   "company": "Vertiv Holdings",
-   "board": null,
-   "priority": "3",
-   "sector": "Industrials",
-   "title": "Site Support Specialist",
-   "location": "Red Oak, TX, United States",
-   "location_kind": "texas",
-   "remote": false,
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285693",
-   "posted": "2026-12-09",
-   "baseline": false,
-   "system": "oracle",
-   "role_band": "adjacent",
-   "req_id": "20285693",
-   "canonical_url": "https://egup.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/20285693",
-   "first_seen": "2026-12-09",
-   "last_verified": "2026-12-09"
-  },
-  {
    "company_id": "37",
    "company": "McKesson",
    "board": null,
@@ -442,26 +422,6 @@
    "canonical_url": "https://careers.mckesson.com/en/job/cork/graduate-cyber-security-analyst-cyber-academy/733/104755335104",
    "first_seen": "2026-12-18",
    "last_verified": "2026-12-18"
-  },
-  {
-   "company_id": "48",
-   "company": "Robert Half",
-   "board": null,
-   "priority": "1",
-   "sector": "IT staffing and services",
-   "title": "Desktop Support Analyst",
-   "location": "Desktop Support Analyst",
-   "location_kind": "unknown",
-   "remote": false,
-   "url": "https://www.roberthalf.com/us/en/job/houston-tx/desktop-support-analyst/04130-0013549054-usen",
-   "posted": null,
-   "baseline": false,
-   "system": "pagewatch",
-   "role_band": "core",
-   "req_id": null,
-   "canonical_url": "https://www.roberthalf.com/us/en/job/houston-tx/desktop-support-analyst/04130-0013549054-usen",
-   "first_seen": "2026-12-09",
-   "last_verified": "2026-12-09"
   },
   {
    "company_id": "48",
@@ -789,26 +749,6 @@
    "board": null,
    "priority": "3",
    "sector": "Chemicals",
-   "title": "Business Support Specialist",
-   "location": "Business Support Specialist",
-   "location_kind": "unknown",
-   "remote": false,
-   "url": "https://jobs.eastman.com/job/Pudong-New-Area-Business-Support-Specialist-SH-201210/1457052000/",
-   "posted": null,
-   "baseline": false,
-   "system": "pagewatch",
-   "role_band": "adjacent",
-   "req_id": null,
-   "canonical_url": "https://jobs.eastman.com/job/pudong-new-area-business-support-specialist-sh-201210/1457052000",
-   "first_seen": "2026-12-09",
-   "last_verified": "2026-12-09"
-  },
-  {
-   "company_id": "348",
-   "company": "Eastman Chemical",
-   "board": null,
-   "priority": "3",
-   "sector": "Chemicals",
    "title": "IT Specialist (m/w/d)",
    "location": "IT Specialist (m/w/d)",
    "location_kind": "unknown",
@@ -1002,6 +942,26 @@
    "canonical_url": "https://careers.mt.com/en_us/careers/jobdetail/1/24037",
    "first_seen": "2026-12-12",
    "last_verified": "2026-12-12"
+  },
+  {
+   "company_id": "611",
+   "company": "Molson Coors Beverage",
+   "board": null,
+   "priority": "3",
+   "sector": "Food, Beverages & Tobacco",
+   "title": "IT Intern",
+   "location": "IT Intern",
+   "location_kind": "unknown",
+   "remote": false,
+   "url": "https://jobs.molsoncoors.com/job/Milwaukee-IT-Intern-WI-53201/1445829733/",
+   "posted": null,
+   "baseline": false,
+   "system": "pagewatch",
+   "role_band": "core",
+   "req_id": null,
+   "canonical_url": "https://jobs.molsoncoors.com/job/milwaukee-it-intern-wi-53201/1445829733",
+   "first_seen": "2026-12-24",
+   "last_verified": "2026-12-24"
   }
  ]
 }

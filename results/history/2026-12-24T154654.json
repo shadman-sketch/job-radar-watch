@@ -1,0 +1,27 @@
+{
+ "run_at": "2026-12-24T15:46:54+00:00",
+ "date": "2026-12-24",
+ "count": 1,
+ "jobs": [
+  {
+   "company_id": "611",
+   "company": "Molson Coors Beverage",
+   "board": null,
+   "priority": "3",
+   "sector": "Food, Beverages & Tobacco",
+   "title": "IT Intern",
+   "location": "IT Intern",
+   "location_kind": "unknown",
+   "remote": false,
+   "url": "https://jobs.molsoncoors.com/job/Milwaukee-IT-Intern-WI-53201/1445829733/",
+   "posted": null,
+   "baseline": false,
+   "system": "pagewatch",
+   "role_band": "core",
+   "req_id": null,
+   "canonical_url": "https://jobs.molsoncoors.com/job/milwaukee-it-intern-wi-53201/1445829733",
+   "first_seen": "2026-12-24",
+   "last_verified": "2026-12-24"
+  }
+ ]
+}
