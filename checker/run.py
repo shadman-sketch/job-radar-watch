@@ -284,6 +284,16 @@ def main():
     (RES / "open_now.json").write_text(json.dumps({"date": today.isoformat(), "count": len(open_now), "jobs": open_now}, indent=1))
     (RES / "status.json").write_text(json.dumps(status, indent=1, sort_keys=True))
 
+    # Discovery v2: off unless data/settings.json says "shadow" or "v2". A problem here never stops the normal results.
+    mode = SETTINGS.get("discovery_mode", "v1")
+    if mode in ("shadow", "v2"):
+        try:
+            from v2.output import write as write_v2
+            n_active, n_verify, n_all = write_v2(RES, results, companies, today.isoformat(), now.isoformat(timespec="seconds"), parse_date, mode)
+            print(f"discovery {mode}: {n_active} active, {n_verify} to verify, {n_all} listings accounted for")
+        except Exception as e:  # noqa: BLE001
+            print(f"discovery {mode} failed, normal results kept: {type(e).__name__}: {e}")
+
     ok = sum(1 for s in status.values() if s["extracted"])
     no_list = [s for s in status.values() if s["state"] == "no_listings_found"]
     failed = [s for s in status.values() if s["state"] == "failed"]
