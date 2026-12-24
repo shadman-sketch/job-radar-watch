@@ -75,7 +75,7 @@ def decide(j, src, company, today, parse_date):
     if c["decision"] == "reject": return dict(r, state=INCOMPAT, reason_code="senior_title" if c["reason"].startswith(("senior", "lead")) else "other_occupation" if c["reason"].startswith("different") else "no_target_family", reason=c["reason"])
     if g["tier"] == "non_us": return dict(r, state=INCOMPAT, reason_code="outside_us", reason=g["reason"])
     if g["tier"] == "other_us": return dict(r, state=INCOMPAT, reason_code="outside_preferred_locations", reason="location preference, not eligibility: " + g["reason"])
-    if c["decision"] == "review": why.append(("title_needs_description", "title alone is unclear: " + (c["family"] or "")))
+    if c["decision"] == "review": why.append(("title_low_priority" if c["family"] == "Possible, low priority" else "title_needs_description", "title alone is unclear: " + (c["family"] or "")))
     if g["tier"] == "verify": why.append(("location_unconfirmed", g["reason"]))
     if page_only: why.append(("career_page_link_unconfirmed", "found as a link on a career page; the posting itself was not read"))
     if req_src == "missing": why.append(("no_requisition_id", "the source gives no requisition id"))

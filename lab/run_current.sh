@@ -1,2 +1,2 @@
 set -x
-python lab/open4.py
+python lab/open5.py
