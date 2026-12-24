@@ -35,14 +35,15 @@ RULES = {
     "no_sponsorship": [
         _r(r"\b(not|unable to|cannot|can't|won't|doesn't|don't|does not|do not|will not|no longer)\b[^.]{0,60}\b" + S), _r(r"\bno\b (\w+[ -]){0,3}sponsor"), _r(r"\bsponsorship\b[^.]{0,40}\b(not|unavailable|isn't|n/a|none)\b"),
         _r(r"\bwithout\b (\w+[ -]){0,5}sponsor"), _r(r"\b(requir\w+|need\w*)\b[^.]{0,30}sponsor\w*[^.]{0,60}\b(not|cannot)\b"), _r(r"\b(no|not)\b[^.]{0,40}immigration (support|assistance)"), _r(r"\bineligible for (\w+ ){0,3}sponsor")],
-    "sponsorship_offered": [_r(r"\b(visa|immigration|h-?1b) sponsorship (is |may be |will be )?(available|offered|provided|considered|possible)"), _r(r"\bsponsorship ?(is|may be|will be|can be|:) ?(available|offered|provided|considered|possible)\b"), _r(r"\b(we|will|can|do|may) (\w+ )?(sponsor|provide (visa |immigration )?sponsorship|offer (visa |immigration )?sponsorship)\b(?! (events|programs?))")],
-    "excludes_student_authorization": [_r(r"\b(not|no|unable|cannot|does not|do not|exclud\w+|ineligible)\b[^.]{0,90}\b(stem opt|opt\b|cpt\b|f-?1\b)"), _r(r"\b(stem opt|opt|cpt|f-?1)\b[^.]{0,60}\b(not|ineligible|cannot|won't|no longer)\b"), _r(r"\b(sponsorship|sponsor)[^.]{0,40}\bincluding\b[^.]{0,20}\b(opt|cpt)\b")],
+    "sponsorship_offered": [_r(r"\b(visa|immigration|h-?1b) sponsorship (is |may be |will be )?(available|offered|provided|considered|possible)"), _r(r"\bsponsorship ?(is|may be|will be|can be|:) ?(available|offered|provided|considered|possible)\b"), _r(r"\b(we|will|can|do|may|willing to|able to|happy to|open to) (\w+ )?(sponsor|provide (visa |immigration )?sponsorship|offer (visa |immigration )?sponsorship)\b(?! (events|programs?))")],
+    "excludes_student_authorization": [_r(r"\b(not|unable|cannot|no)\b[^.]{0,40}\b(sponsor|support)\w*.{0,220}\b(stem opt|opt|cpt)\b"), _r(r"\b(not|no|unable|cannot|does not|do not|exclud\w+|ineligible)\b[^.]{0,90}\b(stem opt|opt\b|cpt\b|f-?1\b)"), _r(r"\b(stem opt|opt|cpt|f-?1)\b[^.]{0,60}\b(not|ineligible|cannot|won't|no longer)\b"), _r(r"\b(sponsorship|sponsor)[^.]{0,40}\bincluding\b[^.]{0,20}\b(opt|cpt)\b")],
     "accepts_student_authorization": [_r(r"\b(opt|cpt|f-?1)\b[^.]{0,50}\b(accepted|welcome|eligible|ok(ay)?|considered|encouraged)\b"), _r(r"\b(accept|welcome|consider)\w*[^.]{0,40}\b(opt|cpt|f-?1)\b")],
     "citizen_required": [_r(r"\b(must|required|require[sd]?|need to|only|mandatory)\b[^.]{0,50}\b(us|united states|u\.s\.) citizen(s|ship)?\b"), _r(r"\b(us|united states) citizen(s|ship)?\b[^.]{0,60}\b(required|only|mandatory|must|is a requirement)\b"),
                          _r(r"^\s*(mandatory:? ?|clearance required:? ?|eligibility:? ?)?(must be )?(an? )?us citizen(ship)?(\.|,|$)"), _r(r"\bcitizenship is required\b|\bcitizenship required\b"), _r(r"\bcitizens? (or|and|/) (permanent residents?|green ?card)[^.]{0,30}(only|required)|\bmust be (a )?(us )?(citizen|permanent resident)|\bonly (us )?citizens")],
-    "us_person_required": [_r(r"\bonly us persons?\b|\bus persons? only\b"), _r(r"\bus persons?\b[^.]{0,50}\b(status|required|only|must|as defined)\b|\b(must|required)[^.]{0,40}\bus persons?\b"), _r(r"\b(itar|export[- ]control\w*|ear)\b[^.]{0,120}\b(must|require[sd]?|requiring|only|eligib\w+)\b|\b(must|require[sd]?|requiring)\b[^.]{0,100}\b(itar|export[- ]control\w*)\b"),
+    "us_person_required": [_r(r"\bonly us persons?\b|\bus persons? only\b"), _r(r"\bus persons?\b[^.]{0,50}\b(status|required|only|must|as defined)\b|\b(must|required)[^.]{0,40}\bus persons?\b"), _r(r"\b(itar|export[- ]control\w*|ear|export regulations)\b[^.]{0,200}\b(us person|us citizen|citizen of the us|permanent resident|citizenship)\b|\b(us person|us citizen\w*|permanent resident)\b[^.]{0,100}\b(itar|export[- ]control\w*)\b"),
                            _r(r"\bpermanent (us )?work authorization\b|\bauthorized to work permanently\b|\bpermanently authorized\b")],
-    "clearance_required": [_r(r"\b(active |current |obtain |hold |maintain |possess )[^.]{0,50}\b(security clearance|secret|top secret|ts/sci|dod clearance)\b"), _r(r"\b(secret|top secret|ts/sci|security) clearance\b[^.]{0,30}\b(required|is required|mandatory)\b"), _r(r"\bclearance required\b")],
+    "clearance_required": [_r(r"\b(capable of|able to|ability to|eligib\w+ (to|for)|qualify for)\b(?!.*public trust)[^.]{0,40}\b(secret|security clearance|clearance)\b"), _r(r"\b(active |current |obtain |hold |maintain |possess )[^.]{0,50}\b(security clearance|secret|top secret|ts/sci|dod clearance)\b"), _r(r"\b(secret|top secret|ts/sci|security) clearance\b[^.]{0,30}\b(required|is required|mandatory)\b"), _r(r"\bclearance required\b")],
+    "export_control_mentioned": [_r(r"\b(subject to|under|with)\b[^.]{0,40}\b(us )?export (control|administration)|\bexport control (compliance|notice)|\bitar\b")],
     "public_trust": [_r(r"\bpublic trust\b")],
     "work_authorization_stated": [_r(r"\b(legally )?(authorized|authorization|eligible|eligibility) to work\b"), _r(r"\bwork authorization\b")],
     "sponsorship_question": [_r(r"\bsponsor\w*[^.]{0,60}\?|\bwill you (now|require)[^?]{0,80}sponsor")],
@@ -86,6 +87,8 @@ def extract(text):
            "graduation": [], "must_be_enrolled": None, "must_return_to_school": None, "years_required": None, "years_preferred": None, "certs_required": [], "certs_preferred": [], "residency": None, "closed_wording": None}
     section_pref = False
     for s in sentences(text):
+        s = re.sub(r"\b[Oo]pt([- ](?:out|in|for|to)\b|\b)", r"choose\1", s)  # "opt out of cookies" is not OPT
+        s = re.sub(r"\bmedical clearance", "medical check", s, flags=re.I)
         if re.match(r"^(preferred|nice to have|bonus|desired|additional|ideal)\b[^.]{0,40}$", s, re.I): section_pref = True
         elif re.match(r"^(required|minimum|basic|requirements|what you|you have|responsibilities|qualifications|must)\b[^.]{0,40}$", s, re.I): section_pref = False
         q = s[:400]
@@ -104,6 +107,7 @@ def extract(text):
             if soft and name in ("citizen_required", "us_person_required", "clearance_required", "public_trust") and not re.search(r"\b(must|is required|citizenship required)\b", s, re.I):
                 if not re.search(r"\bnot (required|necessary|needed)\b", s, re.I) and re.search(r"citizen|clearance|green card|us person|public trust", s, re.I): out["flags"].setdefault("citizenship_or_clearance_mentioned", q)
                 continue
+            if name == "citizen_required" and re.search(r"\bor\b[^.]{0,30}\bauthorized to work", s, re.I): continue
             if re.search(r"(citizen\w*|clearance)[^.]{0,20}\bnot (required|necessary|needed)\b", s, re.I) and name in ("citizen_required", "clearance_required"): continue
             if not any(p.search(s) for p in (pats + RULES["no_sponsorship"] if name == "no_sponsorship_now_or_future" else pats)): continue
             if name == "no_sponsorship_now_or_future" and not (FUTURE.search(s)): continue
@@ -129,3 +133,23 @@ def extract(text):
         if RESID.search(s) and not out["residency"]: out["residency"] = q
     if "no_sponsorship_now_or_future" in out["flags"]: out["flags"].pop("no_sponsorship", None)
     return out
+
+
+# What kind of work the description is about. Used only to settle unclear titles.
+SIGNALS = {
+    "support": r"help ?desk|service desk|troubleshoot\w*|ticket\w*|end[- ]users?|active directory|entra|okta|windows|macos|laptops?|desktops?|hardware|printers?|zendesk|intercom|jira service|sla\b|slas\b|escalat\w*|technical support|password|remote support|knowledge base|root cause",
+    "data": r"\bsql\b|tableau|power ?bi|looker|dashboards?|data analysis|data quality|\betl\b|snowflake|excel\b|python\b|analytics",
+    "systems": r"servicenow|\bsaas\b|\bapis?\b|integrations?|\buat\b|user acceptance|business requirements|requirements gathering|salesforce|\berp\b|\bcrm\b|netsuite|workday|sap\b|sdlc|configur\w+|implementation",
+    "security": r"\bsiem\b|splunk|vulnerabilit\w*|\bnist\b|iso 27001|soc ?2|access reviews?|\biam\b|incident response|phishing|it controls|\bsox\b|cybersecurity|firewalls?",
+}
+ENGINEERING = re.compile(r"kubernetes|typescript|golang|c\+\+|\brust\b|react\b|microservices|distributed systems|terraform|machine learning|deep learning|pytorch|computer science fundamentals|production code|design and build", re.I)
+OTHER_WORK = re.compile(r"\bquota\b|cold call\w*|closing deals|sales pipeline|forklift|lift up to (7|8|9|10)\d|hand tools|welding|hydraulic|pneumatic|electrical schematics|patients?\b|gaap|month[- ]end|journal entries|food safety|children|multimeter|hvac|vehicle", re.I)
+
+
+def work_type(text):
+    """technical | engineering | other, with the words that led there."""
+    t = clean(text); hits = {k: sorted({m.lower() for m in re.findall(p, t, re.I)}) for k, p in SIGNALS.items()}
+    n = {k: len(v) for k, v in hits.items()}; eng = {m.lower() for m in ENGINEERING.findall(t)}; oth = {m.group(0).lower() for m in OTHER_WORK.finditer(t)}
+    total = sum(n.values())
+    kind = "engineering" if len(eng) >= 3 and n["support"] < 5 else "other" if len(oth) >= 3 and total < 10 else "technical" if total >= 5 and (n["support"] >= 3 or n["data"] >= 3 or n["systems"] >= 4 or n["security"] >= 3) else "other"
+    return {"kind": kind, "words": {k: v[:8] for k, v in hits.items() if v}, "engineering": sorted(eng), "other": sorted(oth)}

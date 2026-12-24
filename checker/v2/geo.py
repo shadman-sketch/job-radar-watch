@@ -49,7 +49,7 @@ OTHER_CITY = ("seattle", "chicago", "boston", "atlanta", "denver", "charlotte", 
               "boulder", "colorado springs", "madison", "des moines", "little rock", "bentonville", "cambridge, ma", "chattanooga", "knoxville", "charleston", "savannah", "hartford", "stamford", "providence", "lehi", "provo", "draper", "ann arbor", "grand rapids", "bozeman")
 NON_US = re.compile(r"\b(canada|ontario|quebec|british columbia|alberta|manitoba|toronto|vancouver|montr[eé]al|ottawa|calgary|mississauga|waterloo|uk|u\.k\.|gb|gbr|united kingdom|england|scotland|wales|london|manchester, (uk|england|gb)|belfast|edinburgh|ireland|dublin|germany|deutschland|berlin|munich|m[uü]nchen|hamburg|frankfurt|"
                     r"france|paris(?!,? (tx|texas))|india|bangalore|bengaluru|hyderabad|pune|mumbai|delhi|gurgaon|gurugram|noida|chennai|kolkata|ahmedabad|philippines|manila|cebu|makati|taguig|mexico(?! ?,? ?(nm|mo))(?<!new mexico)|ciudad de|guadalajara|monterrey|tijuana|brazil|brasil|s[aã]o paulo|argentina|buenos aires|colombia|bogot[aá]|medell[ií]n|chile|santiago|peru|lima, peru|"
-                    r"poland|warsaw|krak[oó]w|wroc[lł]aw|romania|bucharest|spain|madrid|barcelona|portugal|lisbon|porto|netherlands|amsterdam|belgium|brussels|israel|tel aviv|singapore|japan|tokyo|osaka|australia|sydney|melbourne|brisbane|new zealand|auckland|emea|apac|latam|europe|costa rica|san jos[eé], costa|"
+                    r"poland|warsaw|krak[oó]w|wroc[lł]aw|romania|bucharest|spain|madrid|barcelona|portugal|lisbon|porto|netherlands|amsterdam|belgium|brussels|israel|tel aviv|singapore|japan|tokyo|osaka|australia|sydney|melbourne|brisbane|new zealand|auckland|emea|apac|latam|europe|south america|ksa|middle east|asia|africa(?!n)|costa rica|san jos[eé], costa|"
                     r"south africa|johannesburg|cape town|egypt|cairo|ukraine|kyiv|serbia|belgrade|czech\w*|prague|sweden|stockholm|denmark|copenhagen|finland|helsinki|norway|oslo|switzerland|zurich|geneva|austria|vienna, austria|italy|milan|rome, italy|greece|athens, greece|bulgaria|sofia|hungary|budapest|croatia|lithuania|vilnius|latvia|estonia|slovakia|slovenia|china|shanghai|beijing|shenzhen|hong kong|"
                     r"korea|seoul|taiwan|taipei|vietnam|hanoi|ho chi minh|malaysia|kuala lumpur|penang|indonesia|jakarta|thailand|bangkok|pakistan|karachi|lahore|bangladesh|dhaka|sri lanka|colombo|nepal|nigeria|lagos|kenya|nairobi|ghana|uae|united arab emirates|dubai|abu dhabi|saudi|riyadh|qatar|doha|kuwait|bahrain|turkey|t[uü]rkiye|istanbul|morocco|puerto rico|dominican republic|guatemala|honduras|el salvador|panama|jamaica|luxembourg|malta|cyprus|armenia|georgia, country|kazakhstan|uzbekistan)\b", re.I)
 NON_US_CODE = re.compile(r"(?:^|[,\-_/| ])(IND|CAN|GBR|DEU|MEX|PHL|POL|AUS|SGP|IRL|BRA|CHN|JPN|FRA|ESP|ITA|NLD|MYS|CRI|COL|ROU|HUN|CZE|ISR|KOR|TWN|THA|ARE)(?:$|[,\-_/| ])")
@@ -81,6 +81,7 @@ def _one(seg):
     # "City, Washington" style beats a city called Washington; "Virginia Beach" etc. still name the state
     states = codes or names
     tx = "TX" in codes or "TX" in names
+    if re.search(r"\bSan Jose, CR\b", s): return ("non_us", None, s)
     cc = re.search(r",\s*([a-z]{2})$", s)  # "City, Region, fi": SmartRecruiters country code, always lower case
     if cc and cc.group(1) != "us": return ("non_us", None, s)
     if re.match(r"[A-Z]{2}\s*-", s) and NON_US.search(s[2:]) and not s.startswith("US"): return ("non_us", None, s)  # "IN - Bangalore" is India, not Indiana
@@ -115,6 +116,8 @@ def parse(text, remote=False, title="", url="", page_only=False):
     raw = "" if page_only and (text or "") == (title or "") else re.sub(r"\s+", " ", (text or "").replace("\u00a0", " ")).strip()
     excl = EXCLUDE.search(raw)
     body = EXCLUDE.sub(" ", raw) if excl else raw
+    if re.search(r"\b(APAC|EMEA|LATAM|MEA|ANZ|DACH)\b", title or "") and not US.search(body):
+        return {"tier": "non_us", "mode": "remote" if remote else "unknown", "places": [], "restricted_to": None, "reason": "title names a region outside the United States"}
     is_remote = bool((remote or REMOTE.search(body)) and not NOT_REMOTE.search(body))
     if not is_remote and re.search(r"[(\-–,|]\s*(fully |100% |us |u\.s\. )?remote\b|\bremote\)?\s*$", title or "", re.I) and not re.search(r"remote (site|sensing|monitoring|hands)", title or "", re.I):
         is_remote = True
