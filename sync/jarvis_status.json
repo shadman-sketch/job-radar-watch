@@ -1,114 +1,214 @@
 {
- "schema": "sync-pilot-status/1",
- "synthetic": true,
- "written_by": "jarvis",
- "revision": 1,
- "previous_revision": 0,
- "updated_at": "2026-12-24T11:46:29.051Z",
- "handoff_revision_read": 3,
- "event_count": 10,
- "events": [
-  {
-   "event_id": "J-0001",
-   "job_id": "pilot:example-01:1001",
-   "state": "received",
-   "occurred_at": "2026-12-24T11:46:29.051Z",
-   "recorded_at": "2026-12-24T11:46:29.051Z",
-   "evidence": null,
-   "write_mode": "scheduled"
-  },
-  {
-   "event_id": "J-0002",
-   "job_id": "pilot:example-01:1002",
-   "state": "received",
-   "occurred_at": "2026-12-24T11:46:29.051Z",
-   "recorded_at": "2026-12-24T11:46:29.051Z",
-   "evidence": null,
-   "write_mode": "scheduled"
-  },
-  {
-   "event_id": "J-0003",
-   "job_id": "pilot:example-02:1003",
-   "state": "received",
-   "occurred_at": "2026-12-24T11:46:29.051Z",
-   "recorded_at": "2026-12-24T11:46:29.051Z",
-   "evidence": null,
-   "write_mode": "scheduled"
-  },
-  {
-   "event_id": "J-0004",
-   "job_id": "pilot:example-02:1004",
-   "state": "received",
-   "occurred_at": "2026-12-24T11:46:29.051Z",
-   "recorded_at": "2026-12-24T11:46:29.051Z",
-   "evidence": null,
-   "write_mode": "scheduled"
-  },
-  {
-   "event_id": "J-0005",
-   "job_id": "pilot:example-03:1005",
-   "state": "received",
-   "occurred_at": "2026-12-24T11:46:29.051Z",
-   "recorded_at": "2026-12-24T11:46:29.051Z",
-   "evidence": null,
-   "write_mode": "scheduled"
-  },
-  {
-   "event_id": "J-0006",
-   "job_id": "pilot:example-03:1006",
-   "state": "received",
-   "occurred_at": "2026-12-24T11:46:29.051Z",
-   "recorded_at": "2026-12-24T11:46:29.051Z",
-   "evidence": null,
-   "write_mode": "scheduled"
-  },
-  {
-   "event_id": "J-0007",
-   "job_id": "pilot:example-04:1007",
-   "state": "received",
-   "occurred_at": "2026-12-24T11:46:29.051Z",
-   "recorded_at": "2026-12-24T11:46:29.051Z",
-   "evidence": null,
-   "write_mode": "scheduled"
-  },
-  {
-   "event_id": "J-0008",
-   "job_id": "pilot:example-04:1008",
-   "state": "received",
-   "occurred_at": "2026-12-24T11:46:29.051Z",
-   "recorded_at": "2026-12-24T11:46:29.051Z",
-   "evidence": null,
-   "write_mode": "scheduled"
-  },
-  {
-   "event_id": "J-0009",
-   "job_id": "pilot:example-05:1009",
-   "state": "received",
-   "occurred_at": "2026-12-24T11:46:29.051Z",
-   "recorded_at": "2026-12-24T11:46:29.051Z",
-   "evidence": null,
-   "write_mode": "scheduled"
-  },
-  {
-   "event_id": "J-0010",
-   "job_id": "pilot:example-05:1010",
-   "state": "received",
-   "occurred_at": "2026-12-24T11:46:29.051Z",
-   "recorded_at": "2026-12-24T11:46:29.051Z",
-   "evidence": null,
-   "write_mode": "scheduled"
-  }
- ],
- "tests": [
-  {
-   "test": "T1",
-   "result": "not_run",
-   "note": "First batch constructed; verify GitHub readback before declaring pass."
-  },
-  {
-   "test": "T6",
-   "result": "not_run",
-   "note": "Scheduled write attempted; confirm unattended completion on readback."
-  }
- ]
+  "schema": "sync-pilot-status/1",
+  "synthetic": true,
+  "written_by": "jarvis",
+  "revision": 2,
+  "previous_revision": 1,
+  "updated_at": "2026-12-24T12:25:24.227Z",
+  "handoff_revision_read": 4,
+  "event_count": 20,
+  "events": [
+    {
+      "event_id": "J-0001",
+      "job_id": "pilot:example-01:1001",
+      "state": "received",
+      "occurred_at": "2026-12-24T11:46:29.051Z",
+      "recorded_at": "2026-12-24T11:46:29.051Z",
+      "evidence": null,
+      "write_mode": "scheduled"
+    },
+    {
+      "event_id": "J-0002",
+      "job_id": "pilot:example-01:1002",
+      "state": "received",
+      "occurred_at": "2026-12-24T11:46:29.051Z",
+      "recorded_at": "2026-12-24T11:46:29.051Z",
+      "evidence": null,
+      "write_mode": "scheduled"
+    },
+    {
+      "event_id": "J-0003",
+      "job_id": "pilot:example-02:1003",
+      "state": "received",
+      "occurred_at": "2026-12-24T11:46:29.051Z",
+      "recorded_at": "2026-12-24T11:46:29.051Z",
+      "evidence": null,
+      "write_mode": "scheduled"
+    },
+    {
+      "event_id": "J-0004",
+      "job_id": "pilot:example-02:1004",
+      "state": "received",
+      "occurred_at": "2026-12-24T11:46:29.051Z",
+      "recorded_at": "2026-12-24T11:46:29.051Z",
+      "evidence": null,
+      "write_mode": "scheduled"
+    },
+    {
+      "event_id": "J-0005",
+      "job_id": "pilot:example-03:1005",
+      "state": "received",
+      "occurred_at": "2026-12-24T11:46:29.051Z",
+      "recorded_at": "2026-12-24T11:46:29.051Z",
+      "evidence": null,
+      "write_mode": "scheduled"
+    },
+    {
+      "event_id": "J-0006",
+      "job_id": "pilot:example-03:1006",
+      "state": "received",
+      "occurred_at": "2026-12-24T11:46:29.051Z",
+      "recorded_at": "2026-12-24T11:46:29.051Z",
+      "evidence": null,
+      "write_mode": "scheduled"
+    },
+    {
+      "event_id": "J-0007",
+      "job_id": "pilot:example-04:1007",
+      "state": "received",
+      "occurred_at": "2026-12-24T11:46:29.051Z",
+      "recorded_at": "2026-12-24T11:46:29.051Z",
+      "evidence": null,
+      "write_mode": "scheduled"
+    },
+    {
+      "event_id": "J-0008",
+      "job_id": "pilot:example-04:1008",
+      "state": "received",
+      "occurred_at": "2026-12-24T11:46:29.051Z",
+      "recorded_at": "2026-12-24T11:46:29.051Z",
+      "evidence": null,
+      "write_mode": "scheduled"
+    },
+    {
+      "event_id": "J-0009",
+      "job_id": "pilot:example-05:1009",
+      "state": "received",
+      "occurred_at": "2026-12-24T11:46:29.051Z",
+      "recorded_at": "2026-12-24T11:46:29.051Z",
+      "evidence": null,
+      "write_mode": "scheduled"
+    },
+    {
+      "event_id": "J-0010",
+      "job_id": "pilot:example-05:1010",
+      "state": "received",
+      "occurred_at": "2026-12-24T11:46:29.051Z",
+      "recorded_at": "2026-12-24T11:46:29.051Z",
+      "evidence": null,
+      "write_mode": "scheduled"
+    },
+    {
+      "event_id": "J-0011",
+      "job_id": "pilot:example-06:1011",
+      "state": "received",
+      "occurred_at": "2026-12-24T12:25:24.227Z",
+      "recorded_at": "2026-12-24T12:25:24.227Z",
+      "evidence": null,
+      "write_mode": "scheduled"
+    },
+    {
+      "event_id": "J-0012",
+      "job_id": "pilot:example-06:1012",
+      "state": "received",
+      "occurred_at": "2026-12-24T12:25:24.227Z",
+      "recorded_at": "2026-12-24T12:25:24.227Z",
+      "evidence": null,
+      "write_mode": "scheduled"
+    },
+    {
+      "event_id": "J-0013",
+      "job_id": "pilot:example-07:1013",
+      "state": "received",
+      "occurred_at": "2026-12-24T12:25:24.227Z",
+      "recorded_at": "2026-12-24T12:25:24.227Z",
+      "evidence": null,
+      "write_mode": "scheduled"
+    },
+    {
+      "event_id": "J-0014",
+      "job_id": "pilot:example-07:1014",
+      "state": "received",
+      "occurred_at": "2026-12-24T12:25:24.227Z",
+      "recorded_at": "2026-12-24T12:25:24.227Z",
+      "evidence": null,
+      "write_mode": "scheduled"
+    },
+    {
+      "event_id": "J-0015",
+      "job_id": "pilot:example-08:1015",
+      "state": "received",
+      "occurred_at": "2026-12-24T12:25:24.227Z",
+      "recorded_at": "2026-12-24T12:25:24.227Z",
+      "evidence": null,
+      "write_mode": "scheduled"
+    },
+    {
+      "event_id": "J-0016",
+      "job_id": "pilot:example-08:1016",
+      "state": "received",
+      "occurred_at": "2026-12-24T12:25:24.227Z",
+      "recorded_at": "2026-12-24T12:25:24.227Z",
+      "evidence": null,
+      "write_mode": "scheduled"
+    },
+    {
+      "event_id": "J-0017",
+      "job_id": "pilot:example-09:1017",
+      "state": "received",
+      "occurred_at": "2026-12-24T12:25:24.227Z",
+      "recorded_at": "2026-12-24T12:25:24.227Z",
+      "evidence": null,
+      "write_mode": "scheduled"
+    },
+    {
+      "event_id": "J-0018",
+      "job_id": "pilot:example-09:1018",
+      "state": "received",
+      "occurred_at": "2026-12-24T12:25:24.227Z",
+      "recorded_at": "2026-12-24T12:25:24.227Z",
+      "evidence": null,
+      "write_mode": "scheduled"
+    },
+    {
+      "event_id": "J-0019",
+      "job_id": "pilot:example-10:1019",
+      "state": "received",
+      "occurred_at": "2026-12-24T12:25:24.227Z",
+      "recorded_at": "2026-12-24T12:25:24.227Z",
+      "evidence": null,
+      "write_mode": "scheduled"
+    },
+    {
+      "event_id": "J-0020",
+      "job_id": "pilot:example-10:1020",
+      "state": "received",
+      "occurred_at": "2026-12-24T12:25:24.227Z",
+      "recorded_at": "2026-12-24T12:25:24.227Z",
+      "evidence": null,
+      "write_mode": "scheduled"
+    }
+  ],
+  "tests": [
+    {
+      "test": "T1",
+      "result": "pass",
+      "note": "First scheduled run readback verified ten received events, one per synthetic job."
+    },
+    {
+      "test": "T6",
+      "result": "pass",
+      "note": "First scheduled write completed without approval and was read back; this run is independently scheduled."
+    },
+    {
+      "test": "T5",
+      "result": "pass",
+      "note": "Simulated prepare-discard-resume before sending: discarded draft, refetched both files, regenerated the same ten IDs from durable state."
+    },
+    {
+      "test": "T7",
+      "result": "not_run",
+      "note": "Resumed from revision 1 and preserved all ten events in candidate revision 2; final readback required."
+    }
+  ]
 }
