@@ -1,6 +1,6 @@
 """Location recognition. parse(text, remote=False, title="", url="") returns
 {"tier", "mode", "places", "reason", "restricted_to"}
-tier   primary     DFW, within about an hour of Arlington, TX
+tier   primary     DFW area
        secondary   Austin, Houston, San Antonio areas
        relocation  NY, NJ, PA, VA, DC, CA, FL, AZ
        remote_us   fully remote in the United States
