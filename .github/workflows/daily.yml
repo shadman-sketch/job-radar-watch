@@ -59,3 +59,7 @@ jobs:
           git commit -m "Watchlist run $(date -u +%F)" || echo "nothing to commit"
           git pull --rebase -X theirs --autostash
           git push
+
+      # After the normal results are safely saved. Does nothing while v2 is off; fails the run when v2 is on and had a problem.
+      - name: Discovery v2 health
+        run: python checker/v2/health.py

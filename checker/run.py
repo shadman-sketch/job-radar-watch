@@ -57,11 +57,17 @@ def session():
     return s
 
 
+READERS, READER_PROBLEM = {}, None
+if SETTINGS.get("reader_fixes"):  # off by default; a problem here is reported and the current readers are used
+    try:
+        from v2.readers import FIXED as READERS
+    except Exception as e:  # noqa: BLE001
+        READER_PROBLEM = f"corrected readers could not be loaded, current readers used: {type(e).__name__}: {e}"
+
+
 def fetch(company, cfg):
     fn = ADAPTERS.get(cfg.get("adapter"))
-    if SETTINGS.get("reader_fixes"):  # off by default
-        from v2.readers import FIXED
-        fn = FIXED.get(cfg.get("adapter"), fn)
+    fn = READERS.get(cfg.get("adapter"), fn)  # empty unless reader_fixes is on
     if not fn:
         return company, cfg, None, "no adapter"
     last = None
@@ -287,15 +293,20 @@ def main():
     (RES / "open_now.json").write_text(json.dumps({"date": today.isoformat(), "count": len(open_now), "jobs": open_now}, indent=1))
     (RES / "status.json").write_text(json.dumps(status, indent=1, sort_keys=True))
 
-    # Discovery v2: off unless data/settings.json says "shadow" or "v2". A problem here never stops the normal results.
+    # Discovery v2: off unless data/settings.json says "shadow" or "v2". It never stops the normal results, and a problem is written to
+    # results/v2/status.json, shown as a workflow error and turned into a failed run by the last workflow step.
     mode = SETTINGS.get("discovery_mode", "v1")
-    if mode in ("shadow", "v2"):
+    if READER_PROBLEM:
+        print("DISCOVERY V2 FAILED:", READER_PROBLEM)
+        (RES / "reader_problem.json").write_text(json.dumps({"run_at": now.isoformat(timespec="seconds"), "error": READER_PROBLEM}))
+    elif (RES / "reader_problem.json").exists():
+        (RES / "reader_problem.json").unlink()
+    if mode != "v1":
         try:
-            from v2.output import write as write_v2
-            n_active, n_verify, n_all = write_v2(RES, results, companies, today.isoformat(), now.isoformat(timespec="seconds"), parse_date, mode)
-            print(f"discovery {mode}: {n_active} active, {n_verify} to verify, {n_all} listings accounted for")
+            from v2.health import guarded_write
+            guarded_write(RES, results, companies, today.isoformat(), now.isoformat(timespec="seconds"), parse_date, mode, [READER_PROBLEM] if READER_PROBLEM else [])
         except Exception as e:  # noqa: BLE001
-            print(f"discovery {mode} failed, normal results kept: {type(e).__name__}: {e}")
+            print(f"DISCOVERY V2 FAILED: {type(e).__name__}: {e}")  # no fresh status file, so the last workflow step fails the run
 
     ok = sum(1 for s in status.values() if s["extracted"])
     no_list = [s for s in status.values() if s["state"] == "no_listings_found"]
