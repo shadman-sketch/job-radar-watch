@@ -1,0 +1,309 @@
+[
+ {
+  "cid": "1054",
+  "base": "https://careers.cargurus.com/us",
+  "status": 200,
+  "final": "https://careers.cargurus.com/us/en",
+  "size": 103257,
+  "has_ddo": true,
+  "has_eager": false,
+  "title": "",
+  "scripts": [
+   "https://careers.cargurus.com/widgets",
+   "en_us",
+   "CABCARUS",
+   "external",
+   "CABCARUS"
+  ],
+  "current_reader": 0
+ },
+ {
+  "cid": "113",
+  "base": "https://www.qualtrics.com",
+  "status": 404,
+  "final": "https://www.qualtrics.com/search-results/?keywords=support",
+  "size": 65096,
+  "has_ddo": false,
+  "has_eager": false,
+  "title": "404 - Qualtrics",
+  "scripts": [
+   "en",
+   "en",
+   "en"
+  ],
+  "current_reader": "HTTPError"
+ },
+ {
+  "cid": "1150",
+  "base": "https://jobs.fearless.com/us",
+  "status": 200,
+  "final": "https://jobs.fearless.com/us/en",
+  "size": 87521,
+  "has_ddo": true,
+  "has_eager": false,
+  "title": "",
+  "scripts": [
+   "https://jobs.fearless.com/widgets",
+   "en_us",
+   "FMDFABUS",
+   "external",
+   "FMDFABUS"
+  ],
+  "current_reader": 0
+ },
+ {
+  "cid": "1213",
+  "base": "https://careers.highmoonstudios.com",
+  "status": 200,
+  "final": "https://careers.highmoonstudios.com/search-results?keywords=support",
+  "size": 121762,
+  "has_ddo": true,
+  "has_eager": true,
+  "title": "",
+  "total": 1,
+  "parsed": 1,
+  "keys": [
+   "status",
+   "hits",
+   "totalHits",
+   "data",
+   "eid"
+  ],
+  "scripts": [
+   "https://careers.highmoonstudios.com/widgets",
+   "en_us",
+   "HMSTUS",
+   "external",
+   "HMSTUS"
+  ],
+  "current_reader": 1
+ },
+ {
+  "cid": "135",
+  "base": "https://careers.aarons.com/us",
+  "status": 200,
+  "final": "https://careers.aarons.com/us/en",
+  "size": 79660,
+  "has_ddo": true,
+  "has_eager": false,
+  "title": "",
+  "scripts": [
+   "https://careers.aarons.com/widgets",
+   "en_us",
+   "AIAAAAUS",
+   "external",
+   "AIAAAAUS"
+  ],
+  "current_reader": 0
+ },
+ {
+  "cid": "14",
+  "base": "https://jobsearch.childrens.com",
+  "status": 200,
+  "final": "https://jobsearch.childrens.com/search-results?keywords=support",
+  "size": 164702,
+  "has_ddo": true,
+  "has_eager": true,
+  "title": "",
+  "total": 178,
+  "parsed": 10,
+  "keys": [
+   "status",
+   "hits",
+   "totalHits",
+   "data",
+   "eid"
+  ],
+  "scripts": [
+   "https://jobsearch.childrens.com/widgets",
+   "en_us",
+   "CHHEUS",
+   "external",
+   "CHHEUS"
+  ],
+  "current_reader": 25
+ },
+ {
+  "cid": "140",
+  "base": "https://www.acadiacareers.com/us",
+  "status": 200,
+  "final": "https://www.acadiacareers.com/us/en",
+  "size": 142928,
+  "has_ddo": true,
+  "has_eager": false,
+  "title": "",
+  "scripts": [
+   "https://www.acadiacareers.com/widgets",
+   "en_us",
+   "ACXACAUS",
+   "external",
+   "ACXACAUS"
+  ],
+  "current_reader": 0
+ },
+ {
+  "cid": "141",
+  "base": "https://careers.activisionblizzard.com",
+  "status": 200,
+  "final": "https://careers.activisionblizzard.com/search-results?keywords=support",
+  "size": 116284,
+  "has_ddo": true,
+  "has_eager": true,
+  "title": "",
+  "total": 28,
+  "parsed": 10,
+  "keys": [
+   "status",
+   "hits",
+   "totalHits",
+   "data",
+   "eid"
+  ],
+  "scripts": [
+   "https://careers.activisionblizzard.com/widgets",
+   "en_us",
+   "ACCOUS",
+   "external",
+   "ACCOUS"
+  ],
+  "current_reader": 28
+ },
+ {
+  "cid": "142",
+  "base": "https://careers.adobe.com/us",
+  "status": 200,
+  "final": "https://careers.adobe.com/us/en",
+  "size": 265313,
+  "has_ddo": true,
+  "has_eager": false,
+  "title": "",
+  "scripts": [
+   "https://careers.adobe.com/widgets",
+   "en_us",
+   "ADOBUS",
+   "external",
+   "ADOBUS"
+  ],
+  "current_reader": 0
+ },
+ {
+  "cid": "1523",
+  "base": "https://jobs.aerotek.com/us",
+  "status": 200,
+  "final": "https://jobs.aerotek.com/us/en",
+  "size": 102568,
+  "has_ddo": true,
+  "has_eager": false,
+  "title": "",
+  "scripts": [
+   "https://jobs.aerotek.com/widgets",
+   "en_us",
+   "AEROUS",
+   "external",
+   "AEROUS"
+  ],
+  "current_reader": 0
+ },
+ {
+  "cid": "193",
+  "base": "https://careers.atimaterials.com/us",
+  "status": 200,
+  "final": "https://careers.atimaterials.com/us/en",
+  "size": 157673,
+  "has_ddo": true,
+  "has_eager": false,
+  "title": "",
+  "scripts": [
+   "https://careers.atimaterials.com/widgets",
+   "en_us",
+   "AIGAIEUS",
+   "external",
+   "AIGAIEUS"
+  ],
+  "current_reader": 0
+ },
+ {
+  "cid": "22",
+  "base": "https://careers.dfwairport.com/us",
+  "status": 200,
+  "final": "https://careers.dfwairport.com/us/en",
+  "size": 76143,
+  "has_ddo": true,
+  "has_eager": false,
+  "title": "",
+  "scripts": [
+   "https://careers.dfwairport.com/widgets",
+   "en_us",
+   "DFWDIAUS",
+   "external",
+   "DFWDIAUS"
+  ],
+  "current_reader": 0
+ },
+ {
+  "cid": "232",
+  "base": "https://careers.brighthorizons.com/us",
+  "status": 200,
+  "final": "https://careers.brighthorizons.com/us/en",
+  "size": 89257,
+  "has_ddo": true,
+  "has_eager": false,
+  "title": "",
+  "scripts": [
+   "https://careers.brighthorizons.com/widgets",
+   "en_us",
+   "BHFSUS",
+   "external",
+   "BHFSUS"
+  ],
+  "current_reader": 0
+ },
+ {
+  "cid": "253",
+  "base": "https://www.campingworldjobs.com/us",
+  "status": 404,
+  "final": "https://www.campingworldjobs.com/us/search-results?keywords=support",
+  "size": 61984,
+  "has_ddo": false,
+  "has_eager": false,
+  "title": "",
+  "scripts": [],
+  "current_reader": "HTTPError"
+ },
+ {
+  "cid": "258",
+  "base": "https://careers.cboe.com/us",
+  "status": 200,
+  "final": "https://careers.cboe.com/us/en",
+  "size": 1112368,
+  "has_ddo": true,
+  "has_eager": false,
+  "title": "",
+  "scripts": [
+   "https://careers.cboe.com/widgets",
+   "en_us",
+   "CBJCGMUS",
+   "external",
+   "CBJCGMUS"
+  ],
+  "current_reader": 0
+ },
+ {
+  "cid": "262",
+  "base": "https://careers.cencora.com/us",
+  "status": 200,
+  "final": "https://careers.cencora.com/us/en",
+  "size": 81707,
+  "has_ddo": true,
+  "has_eager": false,
+  "title": "",
+  "scripts": [
+   "https://careers.cencora.com/widgets",
+   "en_us",
+   "CHKCENUS",
+   "external",
+   "CHKCENUS"
+  ],
+  "current_reader": 0
+ }
+]
