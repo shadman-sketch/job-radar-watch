@@ -1,0 +1,1481 @@
+[
+ {
+  "cid": "20",
+  "company": "Cook Children's Health Care System",
+  "url": "https://www.cookchildrens.org/careers/",
+  "found": [],
+  "links": [],
+  "result": "ok"
+ },
+ {
+  "cid": "23",
+  "company": "DXC Technology",
+  "url": "https://careers.dxc.com/",
+  "found": [],
+  "links": [
+   [
+    "https://consumer.ftc.gov/articles/job-scams",
+    "https://www.consumer.ftc.gov/articles/job-scams"
+   ],
+   [
+    "https://careers.dxc.com/job-cart/",
+    "Saved Jobs  (    )"
+   ],
+   [
+    "https://careers.dxc.com/job-search-results/",
+    "Search Jobs"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "33",
+  "company": "JLL",
+  "url": "https://www.jll.com/en-us/careers",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://jll.wd1.myworkdayjobs.com/jllcareers"
+   },
+   {
+    "adapter": "workday",
+    "via": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Chicago-IL/JLL-s-Talent-Network_REQ445692?source=APPLICANT_SOURCE-6-112"
+   },
+   {
+    "adapter": "workday",
+    "via": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Chicago-IL/JLL-s-Talent-Network_REQ445692?source=APPLICANT_SOURCE-6-35"
+   }
+  ],
+  "links": [
+   [
+    "https://jll.wd1.myworkdayjobs.com/jllcareers",
+    "Search all jobs open_in_new"
+   ],
+   [
+    "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Chicago-IL/JLL-s-Talent-Network_REQ445692?source=APPLICANT_SOURCE-6-112",
+    "Join JLL&#x27;s talent network open_in_new"
+   ],
+   [
+    "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Chicago-IL/JLL-s-Talent-Network_REQ445692?source=APPLICANT_SOURCE-6-35",
+    "Ready to get started?   arrow_forward"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "34",
+  "company": "Johnson Controls",
+  "url": "https://jobs.johnsoncontrols.com/",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://jci.wd5.myworkdayjobs.com/en-US/JCI/login"
+   },
+   {
+    "adapter": "workday",
+    "via": "https://jci.wd5.myworkdayjobs.com/en-US/JCI"
+   }
+  ],
+  "links": [
+   [
+    "https://jci.wd5.myworkdayjobs.com/en-US/JCI/login",
+    "Applicant Login"
+   ],
+   [
+    "https://jci.wd5.myworkdayjobs.com/en-US/JCI",
+    "Applicant Login"
+   ],
+   [
+    "https://jobs.johnsoncontrols.com/job-search",
+    "Search Jobs"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "38",
+  "company": "Methodist Health System",
+  "url": "https://www.methodisthealthsystem.org/careers",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://methodisthealthsystem.wd1.myworkdayjobs.com/MHS_Careers"
+   },
+   {
+    "adapter": "workday",
+    "via": "https://methodisthealthsystem.wd1.myworkdayjobs.com/en-US/MHS_Careers/introduceYourself"
+   },
+   {
+    "adapter": "workday",
+    "via": "https://methodisthealthsystem.wd1.myworkdayjobs.com/en-US/MHS_Careers/jobs"
+   }
+  ],
+  "links": [
+   [
+    "https://methodisthealthsystem.wd1.myworkdayjobs.com/MHS_Careers",
+    "View All"
+   ],
+   [
+    "https://methodisthealthsystem.wd1.myworkdayjobs.com/en-US/MHS_Careers/introduceYourself",
+    "Job Alerts"
+   ],
+   [
+    "https://methodisthealthsystem.wd1.myworkdayjobs.com/en-US/MHS_Careers/jobs",
+    "JOIN OUR TEAM"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "50",
+  "company": "Sabre",
+  "url": "https://www.sabre.com/careers/",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://sabre.wd1.myworkdayjobs.com/SabreJobs"
+   }
+  ],
+  "links": [
+   [
+    "https://sabre.wd1.myworkdayjobs.com/SabreJobs",
+    "View open roles"
+   ],
+   [
+    "https://www.sabre.com/airline-mosaic/experience-suite/airline-concierge/",
+    "Airline Concierge   One chat to search, book and m"
+   ],
+   [
+    "https://www.sabre.com/airline-mosaic/experience-suite/mcp-server/",
+    "MCP for Airlines   Let AI agents search, book, and"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "61",
+  "company": "Unisys",
+  "url": "https://www.unisys.com/careers/",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://unisys.wd5.myworkdayjobs.com/External"
+   },
+   {
+    "adapter": "workday",
+    "via": "https://unisys.wd5.myworkdayjobs.com/en-US/External/details/Applications-Architect-Manager_REQ572729?q=REQ572729"
+   },
+   {
+    "adapter": "workday",
+    "via": "https://unisys.wd5.myworkdayjobs.com/en-US/External/details/Manager--Emerging-Technologies---Digital-Marketing_REQ572883?q=REQ572883"
+   }
+  ],
+  "links": [
+   [
+    "https://unisys.wd5.myworkdayjobs.com/External",
+    "View more jobs"
+   ],
+   [
+    "https://unisys.wd5.myworkdayjobs.com/en-US/External/details/Applications-Architect-Manager_REQ572729?q=REQ572729",
+    "Applications Architect Manager               Santa"
+   ],
+   [
+    "https://unisys.wd5.myworkdayjobs.com/en-US/External/details/Manager--Emerging-Technologies---Digital-Marketing_REQ572883?q=REQ572883",
+    "Manager, Emerging Technologies               Remot"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "7",
+  "company": "Atmos Energy",
+  "url": "https://www.atmosenergy.com/careers/working-atmos-energy/",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://atmosenergy.wd108.myworkdayjobs.com/External_Career_Site"
+   }
+  ],
+  "links": [
+   [
+    "https://atmosenergy.wd108.myworkdayjobs.com/External_Career_Site",
+    "here"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "106",
+  "company": "Nexstar Media Group",
+  "url": "https://www.nexstar.tv/careers/",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://nexstar.wd5.myworkdayjobs.com/nexstar"
+   }
+  ],
+  "links": [
+   [
+    "https://nexstar.wd5.myworkdayjobs.com/nexstar",
+    "START YOUR NEXSTAR CAREER HERE"
+   ],
+   [
+    "https://www.nexstar.tv/company/",
+    "Corporate Profile"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "121",
+  "company": "Target",
+  "url": "https://corporate.target.com/careers",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://target.wd5.myworkdayjobs.com/targetcareers/login?redirect=%2Ftargetcareers%2FuserHome"
+   }
+  ],
+  "links": [
+   [
+    "https://target.wd5.myworkdayjobs.com/targetcareers/login?redirect=%2Ftargetcareers%2FuserHome",
+    "Go to Workday applicant portal"
+   ],
+   [
+    "https://corporate.target.com/careers/job-search",
+    "Job Search"
+   ],
+   [
+    "https://corporate.target.com/careers/job-alerts",
+    "Create Job Alert"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "129",
+  "company": "Vistra",
+  "url": "https://vistracorp.com/careers/",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://vst.wd5.myworkdayjobs.com/en-US/vistra_careers"
+   }
+  ],
+  "links": [
+   [
+    "https://vst.wd5.myworkdayjobs.com/en-US/vistra_careers",
+    "Search and Apply for Jobs"
+   ],
+   [
+    "https://vistracorp.com/corporate-governance/",
+    "Governance"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "1511",
+  "company": "City of Dallas",
+  "url": "https://dallascityhall.com/departments/humanresources/Pages/default.aspx",
+  "found": [],
+  "links": [],
+  "result": "ok"
+ },
+ {
+  "cid": "136",
+  "company": "Abbott Laboratories",
+  "url": "https://www.abbott.com/en-us/careers",
+  "found": [
+   {
+    "adapter": "phenom",
+    "base": "https://www.jobs.abbott/us",
+    "via": "https://www.jobs.abbott/us/en"
+   },
+   {
+    "adapter": "sitemap",
+    "base": "https://www.jobs.abbott",
+    "jobs": 1365
+   },
+   {
+    "adapter": "phenom",
+    "base": "https://www.jobs.abbott/us",
+    "via": "https://www.jobs.abbott/us/en/events"
+   },
+   {
+    "adapter": "sitemap",
+    "base": "https://www.jobs.abbott",
+    "jobs": 1365
+   },
+   {
+    "adapter": "workday",
+    "via": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/login"
+   }
+  ],
+  "links": [
+   [
+    "https://www.jobs.abbott/us/en",
+    "Search Jobs"
+   ],
+   [
+    "https://www.jobs.abbott/us/en/events",
+    "Conferences &amp; Events"
+   ],
+   [
+    "https://abbott.wd5.myworkdayjobs.com/abbottcareers/login",
+    "Application Status"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "147",
+  "company": "Agilent Technologies",
+  "url": "https://careers.agilent.com/",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers"
+   },
+   {
+    "adapter": "workday",
+    "via": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers"
+   }
+  ],
+  "links": [
+   [
+    "https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers",
+    "Search Grad &amp; Student Jobs"
+   ],
+   [
+    "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers",
+    "Search Experienced Jobs"
+   ],
+   [
+    "https://careers.agilent.com/graduates-students/",
+    "Graduates &amp; Students"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "150",
+  "company": "Albemarle",
+  "url": "https://www.albemarle.com/us/en/careers",
+  "found": [],
+  "links": [
+   [
+    "https://albemarle.eightfold.ai/careers?location=US",
+    "Job Opportunities"
+   ],
+   [
+    "https://albemarle.eightfold.ai/careers?query=intern&amp;location=any&amp;domain=albemarle.com&amp;sort_by=relevance&amp;triggerGoButton=false",
+    "View Opportunities"
+   ],
+   [
+    "https://investors.albemarle.com/governance/corporate-governance/governance-documents/default.aspx",
+    "Corporate Governance"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "151",
+  "company": "Alcoa",
+  "url": "https://www.alcoa.com/careers/en",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://alcoa.wd5.myworkdayjobs.com/Careers"
+   },
+   {
+    "adapter": "workday",
+    "via": "https://alcoa.wd5.myworkdayjobs.com/en-US/Careers?Location_Country=d903bb3fedad45039383f6de334ad4db&locations=78940cc24df40169408c4849cd0c83c2"
+   },
+   {
+    "adapter": "workday",
+    "via": "https://alcoa.wd5.myworkdayjobs.com/en-US/Careers?Location_Country=d903bb3fedad45039383f6de334ad4db&locations=78940cc24df4018f7d4bb648cd0ce8c1&locations=78940cc"
+   }
+  ],
+  "links": [
+   [
+    "https://alcoa.wd5.myworkdayjobs.com/Careers",
+    "Search Jobs & Apply"
+   ],
+   [
+    "https://alcoa.wd5.myworkdayjobs.com/en-US/Careers?Location_Country=d903bb3fedad45039383f6de334ad4db&locations=78940cc24df40169408c4849cd0c83c2",
+    "Kwinana"
+   ],
+   [
+    "https://alcoa.wd5.myworkdayjobs.com/en-US/Careers?Location_Country=d903bb3fedad45039383f6de334ad4db&locations=78940cc24df4018f7d4bb648cd0ce8c1&locations=78940cc",
+    "Pinjarra"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "155",
+  "company": "Allegion",
+  "url": "https://www.allegion.com/en/careers",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://allegion.wd5.myworkdayjobs.com/careers/jobs"
+   }
+  ],
+  "links": [
+   [
+    "https://allegion.wd5.myworkdayjobs.com/careers/jobs",
+    "Explore open roles"
+   ],
+   [
+    "https://www.allegion.com/en/solutions/research-innovation.html",
+    "Research &amp; Innovation"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "157",
+  "company": "Allison Transmission Holdings",
+  "url": "https://www.allisontransmission.com/careers",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://allisontransmission.wd1.myworkdayjobs.com/en-US/ATI-External/userHome"
+   }
+  ],
+  "links": [
+   [
+    "https://allisontransmission.wd1.myworkdayjobs.com/en-US/ATI-External/userHome",
+    "Already Applied? Check Your Application Status."
+   ],
+   [
+    "https://www.allisontransmission.com/careers/find-your-job-at-allison",
+    "Find Your Job at Allison"
+   ],
+   [
+    "https://www.allisontransmission.com/company/corporate-social-responsibility",
+    "Corporate Social Responsibility"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "159",
+  "company": "Allstate",
+  "url": "https://www.allstatecorporation.com/careers.aspx",
+  "found": [
+   {
+    "adapter": "sitemap",
+    "base": "https://www.allstate.jobs",
+    "jobs": 1
+   },
+   {
+    "adapter": "sitemap",
+    "base": "https://www.allstate.jobs",
+    "jobs": 1
+   },
+   {
+    "adapter": "workday",
+    "via": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/login"
+   }
+  ],
+  "links": [
+   [
+    "https://www.allstate.jobs/job-search-results/",
+    "Search Jobs"
+   ],
+   [
+    "https://www.allstate.jobs/events/",
+    "Events"
+   ],
+   [
+    "https://allstate.wd5.myworkdayjobs.com/allstate_careers/login",
+    "Check Application Status"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "160",
+  "company": "Ally Financial",
+  "url": "https://www.ally.com/about/careers/",
+  "found": [],
+  "links": [
+   [
+    "https://www.ally.com/about/careers/students/",
+    "Learn More"
+   ],
+   [
+    "https://www.ally.com/corporate-finance/",
+    "Corporate Finance"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "165",
+  "company": "AMC Networks",
+  "url": "https://www.amcglobalmedia.com/careers/",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://amcn.wd5.myworkdayjobs.com/amcnetworks/jobs"
+   }
+  ],
+  "links": [
+   [
+    "https://amcn.wd5.myworkdayjobs.com/amcnetworks/jobs",
+    "Search Jobs"
+   ],
+   [
+    "https://investors.amcglobalmedia.com/corporate-governance",
+    "Corporate Governance"
+   ]
+  ],
+  "result": "ReadTimeout: HTTPSConnectionPool(host='investors.amcglobalmedia.com', port=443): Read timed out. (read timeout=20"
+ },
+ {
+  "cid": "168",
+  "company": "American Electric Power",
+  "url": "https://www.aep.com/careers/",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/jobAlerts"
+   }
+  ],
+  "links": [
+   [
+    "https://aep.yello.co/app/collect/form/f15mIPNJAHZZmX5jGnRy1Q",
+    "Join Our Talent Community  Hear about events in yo"
+   ],
+   [
+    "https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/jobAlerts",
+    "Sign Up for Job Alerts  Create a profile to check "
+   ],
+   [
+    "https://www.aep.com/careers/positions/",
+    "Open Jobs"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "171",
+  "company": "Ameriprise Financial",
+  "url": "https://www.ameriprise.com/careers",
+  "found": [],
+  "links": [
+   [
+    "https://www.ameriprise.com/corporate",
+    "Corporate Professionals"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "175",
+  "company": "Andersons",
+  "url": "https://www.andersonsinc.com/careers/",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers"
+   },
+   {
+    "adapter": "workday",
+    "via": "https://andersonsinc.wd1.myworkdayjobs.com/en-US/TheAndersonsCareers/introduceYourself"
+   }
+  ],
+  "links": [
+   [
+    "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers",
+    "Search for Jobs"
+   ],
+   [
+    "https://andersonsinc.wd1.myworkdayjobs.com/en-US/TheAndersonsCareers/introduceYourself",
+    "Join Our Talent Community"
+   ],
+   [
+    "https://investors.andersonsinc.com/committee-composition",
+    "Governance"
+   ]
+  ],
+  "result": "Refused: 403 for https://investors.andersonsinc.com/committee-composition"
+ },
+ {
+  "cid": "180",
+  "company": "Apollo Global Management",
+  "url": "https://www.apollo.com/careers",
+  "found": [],
+  "links": [
+   [
+    "https://ir.apollo.com/news-events/investor-day-2024",
+    "Watch the Replay of Investor Day     Featuring sen"
+   ],
+   [
+    "https://www.apollo.com/homepage",
+    "Careers                                Careers    "
+   ],
+   [
+    "https://www.apollo.com/aboutus/leadership-and-people",
+    "View All People                                   "
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "197",
+  "company": "Auto-Owners Insurance",
+  "url": "https://www.auto-owners.com/about/career-opportunities",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://aoins.wd5.myworkdayjobs.com/AutoOwners"
+   },
+   {
+    "adapter": "workday",
+    "via": "https://aoins.wd5.myworkdayjobs.com/en-US/AutoOwners/introduceYourself"
+   }
+  ],
+  "links": [
+   [
+    "https://aoins.wd5.myworkdayjobs.com/AutoOwners",
+    "Explore Openings"
+   ],
+   [
+    "https://aoins.wd5.myworkdayjobs.com/en-US/AutoOwners/introduceYourself",
+    "Send us your resume!"
+   ],
+   [
+    "https://www.auto-owners.com/site-search",
+    "Search"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "215",
+  "company": "Biogen",
+  "url": "https://www.biogen.com:443/careers.html",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://biibhr.wd3.myworkdayjobs.com/external"
+   },
+   {
+    "adapter": "sitemap",
+    "base": "https://apellis.com",
+    "jobs": 17
+   }
+  ],
+  "links": [
+   [
+    "https://biibhr.wd3.myworkdayjobs.com/external",
+    "Search Jobs"
+   ],
+   [
+    "https://apellis.com/careers/open-positions/",
+    "Click to explore all Apellis job openings"
+   ],
+   [
+    "https://www.biogen.com/careers/how-we-hire/fraudulent-job-postings.html",
+    "here"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "226",
+  "company": "Booz Allen Hamilton Holding",
+  "url": "https://www.boozallen.com/careers.html",
+  "found": [],
+  "links": [
+   [
+    "https://careers.boozallen.com/jobs/search",
+    "Search Jobs"
+   ],
+   [
+    "https://careers.boozallen.com/locations/us",
+    "View jobs"
+   ],
+   [
+    "https://careers.boozallen.com/locations/indopacific",
+    "View jobs"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "236",
+  "company": "Bristol-Myers Squibb",
+  "url": "https://jobs.bms.com/careers",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/login"
+   }
+  ],
+  "links": [
+   [
+    "https://careers.bms.com/search/",
+    "Search this site"
+   ],
+   [
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/login",
+    "Candidate Login"
+   ],
+   [
+    "https://careers.bms.com/search",
+    ""
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "237",
+  "company": "Broadcom",
+  "url": "https://www.broadcom.com/company/careers",
+  "found": [],
+  "links": [],
+  "result": "ok"
+ },
+ {
+  "cid": "240",
+  "company": "Brown & Brown",
+  "url": "https://us.bbrown.com/careers/",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://bbinsurance.wd1.myworkdayjobs.com/en-US/Careers"
+   }
+  ],
+  "links": [
+   [
+    "https://bbinsurance.wd1.myworkdayjobs.com/en-US/Careers",
+    "Join Our Team"
+   ],
+   [
+    "https://us.bbrown.com/early-in-careers",
+    "Early Career Opportunities"
+   ],
+   [
+    "https://us.bbrown.com/early-in-careers?hsLang=en",
+    "Early Career Opportunities"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "241",
+  "company": "Brown-Forman",
+  "url": "https://careers.brown-forman.com/",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://bf.wd5.myworkdayjobs.com/en-US/USA_Canada/introduceYourself"
+   }
+  ],
+  "links": [
+   [
+    "https://bf.wd5.myworkdayjobs.com/en-US/USA_Canada/introduceYourself",
+    "Introduce Yourself to Brown-Forman"
+   ],
+   [
+    "https://careers.brown-forman.com/job-map/",
+    "Where We Are Hiring"
+   ],
+   [
+    "https://careers.brown-forman.com/jobs/",
+    "Current Open Positions"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "245",
+  "company": "C.H. Robinson",
+  "url": "https://www.chrobinson.com/en-us/careers/",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://chrobinson.wd5.myworkdayjobs.com/CHRobinson/page/3e8b8b1707d61001a64a805e2ac80000"
+   }
+  ],
+  "links": [
+   [
+    "https://chrobinson.wd5.myworkdayjobs.com/CHRobinson/page/3e8b8b1707d61001a64a805e2ac80000",
+    "Sign up now"
+   ],
+   [
+    "https://www.chrobinson.com/en-us/about-us/careers/search/",
+    "Search Jobs"
+   ],
+   [
+    "https://www.chrobinson.com/en-us/about-us/careers/early-and-emerging-talent/global-internship-and-early-career-opportunities/",
+    "Early Career Opportunities"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "246",
+  "company": "Cabot",
+  "url": "https://www.cabotcorp.com/company/careers",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://cabotcorp.wd12.myworkdayjobs.com/Careers"
+   }
+  ],
+  "links": [
+   [
+    "https://cabotcorp.wd12.myworkdayjobs.com/Careers",
+    "View our open positions"
+   ],
+   [
+    "https://www.cabotcorp.com/responsibility/resource-library/safety-data-sheets",
+    "SDS Search"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "256",
+  "company": "Carpenter Technology",
+  "url": "https://www.carpentertechnology.com/careers",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://cartech.wd5.myworkdayjobs.com/CTCExternal"
+   }
+  ],
+  "links": [
+   [
+    "https://cartech.wd5.myworkdayjobs.com/CTCExternal",
+    "Search Jobs  &nbsp;"
+   ],
+   [
+    "https://www.carpentertechnology.com/results-driven-research",
+    "Results-Driven Research"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "267",
+  "company": "CF Industries Holdings",
+  "url": "https://careers.cfindustries.com/",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://cfindustries.wd1.myworkdayjobs.com/en-US/careers/introduceYourself"
+   }
+  ],
+  "links": [
+   [
+    "https://cfindustries.wd1.myworkdayjobs.com/en-US/careers/introduceYourself",
+    "Join Here"
+   ],
+   [
+    "https://careers.cfindustries.com/search-jobs",
+    "Search Jobs"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "276",
+  "company": "Chord Energy",
+  "url": "https://www.chordenergy.com/careers/",
+  "found": [],
+  "links": [
+   [
+    "https://ir.chordenergy.com/corporate-governance",
+    "Corporate Governance"
+   ]
+  ],
+  "result": "Refused: 403 for https://ir.chordenergy.com/corporate-governance"
+ },
+ {
+  "cid": "284",
+  "company": "Clear Channel Outdoor Holdings",
+  "url": "https://clearchanneloutdoor.com/careers/",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://clearchanneloutdoor.wd5.myworkdayjobs.com/en-US/CCO"
+   }
+  ],
+  "links": [
+   [
+    "https://clearchanneloutdoor.wd5.myworkdayjobs.com/en-US/CCO",
+    "View All Jobs"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "290",
+  "company": "CNO Financial Group",
+  "url": "https://careers.cnoinc.com/",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://cnoinc.wd5.myworkdayjobs.com/Careers/jobAlerts"
+   }
+  ],
+  "links": [
+   [
+    "https://cnoinc.wd5.myworkdayjobs.com/Careers/jobAlerts",
+    "Sign up for job alerts"
+   ],
+   [
+    "https://www.cnoinc.com/Corporate-Responsibility",
+    "Corporate Responsibility"
+   ],
+   [
+    "https://www.cnoinc.com/Corporate-Responsibility/In-the-Community",
+    "In the Community"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "291",
+  "company": "Coca-Cola",
+  "url": "https://www.coca-colacompany.com/careers",
+  "found": [],
+  "links": [
+   [
+    "https://careers.coca-colacompany.com/",
+    "Job Search"
+   ]
+  ],
+  "result": "Refused: 429 for https://careers.coca-colacompany.com/"
+ },
+ {
+  "cid": "299",
+  "company": "ConocoPhillips",
+  "url": "https://careers.conocophillips.com/",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://conocophillips.wd1.myworkdayjobs.com/External/"
+   }
+  ],
+  "links": [
+   [
+    "https://conocophillips.wd1.myworkdayjobs.com/External/",
+    "Candidate home"
+   ],
+   [
+    "https://www.conocophillips.com/",
+    "Corporate"
+   ],
+   [
+    "https://careers.conocophillips.com/job-search-results/",
+    "Search"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "305",
+  "company": "Corpay",
+  "url": "https://www.corpay.com/careers",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://corpay.wd103.myworkdayjobs.com/Ext_001?locationCountry=131d5ac7e3ee4d7b962bdc96e498e412&amp;locationCountry=9696868b09c64d52a62ee13b052383cc&amp;locatio"
+   },
+   {
+    "adapter": "workday",
+    "via": "https://corpay.wd103.myworkdayjobs.com/Ext_001?locationCountry=55273a1b49934d97ae15342ef51f6b95&amp;locationCountry=c4f78be1a8f14da0ab49ce1162348a5e&amp;locatio"
+   }
+  ],
+  "links": [
+   [
+    "https://corpay.wd103.myworkdayjobs.com/Ext_001?locationCountry=131d5ac7e3ee4d7b962bdc96e498e412&amp;locationCountry=9696868b09c64d52a62ee13b052383cc&amp;locatio",
+    "UK and Europe"
+   ],
+   [
+    "https://corpay.wd103.myworkdayjobs.com/Ext_001?locationCountry=55273a1b49934d97ae15342ef51f6b95&amp;locationCountry=c4f78be1a8f14da0ab49ce1162348a5e&amp;locatio",
+    "Asia Pacific"
+   ],
+   [
+    "https://jobs.dayforcehcm.com/corpay/CANDIDATEPORTAL",
+    "North America"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "313",
+  "company": "CrowdStrike",
+  "url": "https://www.crowdstrike.com/en-us/careers/",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers"
+   },
+   {
+    "adapter": "workday",
+    "via": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers?Job_Family=1408861ee6e2017e954d08f7b000f40b&Job_Family=1408861ee6e20177a63efbf6b000ec0b"
+   },
+   {
+    "adapter": "workday",
+    "via": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers?Job_Family=cb19f044639b1001f6a02595bc920000&Job_Family=1408861ee6e201641be2c2f6b000c00b&Job_Family="
+   }
+  ],
+  "links": [
+   [
+    "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers",
+    "View job postings"
+   ],
+   [
+    "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers?Job_Family=1408861ee6e2017e954d08f7b000f40b&Job_Family=1408861ee6e20177a63efbf6b000ec0b",
+    "View openings"
+   ],
+   [
+    "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers?Job_Family=cb19f044639b1001f6a02595bc920000&Job_Family=1408861ee6e201641be2c2f6b000c00b&Job_Family=",
+    "View openings"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "320",
+  "company": "Curtiss-Wright",
+  "url": "https://curtisswright.com/careers",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site"
+   }
+  ],
+  "links": [
+   [
+    "https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site",
+    "JOB OPPORTUNITIES SEARCH"
+   ],
+   [
+    "https://curtisswright.com/organization",
+    "View All CW Jobs"
+   ],
+   [
+    "https://curtisswright.com/investor-relations/governance/committee-composition",
+    "Committee Compositions"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "343",
+  "company": "Duke Energy",
+  "url": "https://www.duke-energy.com/our-company/careers",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://dukeenergy.wd1.myworkdayjobs.com/search"
+   }
+  ],
+  "links": [
+   [
+    "https://dukeenergy.wd1.myworkdayjobs.com/search",
+    "Search for Jobs"
+   ],
+   [
+    "https://dukeenergy.yello.co/app/collect/form/f15mIPNJAHZZmX5jGnRy1Q",
+    "Connect for Future Opportunities"
+   ],
+   [
+    "https://www.duke-energy.com/search",
+    "Search"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "357",
+  "company": "Elanco Animal Health",
+  "url": "https://www.elanco.com/us/careers",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://elanco.wd5.myworkdayjobs.com/External_Career"
+   }
+  ],
+  "links": [
+   [
+    "https://elanco.wd5.myworkdayjobs.com/External_Career",
+    "Search Jobs"
+   ],
+   [
+    "https://www.elanco.com/us/careers/research-development",
+    "Research &amp; Development"
+   ],
+   [
+    "https://www.elanco.com/us/careers/apply",
+    "How to Apply"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "382",
+  "company": "F5 Networks",
+  "url": "https://www.f5.com/company/careers",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://ffive.wd5.myworkdayjobs.com/f5jobs"
+   },
+   {
+    "adapter": "workday",
+    "via": "https://ffive.wd5.myworkdayjobs.com/en-US/f5jobs/introduceYourself"
+   }
+  ],
+  "links": [
+   [
+    "https://ffive.wd5.myworkdayjobs.com/f5jobs",
+    "Search jobs"
+   ],
+   [
+    "https://ffive.wd5.myworkdayjobs.com/en-US/f5jobs/introduceYourself",
+    "Join our talent community  If there aren&#x27;t an"
+   ],
+   [
+    "https://education.f5.com/certifications",
+    "Professional certifications"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "383",
+  "company": "FactSet",
+  "url": "https://www.factset.com/careers",
+  "found": [],
+  "links": [],
+  "result": "ok"
+ },
+ {
+  "cid": "416",
+  "company": "FTI Consulting",
+  "url": "https://www.fticonsulting.com/careers",
+  "found": [],
+  "links": [
+   [
+    "https://www.fticonsulting.com/roles/board-of-directors",
+    "Enterprise insights for corporate directors     St"
+   ],
+   [
+    "https://www.fticonsulting.com/about/corporate-citizenship",
+    "Corporate Citizenship"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "427",
+  "company": "Generac Holdings",
+  "url": "https://www.generac.com/about/careers/",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://generac.wd5.myworkdayjobs.com/External"
+   },
+   {
+    "adapter": "sitemap",
+    "base": "https://careers.generac.com",
+    "jobs": 1116
+   },
+   {
+    "adapter": "sitemap",
+    "base": "https://careers.generac.com",
+    "jobs": 1116
+   }
+  ],
+  "links": [
+   [
+    "https://generac.wd5.myworkdayjobs.com/External",
+    "View All Jobs"
+   ],
+   [
+    "https://careers.generac.com/en/",
+    "View all Jobs"
+   ],
+   [
+    "https://corporate.pramac.com/careers/",
+    "Go to Pramac Careers"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "428",
+  "company": "General Mills",
+  "url": "https://www.careers.generalmills.com/",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://genmills.wd1.myworkdayjobs.com/GMI_External_Careers"
+   }
+  ],
+  "links": [
+   [
+    "https://genmills.wd1.myworkdayjobs.com/GMI_External_Careers",
+    "Search Jobs    (Opens in a new tab)"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "432",
+  "company": "Genworth Financial",
+  "url": "https://www.genworth.com/about-us/building-careers",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://gnw.wd1.myworkdayjobs.com/GNW"
+   }
+  ],
+  "links": [
+   [
+    "https://gnw.wd1.myworkdayjobs.com/GNW",
+    "SEARCH FOR JOBS"
+   ],
+   [
+    "https://www.genworth.com/about-us/building-careers/students-and-graduates",
+    "Students &amp; graduates"
+   ],
+   [
+    "https://www.genworth.com/about-us/building-careers/learning-and-development",
+    "Learning &amp; Development      The Learning &amp;"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "434",
+  "company": "Gilead Sciences",
+  "url": "https://www.gilead.com/careers",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://gilead.wd1.myworkdayjobs.com/gileadcareers"
+   }
+  ],
+  "links": [
+   [
+    "https://gilead.wd1.myworkdayjobs.com/gileadcareers",
+    "Search Open Positions"
+   ],
+   [
+    "https://www.gilead.com/science/research",
+    "Research"
+   ],
+   [
+    "https://www.gilead.com/science/research/overview",
+    "Research"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "438",
+  "company": "GMS",
+  "url": "https://www.gms.com/careers",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://srsdistribution.wd1.myworkdayjobs.com/GMS?Job_Profile=683ec3c3f4071001bf362a2cc8850000&amp;Job_Profile=683ec3c3f4071001bf361b285f6d0000"
+   },
+   {
+    "adapter": "workday",
+    "via": "https://srsdistribution.wd1.myworkdayjobs.com/GMS"
+   }
+  ],
+  "links": [
+   [
+    "https://srsdistribution.wd1.myworkdayjobs.com/GMS?Job_Profile=683ec3c3f4071001bf362a2cc8850000&amp;Job_Profile=683ec3c3f4071001bf361b285f6d0000",
+    "View Open Positions"
+   ],
+   [
+    "https://srsdistribution.wd1.myworkdayjobs.com/GMS",
+    "See all open positions"
+   ],
+   [
+    "https://www.gms.com/Collection-and-Privacy-Policy-for-California-Job-Applicants",
+    "Notice at Collection and Privacy Policy for Califo"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "443",
+  "company": "Goodyear Tire & Rubber",
+  "url": "https://corporate.goodyear.com/us/en/company/working-at-goodyear.html",
+  "found": [],
+  "links": [
+   [
+    "https://news.goodyear.com/news",
+    "Search News Articles"
+   ]
+  ],
+  "result": "Refused: 403 for https://news.goodyear.com/news"
+ },
+ {
+  "cid": "449",
+  "company": "Graybar Electric",
+  "url": "https://www.graybar.com/careers",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://graybar.wd1.myworkdayjobs.com/Careers"
+   }
+  ],
+  "links": [
+   [
+    "https://graybar.wd1.myworkdayjobs.com/Careers",
+    "Job Openings"
+   ],
+   [
+    "https://www.anthem.com/machine-readable-file/search",
+    "link"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "465",
+  "company": "Hartford Financial Services Group",
+  "url": "https://www.thehartford.com/careers",
+  "found": [
+   {
+    "adapter": "sitemap",
+    "base": "https://www.jointhehartford.com",
+    "jobs": 433
+   },
+   {
+    "adapter": "sitemap",
+    "base": "https://www.jointhehartford.com",
+    "jobs": 433
+   },
+   {
+    "adapter": "workday",
+    "via": "https://thehartford.wd5.myworkdayjobs.com/Careers_External/login"
+   }
+  ],
+  "links": [
+   [
+    "https://www.jointhehartford.com/talentnetwork/",
+    "Search Jobs"
+   ],
+   [
+    "https://www.jointhehartford.com/jobs/",
+    "Search Jobs"
+   ],
+   [
+    "https://thehartford.wd5.myworkdayjobs.com/Careers_External/login",
+    "Applicant Login"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "470",
+  "company": "Henry Schein",
+  "url": "https://www.henryschein.com/us-en/Corporate/Career/Default.aspx",
+  "found": [
+   {
+    "adapter": "adp",
+    "cid": "7f8fb2ab-c91a-4caa-bf00-4eb9eddb83a7",
+    "via": "https://www.henryschein.com/us-en/Corporate/Career/JobSearch.aspx?id=1&hsi_domain=www.henryschein.com&hsi_locale=us-en"
+   },
+   {
+    "adapter": "adp",
+    "cid": "7f8fb2ab-c91a-4caa-bf00-4eb9eddb83a7",
+    "via": "https://www.henryschein.com/us-en/corporate/career/jobsearch.aspx"
+   }
+  ],
+  "links": [
+   [
+    "http://investor.henryschein.com/corporate-governance/highlights?hsi_domain=www.henryschein.com&hsi_locale=us-en",
+    "Corporate Governance Highlights"
+   ],
+   [
+    "https://www.henryschein.com/us-en/Corporate/Career/JobSearch.aspx?id=1&hsi_domain=www.henryschein.com&hsi_locale=us-en",
+    "Job Search"
+   ],
+   [
+    "https://www.henryschein.com/us-en/corporate/career/jobsearch.aspx",
+    "&nbsp; Explore Jobs"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "473",
+  "company": "Hexcel",
+  "url": "https://www.hexcel.com/careers/",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://hexcel.wd5.myworkdayjobs.com/HexcelCareers/job/Spain---Parla/Quality-Engineer_R019649"
+   },
+   {
+    "adapter": "workday",
+    "via": "https://hexcel.wd5.myworkdayjobs.com/HexcelCareers/job/UK---Duxford/Engineering-Project-Manager_R019786"
+   },
+   {
+    "adapter": "workday",
+    "via": "https://hexcel.wd5.myworkdayjobs.com/HexcelCareers/jobs"
+   }
+  ],
+  "links": [
+   [
+    "https://hexcel.wd5.myworkdayjobs.com/HexcelCareers/job/Spain---Parla/Quality-Engineer_R019649",
+    "Quality Engineer   With our strong investment in r"
+   ],
+   [
+    "https://hexcel.wd5.myworkdayjobs.com/HexcelCareers/job/UK---Duxford/Engineering-Project-Manager_R019786",
+    "Engineering Project Manager   With our strong inve"
+   ],
+   [
+    "https://hexcel.wd5.myworkdayjobs.com/HexcelCareers/jobs",
+    "Explore Open Roles"
+   ]
+  ],
+  "result": "ok"
+ },
+ {
+  "cid": "479",
+  "company": "Home Depot",
+  "url": "https://careers.homedepot.com/",
+  "found": [
+   {
+    "adapter": "workday",
+    "via": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/login"
+   }
+  ],
+  "links": [
+   [
+    "https://sjobs.brassring.com/TGnewUI/Search/Home/Home?partnerid=25526&amp;siteid=5032",
+    "CHECK APPLICATION STATUS"
+   ],
+   [
+    "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/login",
+    "CHECK APPLICATION STATUS"
+   ],
+   [
+    "https://corporate.homedepot.com/contact-us",
+    "Contact Us"
+   ]
+  ],
+  "result": "ok"
+ }
+]
