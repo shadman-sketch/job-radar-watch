@@ -372,5 +372,32 @@
   "base": "https://www.jointhehartford.com",
   "maps": null,
   "batch": "new 2"
+ },
+ {
+  "cid": "683",
+  "company": "Pacific Life",
+  "priority": "3",
+  "kind": "phenom",
+  "base": "https://careers.pacificlife.com/us",
+  "maps": null,
+  "batch": "new 3"
+ },
+ {
+  "cid": "860",
+  "company": "Trimble",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://trimblecareers.trimble.com",
+  "maps": null,
+  "batch": "new 3"
+ },
+ {
+  "cid": "1229",
+  "company": "Industrial Light & Magic (Disney Careers)",
+  "priority": "3",
+  "kind": "sitemap",
+  "base": "https://join.disneycareers.com",
+  "maps": null,
+  "batch": "new 3"
  }
 ]
