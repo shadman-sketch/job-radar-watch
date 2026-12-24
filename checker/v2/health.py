@@ -12,6 +12,7 @@ from pathlib import Path
 
 MODES = ("v1", "shadow", "v2")
 FILES = ("active.json", "verification_queue.json", "summary.json", "sources.json", "memory.json", "ledger.jsonl.gz")
+SWAP = ("open_now.json", "latest.json")  # replaced when mode is v2; the old ones stay as *_v1.json
 
 
 def _read(p):
@@ -50,7 +51,8 @@ def guarded_write(res_dir, results, companies, today, stamp, parse_date, mode, p
         st["stage"] = "build"
         (tmp / "v2").mkdir()
         if (out / "memory.json").exists(): shutil.copy(out / "memory.json", tmp / "v2/memory.json")
-        if (Path(res_dir) / "latest.json").exists(): shutil.copy(Path(res_dir) / "latest.json", tmp / "latest.json")
+        for f in SWAP:
+            if (Path(res_dir) / f).exists(): shutil.copy(Path(res_dir) / f, tmp / f)
         active, verify, n = write(tmp, results, companies, today, stamp, parse_date, mode)
         st["stage"] = "check"
         S, src = _read(tmp / "v2/summary.json"), _read(tmp / "v2/sources.json")
@@ -59,13 +61,15 @@ def guarded_write(res_dir, results, companies, today, stamp, parse_date, mode, p
         terms = private_terms(); bad = []
         for f in FILES[:-1]: bad += check_file(f, json.loads((tmp / "v2" / f).read_text()), terms)
         bad += check_file("ledger", [json.loads(l) for l in gzip.open(tmp / "v2/ledger.jsonl.gz", "rt")], terms)
-        if mode == "v2": bad += check_file("latest.json", json.loads((tmp / "latest.json").read_text()), terms)
+        if mode == "v2":
+            for f in SWAP: bad += check_file(f, json.loads((tmp / f).read_text()), terms)
         if bad: raise ValueError("private or unexpected content, nothing was published: " + "; ".join(f"{a} ({b})" for a, b in bad[:6]))
         if st["problems"]: raise ValueError("; ".join(st["problems"]))
         st["stage"] = "publish"
         for f in FILES: shutil.move(str(tmp / "v2" / f), str(out / f))
         if mode == "v2":  # last, so that a problem above always leaves the normal list in place
-            shutil.move(str(tmp / "latest_v1.json"), str(Path(res_dir) / "latest_v1.json")); shutil.move(str(tmp / "latest.json"), str(Path(res_dir) / "latest.json"))
+            for f in SWAP:
+                for g in (f.replace(".json", "_v1.json"), f): shutil.move(str(tmp / g), str(Path(res_dir) / g))
         st.update(ok=True, stage="done", failures_in_a_row=0, last_good={"run_at": stamp, "listings": n, "active": active, "to_verify": verify, "sources_read": S["source_states"].get("read", 0), "in_scope": S["all_open_in_scope"]})
         announce(True, f"{mode}: {active} active, {verify} to verify, {n} listings accounted for")
     except Exception as e:  # noqa: BLE001

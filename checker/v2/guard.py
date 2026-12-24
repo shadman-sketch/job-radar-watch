@@ -9,7 +9,7 @@ import re
 JOB = {"company_id", "company", "board", "priority", "sector", "title", "location", "location_kind", "remote", "url", "posted", "baseline", "system", "role_band", "req_id", "canonical_url", "first_seen", "last_verified",
        "state", "reason_code", "reason", "family", "early_career", "work_mode", "places", "remote_restricted_to", "freshness", "possible_duplicate_of"}
 HEAD = {"run_at", "date", "mode", "count", "verification_queue", "jobs", "by_reason", "no_longer_listed"}
-SHAPE = {"active.json": (HEAD, JOB), "verification_queue.json": (HEAD, JOB | {"key"}), "latest.json": (HEAD, JOB),
+SHAPE = {"active.json": (HEAD, JOB), "verification_queue.json": (HEAD, JOB | {"key"}), "latest.json": (HEAD, JOB), "open_now.json": (HEAD, JOB | {"posted_source"}),
          "summary.json": ({"run_at", "date", "mode", "listings", "by_state", "by_reason", "new_this_run", "all_open_in_scope", "source_states"}, None),
          "sources.json": ({"run_at", "date", "mode", "sources"}, {"adapter", "listings", "state", "error", "complete", "note"}),
          "memory.json": ({"jobs"}, {"first_seen", "last_seen", "reported", "state", "missing", "cid", "title", "url"}),

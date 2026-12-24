@@ -6,7 +6,7 @@ Merging adds code only. With the committed `data/settings.json`, both switches a
 |---|---|---|
 | `discovery_mode` | absent or `"v1"` | Off (default) |
 | | `"shadow"` | Also writes `results/v2/`. Existing files stay the same |
-| | `"v2"` | `results/latest.json` becomes the v2 list; the old list is kept as `results/latest_v1.json` |
+| | `"v2"` | `results/latest.json` becomes the v2 list; the old list is kept as `results/latest_v1.json`. `results/open_now.json` also gains the v2 jobs (old one: `open_now_v1.json`), because the dashboard closes a saved job that is missing from it |
 | `reader_fixes` | absent or `false` | Current Phenom and Oracle readers (default) |
 | | `true` | Corrected readers. This changes what the current list reads too |
 
@@ -39,6 +39,8 @@ After a failure the files in `results/v2/` are those of the last good run. `stat
 3. **Last resort:** `claude/rollback-2026-12-23` holds `main` as it was before this work (a60d46a). Restore only the code from it, so that newer results are not lost: `git checkout origin/claude/rollback-2026-12-23 -- checker .github data/settings.json && git commit -m "Restore checker before v2"`, and delete `checker/v2`.
 
 After any rollback, run the workflow by hand once and check that `results/summary.md` shows a normal number of companies answered.
+
+**After switching v2 off:** `open_now.json` goes back to the old filters, so the dashboard's morning update would mark saved v2 jobs as closed. Before switching off, stop that rule for jobs v2 supplied.
 
 ## Tests
 

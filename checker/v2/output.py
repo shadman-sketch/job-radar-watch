@@ -21,6 +21,22 @@ def as_latest(r):
             "remote_restricted_to": r["remote_restricted_to"], "freshness": r["freshness"], "possible_duplicate_of": r.get("possible_duplicate_of")}
 
 
+OPEN = ("company", "board", "priority", "title", "role_band", "location", "location_kind", "url", "canonical_url", "req_id", "posted", "first_seen", "last_verified", "system")
+
+
+def as_open(r):
+    r = as_latest({"first_seen": None, "last_verified": None, **r}); return {k: r[k] for k in OPEN}  # duplicates have no dates of their own
+
+
+def merge_open(old, records):
+    """The dashboard closes a saved job that is missing from open_now.json. Once v2 supplies new jobs, that list must hold everything v2 saw
+    in scope too, duplicates and unverified ones included. Nothing the current rules list is removed."""
+    seen = {j["url"] for j in old["jobs"]}; jobs = list(old["jobs"])
+    for r in records:
+        if r["state"] in (P.ACTIVE, P.VERIFY, P.DUP) and r["url"] and r["url"] not in seen: seen.add(r["url"]); jobs.append(as_open(r))
+    return dict(old, count=len(jobs), jobs=jobs)
+
+
 def write(res_dir, results, companies, today, stamp, parse_date, mode):
     out = res_dir / "v2"; out.mkdir(parents=True, exist_ok=True)
     mem_path = out / "memory.json"
@@ -49,4 +65,7 @@ def write(res_dir, results, companies, today, stamp, parse_date, mode):
         latest = res_dir / "latest.json"
         if latest.exists(): (res_dir / "latest_v1.json").write_text(latest.read_text())
         latest.write_text(json.dumps(dict(head, count=len(active), verification_queue=len(verify), jobs=active), indent=1))
+        opened = res_dir / "open_now.json"
+        if opened.exists():
+            old = json.loads(opened.read_text()); (res_dir / "open_now_v1.json").write_text(opened.read_text()); opened.write_text(json.dumps(merge_open(old, records), indent=1))
     return len(active), len(verify), len(records)

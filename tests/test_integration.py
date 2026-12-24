@@ -80,7 +80,11 @@ green, _, saved = run(w2, other); d2 = pushed(r2); ok("shadow: another commit la
 
 w, r = site(HEAD, "v2on", {"discovery_mode": "v2"}); green, _, saved = run(w); d = pushed(r); L = json.loads((d / "results/latest.json").read_text())
 ok("v2 on: green and saved", green and saved and status(d)["ok"]); ok("v2 on: the old list is kept as latest_v1.json", (d / "results/latest_v1.json").read_bytes() == (today / "results/latest.json").read_bytes())
-ok("v2 on: the other production feeds are unchanged", set(same(today, d)) == {"results/latest.json"}); ok("v2 on: every job has all fields the dashboard reads", L["jobs"] and all(k in j for j in L["jobs"] for k in NEEDED))
+ok("v2 on: the other production feeds are unchanged", set(same(today, d)) == {"results/latest.json", "results/open_now.json"})
+O, O1 = json.loads((d / "results/open_now.json").read_text()), json.loads((today / "results/open_now.json").read_text()); ou = {j["url"] for j in O["jobs"]}
+ok("v2 on: the old open list is kept as open_now_v1.json", (d / "results/open_now_v1.json").read_bytes() == (today / "results/open_now.json").read_bytes())
+ok("v2 on: nothing disappears from the open list", O["jobs"][:len(O1["jobs"])] == O1["jobs"] and O["count"] == len(O["jobs"]))
+ok("v2 on: the dashboard would not close a job v2 just listed", all(j["url"] in ou for j in L["jobs"] + json.loads((d / "results/v2/verification_queue.json").read_text())["jobs"])); ok("v2 on: every job has all fields the dashboard reads", L["jobs"] and all(k in j for j in L["jobs"] for k in NEEDED))
 ok("v2 on: count matches, and every place type is one the dashboard knows or 'relocation'", L["count"] == len(L["jobs"]) and {j["location_kind"] for j in L["jobs"]} <= {"dfw", "remote", "tx_metro", "texas", "unknown", "relocation"})
 sh("git pull -q", w); s = json.loads((w / "data/settings.json").read_text()); s.pop("discovery_mode"); (w / "data/settings.json").write_text(json.dumps(s, indent=1)); sh("git add -A && git -c user.name=t -c user.email=t@users.noreply.github.com commit -qm off && git push -q", w)
 green, _, _ = run(w); back = pushed(r); twice, tr = site(BASE, "twice"); run(twice); sh("git pull -q", twice); run(twice); two = pushed(tr)
