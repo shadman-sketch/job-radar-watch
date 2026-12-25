@@ -67,11 +67,11 @@ for o in want: queue(o, o["lane"], (0, 0))
 GEO = {"dfw": 0, "remote": 1, "tx_metro": 2, "relocation": 3, "primary": 0, "remote_us": 1, "secondary": 2, "verify": 4, "unknown": 4}
 for j in base.values():
     act = j["state"] == P.ACTIVE; g = GEO.get(j["location_kind"], 4)
-    if act or g <= 2 or j["early_career"]: queue(j, "shadow", (1 if act else 3, g, not j["early_career"]))
+    queue(j, "shadow", (1 if act else 3 if g <= 2 or j["early_career"] else 4, g, not j["early_career"]))
 for r in keep:
     if r["in_shadow_run"]: continue
     g = GEO.get(r["geo_tier"], 4); dfw = re.search(r"dallas|irving|plano|fort-worth|arlington|frisco|richardson|westlake|southlake|addison|carrollton|lewisville|remote|austin|houston|san-antonio|2027|graduat|rotation", r["url"], re.I)
-    if r["title_decision"] == "accept" or r["early_career"] or g <= 2: queue(r, r["lane"], (2, 0 if g == 4 and dfw else g, not r["early_career"], r["title_decision"] != "accept"))
+    queue(r, r["lane"], (2 if r["title_decision"] == "accept" or r["early_career"] or g <= 2 else 4, 0 if g == 4 and dfw else g, not r["early_career"], r["title_decision"] != "accept"))
 Q.sort(key=lambda q: q["rank"]); left = len(Q) - min(len(Q), MAX); groups = defaultdict(list)
 for q in Q[:MAX]:
     d = detect(q["url"]); cfg = RES.get(q["cid"]) or {}
