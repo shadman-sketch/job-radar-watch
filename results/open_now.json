@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "count": 71,
+ "date": "2026-12-26",
+ "count": 75,
  "jobs": [
   {
    "company": "GM Financial",
@@ -16,7 +16,7 @@
    "posted": "2026-09-16",
    "posted_source": "oracle",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "oracle"
   },
   {
@@ -33,7 +33,7 @@
    "posted": "2026-12-11",
    "posted_source": "oracle",
    "first_seen": "2026-12-12",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "oracle"
   },
   {
@@ -50,7 +50,7 @@
    "posted": "2026-11-17",
    "posted_source": "oracle",
    "first_seen": "2026-11-18",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "oracle"
   },
   {
@@ -67,7 +67,7 @@
    "posted": "2026-11-12",
    "posted_source": "breezy",
    "first_seen": "2026-11-12",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "breezy"
   },
   {
@@ -84,42 +84,8 @@
    "posted": "2026-12-11",
    "posted_source": "oracle",
    "first_seen": "2026-12-12",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "oracle"
-  },
-  {
-   "company": "Vanguard",
-   "board": null,
-   "priority": "2",
-   "title": "College to Corporate IT Internship - Application Development  (TX)",
-   "role_band": "core",
-   "location": "Dallas/Ft. Worth, TX",
-   "location_kind": "dfw",
-   "url": "https://vanguard.wd5.myworkdayjobs.com/Vanguard_External/job/DallasFt-Worth-TX/College-to-Corporate-IT-Internship---Application-Development---TX-_181846",
-   "canonical_url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/dallasft-worth-tx/college-to-corporate-it-internship---application-development---tx-_181846",
-   "req_id": null,
-   "posted": "2026-11-25",
-   "posted_source": "workday",
-   "first_seen": "2026-10-19",
-   "last_verified": "2026-12-25",
-   "system": "workday"
-  },
-  {
-   "company": "Vanguard",
-   "board": null,
-   "priority": "2",
-   "title": "College to Corporate IT Internship - Risk & Security - Engineer",
-   "role_band": "core",
-   "location": "Dallas/Ft. Worth, TX",
-   "location_kind": "dfw",
-   "url": "https://vanguard.wd5.myworkdayjobs.com/Vanguard_External/job/DallasFt-Worth-TX/College-to-Corporate-IT-Internship---Risk---Security---Engineer_181851",
-   "canonical_url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/dallasft-worth-tx/college-to-corporate-it-internship---risk---security---engineer_181851",
-   "req_id": null,
-   "posted": "2026-11-25",
-   "posted_source": "workday",
-   "first_seen": "2026-10-19",
-   "last_verified": "2026-12-25",
-   "system": "workday"
   },
   {
    "company": "Brillio",
@@ -135,7 +101,7 @@
    "posted": "2026-09-23",
    "posted_source": "lever",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "lever"
   },
   {
@@ -152,7 +118,7 @@
    "posted": "2026-09-14",
    "posted_source": "ashby",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "ashby"
   },
   {
@@ -169,7 +135,7 @@
    "posted": "2026-12-07",
    "posted_source": "lever",
    "first_seen": "2026-12-07",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "lever"
   },
   {
@@ -186,7 +152,7 @@
    "posted": "2026-12-08",
    "posted_source": "greenhouse",
    "first_seen": "2026-12-09",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "greenhouse"
   },
   {
@@ -203,7 +169,7 @@
    "posted": "2026-12-11",
    "posted_source": "greenhouse",
    "first_seen": "2026-12-12",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "greenhouse"
   },
   {
@@ -220,7 +186,7 @@
    "posted": "2026-12-11",
    "posted_source": "greenhouse",
    "first_seen": "2026-12-12",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "greenhouse"
   },
   {
@@ -237,8 +203,25 @@
    "posted": "2026-07-07",
    "posted_source": "greenhouse",
    "first_seen": "2026-12-04",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "greenhouse"
+  },
+  {
+   "company": "Patterson",
+   "board": null,
+   "priority": "3",
+   "title": "Support Specialist - Tier 1 (Remote)",
+   "role_band": "adjacent",
+   "location": "12 Locations",
+   "location_kind": "remote",
+   "url": "https://pattersoncompanies.wd501.myworkdayjobs.com/PDCO/job/IL---Effingham---PTC/Support-Specialist---Tier-1--Remote-_R109821-1",
+   "canonical_url": "https://pattersoncompanies.wd501.myworkdayjobs.com/pdco/job/il---effingham---ptc/support-specialist---tier-1--remote-_r109821-1",
+   "req_id": "R109821",
+   "posted": "2026-11-26",
+   "posted_source": "workday",
+   "first_seen": "2026-11-22",
+   "last_verified": "2026-12-26",
+   "system": "workday"
   },
   {
    "company": "Sardine",
@@ -254,7 +237,7 @@
    "posted": "2026-12-22",
    "posted_source": "ashby",
    "first_seen": "2026-12-23",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "ashby"
   },
   {
@@ -271,7 +254,7 @@
    "posted": "2026-07-15",
    "posted_source": "ashby",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "ashby"
   },
   {
@@ -288,7 +271,7 @@
    "posted": "2026-10-23",
    "posted_source": "ashby",
    "first_seen": "2026-10-24",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "ashby"
   },
   {
@@ -305,7 +288,7 @@
    "posted": "2026-12-11",
    "posted_source": "greenhouse",
    "first_seen": "2026-12-12",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "greenhouse"
   },
   {
@@ -322,7 +305,7 @@
    "posted": "2026-12-10",
    "posted_source": "lever",
    "first_seen": "2026-12-17",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "lever"
   },
   {
@@ -339,7 +322,7 @@
    "posted": "2026-12-01",
    "posted_source": "ashby",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "ashby"
   },
   {
@@ -356,7 +339,7 @@
    "posted": "2026-12-17",
    "posted_source": "greenhouse",
    "first_seen": "2026-12-17",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "greenhouse"
   },
   {
@@ -373,7 +356,7 @@
    "posted": "2026-05-28",
    "posted_source": "ashby",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "ashby"
   },
   {
@@ -390,7 +373,7 @@
    "posted": "2026-11-10",
    "posted_source": "ashby",
    "first_seen": "2026-11-12",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "ashby"
   },
   {
@@ -407,7 +390,7 @@
    "posted": "2023-05-07",
    "posted_source": "smartrecruiters",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "smartrecruiters"
   },
   {
@@ -424,7 +407,7 @@
    "posted": "2023-05-07",
    "posted_source": "smartrecruiters",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "smartrecruiters"
   },
   {
@@ -441,7 +424,7 @@
    "posted": "2023-05-07",
    "posted_source": "smartrecruiters",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "smartrecruiters"
   },
   {
@@ -458,7 +441,7 @@
    "posted": "2023-05-07",
    "posted_source": "smartrecruiters",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "smartrecruiters"
   },
   {
@@ -475,7 +458,7 @@
    "posted": "2026-12-21",
    "posted_source": "ashby",
    "first_seen": "2026-12-22",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "ashby"
   },
   {
@@ -492,7 +475,7 @@
    "posted": "2026-11-09",
    "posted_source": "greenhouse",
    "first_seen": "2026-11-10",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "greenhouse"
   },
   {
@@ -509,7 +492,7 @@
    "posted": "2026-11-09",
    "posted_source": "greenhouse",
    "first_seen": "2026-11-10",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "greenhouse"
   },
   {
@@ -526,7 +509,7 @@
    "posted": null,
    "posted_source": "rippling",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "rippling"
   },
   {
@@ -543,7 +526,7 @@
    "posted": "2026-11-11",
    "posted_source": "smartrecruiters",
    "first_seen": "2026-11-12",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "smartrecruiters"
   },
   {
@@ -557,10 +540,10 @@
    "url": "https://jobs.a16z.com/jobs/nash/48e32fea-837b-4c7c-8246-c347543d1861--technical-support-specialist-us-east-coast",
    "canonical_url": "https://jobs.a16z.com/jobs/nash/48e32fea-837b-4c7c-8246-c347543d1861--technical-support-specialist-us-east-coast",
    "req_id": "48E32FEA-837B-4C7C-8246-C347543D1861",
-   "posted": "2026-10-26",
+   "posted": "2026-10-27",
    "posted_source": "board",
    "first_seen": "2026-10-21",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "board"
   },
   {
@@ -577,7 +560,7 @@
    "posted": "2026-12-18",
    "posted_source": "board",
    "first_seen": "2026-12-18",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "board"
   },
   {
@@ -591,10 +574,10 @@
    "url": "https://jobs.a16z.com/jobs/vesta/d07afa3f-9648-41c5-a6ee-d236cce9c012--support-specialist",
    "canonical_url": "https://jobs.a16z.com/jobs/vesta/d07afa3f-9648-41c5-a6ee-d236cce9c012--support-specialist",
    "req_id": "D07AFA3F-9648-41C5-A6EE-D236CCE9C012",
-   "posted": "2026-09-26",
+   "posted": "2026-09-27",
    "posted_source": "board",
    "first_seen": "2026-12-08",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "board"
   },
   {
@@ -611,7 +594,7 @@
    "posted": "2026-04-03",
    "posted_source": "breezy",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "breezy"
   },
   {
@@ -628,7 +611,7 @@
    "posted": "2026-05-19",
    "posted_source": "breezy",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "breezy"
   },
   {
@@ -645,7 +628,7 @@
    "posted": "2026-08-24",
    "posted_source": "breezy",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "breezy"
   },
   {
@@ -662,7 +645,7 @@
    "posted": "2026-12-17",
    "posted_source": "workday",
    "first_seen": "2026-12-18",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "workday"
   },
   {
@@ -679,7 +662,7 @@
    "posted": "2026-09-09",
    "posted_source": "ashby",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "ashby"
   },
   {
@@ -696,7 +679,7 @@
    "posted": "2026-11-09",
    "posted_source": "ashby",
    "first_seen": "2026-11-10",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "ashby"
   },
   {
@@ -713,8 +696,25 @@
    "posted": "2026-12-14",
    "posted_source": "smartrecruiters",
    "first_seen": "2026-12-15",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "smartrecruiters"
+  },
+  {
+   "company": "Live Nation Entertainment",
+   "board": null,
+   "priority": "3",
+   "title": "Third Party Setup and Fixed Asset Coordinator",
+   "role_band": "adjacent",
+   "location": "Houston, TX, USA",
+   "location_kind": "tx_metro",
+   "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Houston-TX-USA/Third-Party-Setup-and-Fixed-Asset-Coordinator_JR-94497-1",
+   "canonical_url": "https://livenation.wd503.myworkdayjobs.com/lnexternalsite/job/houston-tx-usa/third-party-setup-and-fixed-asset-coordinator_jr-94497-1",
+   "req_id": null,
+   "posted": "2026-11-30",
+   "posted_source": "workday",
+   "first_seen": "2026-12-22",
+   "last_verified": "2026-12-26",
+   "system": "workday"
   },
   {
    "company": "Marriott International",
@@ -730,7 +730,7 @@
    "posted": "2026-12-18",
    "posted_source": "oracle",
    "first_seen": "2026-12-20",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "oracle"
   },
   {
@@ -747,7 +747,7 @@
    "posted": "2026-11-25",
    "posted_source": "greenhouse",
    "first_seen": "2026-11-25",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "greenhouse"
   },
   {
@@ -764,7 +764,7 @@
    "posted": "2026-08-25",
    "posted_source": "ashby",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "ashby"
   },
   {
@@ -781,7 +781,7 @@
    "posted": "2026-11-19",
    "posted_source": "ashby",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "ashby"
   },
   {
@@ -798,7 +798,7 @@
    "posted": "2026-11-03",
    "posted_source": "ashby",
    "first_seen": "2026-11-05",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "ashby"
   },
   {
@@ -815,7 +815,7 @@
    "posted": "2026-10-29",
    "posted_source": "ashby",
    "first_seen": "2026-10-30",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "ashby"
   },
   {
@@ -832,7 +832,7 @@
    "posted": "2023-05-07",
    "posted_source": "smartrecruiters",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "smartrecruiters"
   },
   {
@@ -846,10 +846,10 @@
    "url": "https://jobs.a16z.com/jobs/base-power-company/070fee5a-4235-4588-9751-33f3664f9655--industrial-it-support-specialist",
    "canonical_url": "https://jobs.a16z.com/jobs/base-power-company/070fee5a-4235-4588-9751-33f3664f9655--industrial-it-support-specialist",
    "req_id": "070FEE5A-4235-4588-9751-33F3664F9655",
-   "posted": "2026-10-26",
+   "posted": "2026-10-27",
    "posted_source": "board",
    "first_seen": "2026-11-05",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "board"
   },
   {
@@ -863,10 +863,10 @@
    "url": "https://jobs.a16z.com/jobs/base-power-company/c6228333-5f84-4363-9a3a-fd1dfb8ad1a2--hardware-technical-program-management-intern",
    "canonical_url": "https://jobs.a16z.com/jobs/base-power-company/c6228333-5f84-4363-9a3a-fd1dfb8ad1a2--hardware-technical-program-management-intern",
    "req_id": "C6228333-5F84-4363-9A3A-FD1DFB8AD1A2",
-   "posted": "2026-08-27",
+   "posted": "2026-08-28",
    "posted_source": "board",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "board"
   },
   {
@@ -880,10 +880,10 @@
    "url": "https://jobs.a16z.com/jobs/saronic-technologies/62636523-c7da-4076-aee4-bc7c0d8685d0--it-technician-austin",
    "canonical_url": "https://jobs.a16z.com/jobs/saronic-technologies/62636523-c7da-4076-aee4-bc7c0d8685d0--it-technician-austin",
    "req_id": "62636523-C7DA-4076-AEE4-BC7C0D8685D0",
-   "posted": "2026-10-26",
+   "posted": "2026-10-27",
    "posted_source": "board",
    "first_seen": "2026-11-10",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "board"
   },
   {
@@ -900,7 +900,7 @@
    "posted": "2026-06-08",
    "posted_source": "greenhouse",
    "first_seen": "2026-10-19",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "greenhouse"
   },
   {
@@ -914,10 +914,10 @@
    "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/Cyber-Security-Analyst_JR100681",
    "canonical_url": "https://prim.wd108.myworkdayjobs.com/primoris/job/texas/cyber-security-analyst_jr100681",
    "req_id": null,
-   "posted": "2026-11-25",
+   "posted": "2026-11-26",
    "posted_source": "workday",
    "first_seen": "2026-10-20",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "workday"
   },
   {
@@ -934,7 +934,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-12-25",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "pagewatch"
   },
   {
@@ -951,25 +951,8 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-12-25",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "pagewatch"
-  },
-  {
-   "company": "Rackspace Technology",
-   "board": null,
-   "priority": "1",
-   "title": "Support Technician I",
-   "role_band": "adjacent",
-   "location": "Support Technician I",
-   "location_kind": "unknown",
-   "url": "https://rackspace.wd1.myworkdayjobs.com/en-US/External/job/IND-Work-from-Home-Remote/Support-Technician-I_R-24325-1",
-   "canonical_url": "https://rackspace.wd1.myworkdayjobs.com/en-us/external/job/ind-work-from-home-remote/support-technician-i_r-24325-1",
-   "req_id": "R-24325",
-   "posted": null,
-   "posted_source": null,
-   "first_seen": "2026-12-19",
-   "last_verified": "2026-12-25",
-   "system": "workday+page"
   },
   {
    "company": "AAR",
@@ -985,7 +968,58 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-10-26",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
+   "system": "pagewatch"
+  },
+  {
+   "company": "Amazon",
+   "board": null,
+   "priority": "3",
+   "title": "Data Center Technician Night Role",
+   "role_band": "adjacent",
+   "location": "Data Center Technician Night Role",
+   "location_kind": "unknown",
+   "url": "https://atoz.amazon/en-us/jobs/job/10635292",
+   "canonical_url": "https://atoz.amazon/en-us/jobs/job/10635292",
+   "req_id": "10635292",
+   "posted": null,
+   "posted_source": null,
+   "first_seen": "2026-12-26",
+   "last_verified": "2026-12-26",
+   "system": "pagewatch"
+  },
+  {
+   "company": "Amazon",
+   "board": null,
+   "priority": "3",
+   "title": "Data Center Technician Night Role",
+   "role_band": "adjacent",
+   "location": "Data Center Technician Night Role",
+   "location_kind": "unknown",
+   "url": "https://atoz.amazon/en-us/jobs/job/10635294",
+   "canonical_url": "https://atoz.amazon/en-us/jobs/job/10635294",
+   "req_id": "10635294",
+   "posted": null,
+   "posted_source": null,
+   "first_seen": "2026-12-26",
+   "last_verified": "2026-12-26",
+   "system": "pagewatch"
+  },
+  {
+   "company": "Amazon",
+   "board": null,
+   "priority": "3",
+   "title": "Data Center Technician Night Role",
+   "role_band": "adjacent",
+   "location": "Data Center Technician Night Role",
+   "location_kind": "unknown",
+   "url": "https://atoz.amazon/en-us/jobs/job/10635293",
+   "canonical_url": "https://atoz.amazon/en-us/jobs/job/10635293",
+   "req_id": "10635293",
+   "posted": null,
+   "posted_source": null,
+   "first_seen": "2026-12-26",
+   "last_verified": "2026-12-26",
    "system": "pagewatch"
   },
   {
@@ -1002,7 +1036,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-10-26",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "pagewatch"
   },
   {
@@ -1019,7 +1053,24 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-12-04",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
+   "system": "pagewatch"
+  },
+  {
+   "company": "Cintas",
+   "board": null,
+   "priority": "3",
+   "title": "IAM Administrator-Level 2",
+   "role_band": "stretch",
+   "location": "IAM Administrator-Level 2",
+   "location_kind": "unknown",
+   "url": "https://careers.cintas.com/job/Mason-IAM-Administrator-Level-2-OH-45040/1441898600/",
+   "canonical_url": "https://careers.cintas.com/job/mason-iam-administrator-level-2-oh-45040/1441898600",
+   "req_id": null,
+   "posted": null,
+   "posted_source": null,
+   "first_seen": "2026-11-11",
+   "last_verified": "2026-12-26",
    "system": "pagewatch"
   },
   {
@@ -1036,7 +1087,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-11-20",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "pagewatch"
   },
   {
@@ -1053,7 +1104,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-11-25",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "pagewatch"
   },
   {
@@ -1070,7 +1121,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-10-26",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "pagewatch"
   },
   {
@@ -1087,7 +1138,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "pagewatch"
   },
   {
@@ -1104,7 +1155,24 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-10-26",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
+   "system": "pagewatch"
+  },
+  {
+   "company": "Entergy",
+   "board": null,
+   "priority": "3",
+   "title": "Technical Support Specialist",
+   "role_band": "core",
+   "location": "Technical Support Specialist",
+   "location_kind": "unknown",
+   "url": "https://jobs.entergy.com/job/Port-Arthur-Technical-Support-Specialist-Texa/1444965900/",
+   "canonical_url": "https://jobs.entergy.com/job/port-arthur-technical-support-specialist-texa/1444965900",
+   "req_id": null,
+   "posted": null,
+   "posted_source": null,
+   "first_seen": "2026-11-27",
+   "last_verified": "2026-12-26",
    "system": "pagewatch"
   },
   {
@@ -1121,7 +1189,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-12-18",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "workday+page"
   },
   {
@@ -1138,7 +1206,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-12-24",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "pagewatch"
   },
   {
@@ -1155,7 +1223,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-10-28",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "pagewatch"
   },
   {
@@ -1172,7 +1240,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-11-03",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "pagewatch"
   },
   {
@@ -1189,7 +1257,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-11-03",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "pagewatch"
   },
   {
@@ -1206,7 +1274,7 @@
    "posted": null,
    "posted_source": null,
    "first_seen": "2026-12-25",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "system": "workday+page"
   }
  ]

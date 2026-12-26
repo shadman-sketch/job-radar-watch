@@ -10,7 +10,7 @@
  },
  "10": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://www.calancejobs.com/",
   "url_source": "https://www.calanceus.com/careers",
   "via": "browser-none"
@@ -1138,7 +1138,7 @@
  },
  "114": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://myjobs.adp.com/rangeexternal/cx?__tx_annotation=false&c=1160751&d=&sor=adprm",
   "url_source": "https://www.rangeresources.com/careers/",
   "via": "browser-none"
@@ -2014,8 +2014,8 @@
  },
  "125": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
-  "url": "https://travelcenters.csod.com/login/render.aspx?id=defaultclp&ReturnUrl=%2fglobalsso%2fgssooutboundsso.aspx%3fou_id%3d-12285%26SAMLRequest%3dfVLbbuMgEP0VxDu%252BkLi1UJwobVVtpa42m7h96EuE8ThFa4PLQJTPX5qLennoCwLNmXNmzmG2OAw92YNDbU1F8ySjBIyyrTa7ij7V96yki%252FkM5dDzUSyDfzVreAuAnsRGg%252BJUqWhwRliJGoWRA6DwSmyWvx8FTzIxOuutsj0lS0RwPkrdWoNhALcBt9cKntaPFX31fkSRpkbmbNfbRvYMAd8HS7TvEoW2TZQd0t7utEmPwimiTRUemOkgvAFo1GH4F5CSuziiNtIf17oweyf30CswPi78QXgSe6faxcMG39hg2nhNJI6HhQ1b3VYs57wsKLm3TsHRiIp2sQsoebir6HL9t5i0oDrOAFrOpl1WsrK7nrIiLxqueJbxsolYXMm40x4%252BuhEDPBj00viK8oxfRSnGizovRJGLaZ7kk8kLJauzizfanNL5yfLmBELxq65XbPVnU1PyfEk5Aug5U3FUd5%252FD%252FJlYXhKkcxy30fqtjF6U228BzNLP9PPz8%252BsPmv8H%26RelayState%3dfb4ce5a5-b836-45d2-9a5b-b3753734dd7f",
+  "resolved_at": "2026-12-26",
+  "url": "https://travelcenters.csod.com/login/render.aspx?id=defaultclp&ReturnUrl=%2fglobalsso%2fgssooutboundsso.aspx%3fou_id%3d-12285%26SAMLRequest%3dfVLLbiMhEPwVxJ15sOOxgzy2vBtFGymrOPYkh1wszPQ4aGdgQoPlzw%252FxQ3kcckGgrq7qrmI6P%252FQd2YNDbU1F8ySjBIyyjTa7ij7WN2xC57Mpyr7jg1gE%252F2JW8BoAPYmNBsWpUtHgjLASNQoje0DhlVgv%252Ft0JnmRicNZbZTtKFojgfJT6Yw2GHtwa3F4reFzdVfTF%252BwFFmhqZs11nt7JjCPg%252BWKJ9myi0TaJsn3Z2p016FE4RbarwwEwL4RVAow79%252F4CUXMcRtZH%252BuNaF2Tu5h06B8XHhD8KT2DvVLh42%252BK0NponXROJwmNuw0U3Fcs4nI0purFNwNKKibewCSm6vK7pYPTSNbFpesLJtFCtUlrNtmwFr1fhqXJRtVpa%252FIhaXMu60h49uxAC3Br00vqI842WUYrys80KMxqIYJXx89UzJ8uzib21O6fxk%252BfYEQvG3rpdseb%252BuKXm6pBwB9JypOKq7z2H%252BTCwvCdIZDpto%252FUZGLyabbwFM08%252F0s%252FPz6w%252BavQE%253D%26RelayState%3de66e199a-2477-483b-9f81-d2f61a608818",
   "url_source": "https://www.ta-petro.com/careers/",
   "via": "browser-none"
  },
@@ -4092,7 +4092,7 @@
  },
  "1503": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://jobs.utdallas.edu/postings/search",
   "url_source": "https://jobs.utdallas.edu/",
   "via": "browser-none"
@@ -4106,14 +4106,14 @@
  },
  "1505": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://smu.taleo.net/careersection/ex/jobsearch.ftl?lang=en&portal=101430233",
   "url_source": "https://www.smu.edu/businessfinance/hr/careers",
   "via": "browser-none"
  },
  "1506": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://hr.tcu.edu/careers/",
   "url_source": "https://hr.tcu.edu/careers/",
   "via": "browser-none"
@@ -4191,21 +4191,21 @@
  },
  "1515": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://www.fwisd.org/careers",
   "url_source": "https://www.fwisd.org/careers",
   "via": "browser-none"
  },
  "1516": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://www.dallasisd.org/careers",
   "url_source": "https://www.dallasisd.org/careers",
   "via": "browser-none"
  },
  "1517": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://careers.hcahealthcare.com/",
   "url_source": "https://careers.hcahealthcare.com/",
   "via": "browser-none"
@@ -4219,7 +4219,7 @@
  },
  "1519": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://jobs.aa.com/",
   "url_source": "https://jobs.aa.com/",
   "via": "browser-none"
@@ -4233,14 +4233,14 @@
  },
  "1520": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://textron.taleo.net/careersection/bell/jobsearch.ftl?lang=en",
   "url_source": "https://www.bellflight.com/company/careers",
   "via": "browser-none"
  },
  "1521": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://search-careers.gm.com/en/",
   "url_source": "https://search-careers.gm.com/",
   "via": "browser-none"
@@ -4268,7 +4268,7 @@
  },
  "1525": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-19",
+  "resolved_at": "2026-12-26",
   "url": "https://www.nctcog.org/about-us/careers",
   "url_source": "https://www.nctcog.org/about-us/careers",
   "via": "browser-none"
@@ -4419,7 +4419,7 @@
  },
  "17": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://www1.jobdiva.com/portal/?a=k3jdnw5isk3uqiefzvya3xv2fyxnaz0aa1mjddyzvkufiylxtt34fkf0h14p30zn&compid=-1#/",
   "url_source": "https://www.compucom.com/careers",
   "via": "browser-none"
@@ -5417,7 +5417,7 @@
  },
  "29": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://www.genesis10.com/find-a-job",
   "url_source": "https://www.genesis10.com/careers",
   "via": "browser-none"
@@ -5676,7 +5676,7 @@
  },
  "32": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://jobsearch.insight.com/topjobs/",
   "url_source": "https://jobsearch.insight.com/",
   "via": "browser-none"
@@ -5922,7 +5922,7 @@
  },
  "35": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions",
   "url_source": "https://www.jpmorganchase.com/careers?redirect=careers_jpm",
   "via": "browser-none"
@@ -6007,7 +6007,7 @@
  },
  "36": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://www.jpshealthnet.org/careers",
   "url_source": "https://www.jpshealthnet.org/careers",
   "via": "browser-none"
@@ -6251,7 +6251,7 @@
  },
  "39": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://motionrecruitment.com/tech-jobs",
   "url_source": "https://motionrecruitment.com/tech-jobs",
   "via": "browser-none"
@@ -7426,7 +7426,7 @@
  },
  "53": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://www.streamdatacenters.com/company/careers/",
   "url_source": "https://www.streamdatacenters.com/company/careers/",
   "via": "browser-error: Error"
@@ -8253,7 +8253,7 @@
  },
  "63": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://www.wwt.com/corporate/who-we-are/careers",
   "url_source": "https://www.wwt.com/corporate/who-we-are/careers",
   "via": "browser-none"
@@ -8921,7 +8921,7 @@
  },
  "71": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://www.cinemark.com/#xsFooterNavCareers",
   "url_source": "https://www.cinemark.com/#xsFooterNavCareers",
   "via": "browser-none"
@@ -9164,7 +9164,7 @@
  },
  "74": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FCoreMarkCareers%2F",
   "url_source": "https://www.facebook.com/CoreMarkCareers/",
   "via": "browser-none"
@@ -9571,7 +9571,7 @@
  },
  "79": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://www.drhorton.com/careers",
   "url_source": "https://www.drhorton.com/careers",
   "via": "browser-none"
@@ -10147,7 +10147,7 @@
  },
  "86": {
   "adapter": "pagewatch",
-  "resolved_at": "2026-12-25",
+  "resolved_at": "2026-12-26",
   "url": "https://www.morganstanley.com/people?icid=etrade_globalfooterdefault_careers",
   "url_source": "https://www.morganstanley.com/people?icid=etrade_globalfooterdefault_careers",
   "via": "browser-error: Error"
