@@ -1,18 +1,18 @@
 {
- "run_at": "2026-12-25T10:11:35+00:00",
- "date": "2026-12-25",
+ "run_at": "2026-12-26T10:11:22+00:00",
+ "date": "2026-12-26",
  "mode": "shadow",
  "ok": true,
  "stage": "done",
  "error": null,
  "problems": [],
  "last_good": {
-  "run_at": "2026-12-25T10:11:35+00:00",
-  "listings": 57970,
-  "active": 343,
-  "to_verify": 1315,
-  "sources_read": 939,
-  "in_scope": 1658
+  "run_at": "2026-12-26T10:11:22+00:00",
+  "listings": 58931,
+  "active": 354,
+  "to_verify": 1337,
+  "sources_read": 949,
+  "in_scope": 1691
  },
  "failures_in_a_row": 0,
  "note": "When ok is false, the other files in this folder are from last_good, not from this run."
