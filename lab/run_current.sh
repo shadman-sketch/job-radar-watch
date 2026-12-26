@@ -1,2 +1,2 @@
-# shadow run 4: also reads lower-priority descriptions never opened before
+# shadow run 5: last isolated run, reads the rest of the backlog
 bash lab/side_by_side.sh
