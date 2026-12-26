@@ -43,6 +43,14 @@ jobs:
       - name: Check every company
         run: python checker/run.py
 
+      - name: Keep the full listing ledger (discovery v2 only, 14 days)
+        uses: actions/upload-artifact@v4
+        with:
+          name: ledger
+          path: results/v2/ledger.jsonl.gz
+          retention-days: 14
+          if-no-files-found: ignore
+
       - name: Save results
         run: |
           git config user.name "watchlist-bot"
@@ -51,3 +59,7 @@ jobs:
           git commit -m "Watchlist run $(date -u +%F)" || echo "nothing to commit"
           git pull --rebase -X theirs --autostash
           git push
+
+      # After the normal results are safely saved. Does nothing while v2 is off; fails the run when v2 is on and had a problem.
+      - name: Discovery v2 health
+        run: python checker/v2/health.py
