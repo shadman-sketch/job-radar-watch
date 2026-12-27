@@ -1,0 +1,27 @@
+{
+ "run_at": "2026-12-27T15:27:02+00:00",
+ "date": "2026-12-27",
+ "count": 1,
+ "jobs": [
+  {
+   "company_id": "164",
+   "company": "Amazon",
+   "board": null,
+   "priority": "3",
+   "sector": "Retailing",
+   "title": "Data Center Technician",
+   "location": "Data Center Technician",
+   "location_kind": "unknown",
+   "remote": false,
+   "url": "https://atoz.amazon/en-us/jobs/job/10632148",
+   "posted": null,
+   "baseline": false,
+   "system": "pagewatch",
+   "role_band": "adjacent",
+   "req_id": "10632148",
+   "canonical_url": "https://atoz.amazon/en-us/jobs/job/10632148",
+   "first_seen": "2026-12-27",
+   "last_verified": "2026-12-27"
+  }
+ ]
+}

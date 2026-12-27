@@ -1,30 +1,30 @@
-# Watchlist run 2026-12-26
+# Watchlist run 2026-12-27
 
-- Companies checked: 1236 of 1526 answered
-- Sources with listings extracted: 1236 · page loaded but no listings found: 212 · failed: 78
+- Companies checked: 1224 of 1526 answered
+- Sources with listings extracted: 1224 · page loaded but no listings found: 221 · failed: 81
 - Duplicates removed across sources: 2
 - Age window: 14 days (jobs with a verified older post date are kept in open_now.json only)
-- Jobs read: 60546
-- Jobs matching your roles (any location): 420
-- ...of those in DFW, remote US or Austin/Houston/San Antonio: 77
+- Jobs read: 58093
+- Jobs matching your roles (any location): 357
+- ...of those in DFW, remote US or Austin/Houston/San Antonio: 76
 - New matching jobs: 38
-- All open matching jobs at watched companies: 75 (see open_now.json)
+- All open matching jobs at watched companies: 74 (see open_now.json)
 
 | System | Companies | Listings extracted | Jobs seen |
 |---|---|---|---|
-| pagewatch | 327 | 219 | 3445 |
-| greenhouse | 313 | 313 | 21126 |
-| workday+page | 239 | 146 | 1236 |
+| pagewatch | 327 | 216 | 3482 |
+| greenhouse | 313 | 313 | 21134 |
+| workday+page | 267 | 167 | 1438 |
 | ashby | 153 | 153 | 7734 |
-| lever | 77 | 77 | 3871 |
+| lever | 77 | 77 | 3870 |
 | icims | 66 | 0 | 0 |
 | phenom | 61 | 61 | 138 |
-| smartrecruiters | 60 | 60 | 12031 |
-| workday | 50 | 47 | 3619 |
+| smartrecruiters | 60 | 60 | 12029 |
 | jobvite | 43 | 43 | 668 |
-| oracle | 39 | 39 | 2336 |
-| workable | 27 | 27 | 458 |
-| eightfold+page | 18 | 16 | 252 |
+| oracle | 39 | 39 | 2351 |
+| workable | 27 | 27 | 457 |
+| workday | 22 | 17 | 1003 |
+| eightfold+page | 18 | 16 | 243 |
 | ultipro | 11 | 11 | 219 |
 | greenhouse+page | 10 | 3 | 81 |
 | phenom+page | 7 | 6 | 82 |
@@ -39,7 +39,7 @@
 | eightfold | 1 | 1 | 30 |
 | rippling+page | 1 | 0 | 0 |
 | breezy+page | 1 | 0 | 0 |
-| board | 1 | 1 | 1803 |
+| board | 1 | 1 | 1717 |
 
 ## Needs attention (priority 1-2, no listings extracted)
 
@@ -75,8 +75,8 @@
 - Southern Methodist University (pagewatch): no_listings_found · last success: 2026-11-26
 - Texas Christian University (pagewatch): no_listings_found · last success: never
 - TravelCenters of America (pagewatch): no_listings_found · last success: never
+- UT Southwestern Medical Center (pagewatch): failed - TimeoutError · last success: 2026-12-26
 - University of Texas at Dallas (pagewatch): no_listings_found · last success: never
-- Vanguard (workday+page): no_listings_found · last success: 2026-12-25
 
 ## New matches
 
@@ -94,7 +94,6 @@
 - **Tier 1, Help Desk Support Technician** — Centre Technologies (Tier 1, Help Desk Support Technician)  https://centretechnologies.na.teamtailor.com/jobs/707011-tier-1-help-desk-support-technician
 - **Tier 2, Systems Administrator** — Centre Technologies (Tier 2, Systems Administrator)  https://centretechnologies.na.teamtailor.com/jobs/705999-tier-2-systems-administrator
 - **Graduate Cyber Security Analyst (Cyber Academy)** — McKesson (Graduate Cyber Security Analyst (Cyber Academy))  https://careers.mckesson.com/en/job/cork/graduate-cyber-security-analyst-cyber-academy/733/104755335104
-- **IT Desktop Specialist** — Robert Half (IT Desktop Specialist)  https://www.roberthalf.com/us/en/job/encinitas-ca/it-desktop-specialist/00400-9504439856-usen
 - **Help Desk/Desktop Support Analyst** — Robert Half (Help Desk/Desktop Support Analyst)  https://www.roberthalf.com/us/en/job/seattle-wa/help-deskdesktop-support-analyst/04410-0013554109-usen
 - **IT Support Administrator** — Robert Half (IT Support Administrator)  https://www.roberthalf.com/us/en/job/salt-lake-city-ut/it-support-administrator/04820-0013560453-usen
 - **PCT Float Pool Level 2** — UT Southwestern Medical Center (PCT Float Pool Level 2)  https://jobs.utsouthwestern.edu/job/24097786/pct-float-pool-level-2/
@@ -109,6 +108,7 @@
 - **Data Center Technician Night Role** — Amazon (Data Center Technician Night Role)  https://atoz.amazon/en-us/jobs/job/10635292
 - **Data Center Technician Night Role** — Amazon (Data Center Technician Night Role)  https://atoz.amazon/en-us/jobs/job/10635294
 - **Data Center Technician Night Role** — Amazon (Data Center Technician Night Role)  https://atoz.amazon/en-us/jobs/job/10635293
+- **Data Center Technician** — Amazon (Data Center Technician)  https://atoz.amazon/en-us/jobs/job/10632148
 - **Marketing Technology Specialist** — Ametek (Marketing Technology Specialist)  https://jobs.ametek.com/job/Bangalore-Marketing-Technology-Specialist-KA-560048/1440850500/
 - **Direct Sale Support Specialist** — Cintas (Direct Sale Support Specialist)  https://careers.cintas.com/job/Fulton-Direct-Sale-Support-Specialist-GA-30336/1451391700/
 - **APPLICATION SUPPORT & HARDWARE TECHNICIAN (F/M/D) Woking, GBR** — IDEX (APPLICATION SUPPORT & HARDWARE TECHNICIAN (F/M/D) Woking, GBR)  https://idexcorporation.jobs/woking-gbr/application-support-hardware-technician-fmd/2719151237394615865E31642920CA68/job/
