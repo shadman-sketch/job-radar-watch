@@ -1,7 +1,7 @@
 {
- "run_at": "2026-12-27T15:27:02+00:00",
- "date": "2026-12-27",
- "count": 38,
+ "run_at": "2026-12-28T19:11:14+00:00",
+ "date": "2026-12-28",
+ "count": 39,
  "jobs": [
   {
    "company_id": "897",
@@ -584,26 +584,6 @@
    "last_verified": "2026-12-27"
   },
   {
-   "company_id": "172",
-   "company": "Ametek",
-   "board": null,
-   "priority": "3",
-   "sector": "Technology",
-   "title": "Marketing Technology Specialist",
-   "location": "Marketing Technology Specialist",
-   "location_kind": "unknown",
-   "remote": false,
-   "url": "https://jobs.ametek.com/job/Bangalore-Marketing-Technology-Specialist-KA-560048/1440850500/",
-   "posted": null,
-   "baseline": false,
-   "system": "pagewatch",
-   "role_band": "adjacent",
-   "req_id": null,
-   "canonical_url": "https://jobs.ametek.com/job/bangalore-marketing-technology-specialist-ka-560048/1440850500",
-   "first_seen": "2026-12-13",
-   "last_verified": "2026-12-13"
-  },
-  {
    "company_id": "279",
    "company": "Cintas",
    "board": null,
@@ -622,6 +602,26 @@
    "canonical_url": "https://careers.cintas.com/job/fulton-direct-sale-support-specialist-ga-30336/1451391700",
    "first_seen": "2026-12-22",
    "last_verified": "2026-12-22"
+  },
+  {
+   "company_id": "279",
+   "company": "Cintas",
+   "board": null,
+   "priority": "3",
+   "sector": "Business Services",
+   "title": "Fire Kitchen Systems Technician",
+   "location": "Fire Kitchen Systems Technician",
+   "location_kind": "unknown",
+   "remote": false,
+   "url": "https://careers.cintas.com/job/Rockledge-Fire-Kitchen-Systems-Technician-FL-32955/1456544500/",
+   "posted": null,
+   "baseline": false,
+   "system": "pagewatch",
+   "role_band": "adjacent",
+   "req_id": null,
+   "canonical_url": "https://careers.cintas.com/job/rockledge-fire-kitchen-systems-technician-fl-32955/1456544500",
+   "first_seen": "2026-12-28",
+   "last_verified": "2026-12-28"
   },
   {
    "company_id": "494",
@@ -682,6 +682,26 @@
    "canonical_url": "https://careers.leidos.com/job/john-c-stennis-space-center/cross-domain-solution-computer-network-technician/46819/104759587520",
    "first_seen": "2026-12-18",
    "last_verified": "2026-12-18"
+  },
+  {
+   "company_id": "552",
+   "company": "Leidos Holdings",
+   "board": null,
+   "priority": "3",
+   "sector": "Technology",
+   "title": "Network Support Technician",
+   "location": "Network Support Technician",
+   "location_kind": "unknown",
+   "remote": false,
+   "url": "https://careers.leidos.com/job/sierra-vista/network-support-technician/46819/102906152240",
+   "posted": null,
+   "baseline": false,
+   "system": "pagewatch",
+   "role_band": "stretch",
+   "req_id": null,
+   "canonical_url": "https://careers.leidos.com/job/sierra-vista/network-support-technician/46819/102906152240",
+   "first_seen": "2026-12-28",
+   "last_verified": "2026-12-28"
   },
   {
    "company_id": "575",

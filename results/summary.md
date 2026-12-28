@@ -1,45 +1,45 @@
-# Watchlist run 2026-12-27
+# Watchlist run 2026-12-28
 
-- Companies checked: 1224 of 1526 answered
-- Sources with listings extracted: 1224 · page loaded but no listings found: 221 · failed: 81
+- Companies checked: 1251 of 1526 answered
+- Sources with listings extracted: 1251 · page loaded but no listings found: 195 · failed: 80
 - Duplicates removed across sources: 2
 - Age window: 14 days (jobs with a verified older post date are kept in open_now.json only)
-- Jobs read: 58093
-- Jobs matching your roles (any location): 357
-- ...of those in DFW, remote US or Austin/Houston/San Antonio: 76
-- New matching jobs: 38
-- All open matching jobs at watched companies: 74 (see open_now.json)
+- Jobs read: 60560
+- Jobs matching your roles (any location): 387
+- ...of those in DFW, remote US or Austin/Houston/San Antonio: 75
+- New matching jobs: 39
+- All open matching jobs at watched companies: 73 (see open_now.json)
 
 | System | Companies | Listings extracted | Jobs seen |
 |---|---|---|---|
-| pagewatch | 327 | 216 | 3482 |
-| greenhouse | 313 | 313 | 21134 |
-| workday+page | 267 | 167 | 1438 |
-| ashby | 153 | 153 | 7734 |
-| lever | 77 | 77 | 3870 |
+| pagewatch | 327 | 219 | 3503 |
+| greenhouse | 313 | 313 | 21101 |
+| workday+page | 230 | 153 | 1403 |
+| ashby | 153 | 153 | 7702 |
+| lever | 77 | 77 | 3858 |
 | icims | 66 | 0 | 0 |
-| phenom | 61 | 61 | 138 |
-| smartrecruiters | 60 | 60 | 12029 |
-| jobvite | 43 | 43 | 668 |
-| oracle | 39 | 39 | 2351 |
-| workable | 27 | 27 | 457 |
-| workday | 22 | 17 | 1003 |
-| eightfold+page | 18 | 16 | 243 |
-| ultipro | 11 | 11 | 219 |
-| greenhouse+page | 10 | 3 | 81 |
+| phenom | 61 | 61 | 137 |
+| smartrecruiters | 60 | 60 | 11959 |
+| workday | 59 | 55 | 3657 |
+| jobvite | 43 | 43 | 651 |
+| oracle | 39 | 39 | 2359 |
+| workable | 27 | 27 | 456 |
+| eightfold+page | 18 | 16 | 247 |
+| ultipro | 11 | 11 | 220 |
+| greenhouse+page | 10 | 3 | 82 |
 | phenom+page | 7 | 6 | 82 |
 | ashby+page | 5 | 0 | 0 |
 | adp | 4 | 4 | 27 |
 | breezy | 3 | 3 | 29 |
-| ultipro+page | 2 | 2 | 514 |
+| ultipro+page | 2 | 2 | 508 |
 | recruitee | 2 | 2 | 44 |
 | lever+page | 2 | 0 | 0 |
-| rippling | 2 | 2 | 803 |
+| rippling | 2 | 2 | 799 |
 | recruitee+page | 1 | 0 | 0 |
 | eightfold | 1 | 1 | 30 |
 | rippling+page | 1 | 0 | 0 |
 | breezy+page | 1 | 0 | 0 |
-| board | 1 | 1 | 1717 |
+| board | 1 | 1 | 1706 |
 
 ## Needs attention (priority 1-2, no listings extracted)
 
@@ -55,7 +55,6 @@
 - JPS Health Network (pagewatch): no_listings_found · last success: never
 - Motion Recruitment (pagewatch): no_listings_found · last success: never
 - NTT DATA (icims): failed - Error · last success: never
-- Rackspace Technology (workday+page): no_listings_found · last success: 2026-12-25
 - Stream Data Centers (pagewatch): failed - Error · last success: never
 - The Container Store (icims): failed - Error · last success: never
 - Toyota North America (workday+page): no_listings_found · last success: 2026-12-17
@@ -75,7 +74,6 @@
 - Southern Methodist University (pagewatch): no_listings_found · last success: 2026-11-26
 - Texas Christian University (pagewatch): no_listings_found · last success: never
 - TravelCenters of America (pagewatch): no_listings_found · last success: never
-- UT Southwestern Medical Center (pagewatch): failed - TimeoutError · last success: 2026-12-26
 - University of Texas at Dallas (pagewatch): no_listings_found · last success: never
 
 ## New matches
@@ -109,11 +107,12 @@
 - **Data Center Technician Night Role** — Amazon (Data Center Technician Night Role)  https://atoz.amazon/en-us/jobs/job/10635294
 - **Data Center Technician Night Role** — Amazon (Data Center Technician Night Role)  https://atoz.amazon/en-us/jobs/job/10635293
 - **Data Center Technician** — Amazon (Data Center Technician)  https://atoz.amazon/en-us/jobs/job/10632148
-- **Marketing Technology Specialist** — Ametek (Marketing Technology Specialist)  https://jobs.ametek.com/job/Bangalore-Marketing-Technology-Specialist-KA-560048/1440850500/
 - **Direct Sale Support Specialist** — Cintas (Direct Sale Support Specialist)  https://careers.cintas.com/job/Fulton-Direct-Sale-Support-Specialist-GA-30336/1451391700/
+- **Fire Kitchen Systems Technician** — Cintas (Fire Kitchen Systems Technician)  https://careers.cintas.com/job/Rockledge-Fire-Kitchen-Systems-Technician-FL-32955/1456544500/
 - **APPLICATION SUPPORT & HARDWARE TECHNICIAN (F/M/D) Woking, GBR** — IDEX (APPLICATION SUPPORT & HARDWARE TECHNICIAN (F/M/D) Woking, GBR)  https://idexcorporation.jobs/woking-gbr/application-support-hardware-technician-fmd/2719151237394615865E31642920CA68/job/
 - **Cybersecurity Analyst Intern - Summer 2027** — Jack Henry & Associates (Cybersecurity Analyst Intern - Summer 2027)  https://careers.jackhenry.com/job/united-states/cybersecurity-analyst-intern-summer-2027/42859/104649114944
 - **Cross Domain Solution/Computer Network Technician** — Leidos Holdings (Cross Domain Solution/Computer Network Technician)  https://careers.leidos.com/job/john-c-stennis-space-center/cross-domain-solution-computer-network-technician/46819/104759587520
+- **Network Support Technician** — Leidos Holdings (Network Support Technician)  https://careers.leidos.com/job/sierra-vista/network-support-technician/46819/102906152240
 - **RMF Cyber Security Analyst** — ManTech International (RMF Cyber Security Analyst)  https://careers.mantech.com/en_US/careers/JobDetail/RMF-Cyber-Security-Analyst/67553
 - **Cyber Security Analyst** — ManTech International (Cyber Security Analyst)  https://careers.mantech.com/en_US/careers/JobDetail/Cyber-Security-Analyst/67588
 - **Virtual Desktop Infrastructure Engineer** — ManTech International (Virtual Desktop Infrastructure Engineer)  https://careers.mantech.com/en_US/careers/JobDetail/Virtual-Desktop-Infrastructure-Engineer/67638
