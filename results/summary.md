@@ -1,45 +1,45 @@
-# Watchlist run 2026-12-28
+# Watchlist run 2026-12-29
 
-- Companies checked: 1251 of 1526 answered
-- Sources with listings extracted: 1251 · page loaded but no listings found: 195 · failed: 80
+- Companies checked: 1242 of 1526 answered
+- Sources with listings extracted: 1242 · page loaded but no listings found: 204 · failed: 80
 - Duplicates removed across sources: 2
 - Age window: 14 days (jobs with a verified older post date are kept in open_now.json only)
-- Jobs read: 60560
-- Jobs matching your roles (any location): 387
-- ...of those in DFW, remote US or Austin/Houston/San Antonio: 75
+- Jobs read: 58017
+- Jobs matching your roles (any location): 359
+- ...of those in DFW, remote US or Austin/Houston/San Antonio: 76
 - New matching jobs: 39
-- All open matching jobs at watched companies: 73 (see open_now.json)
+- All open matching jobs at watched companies: 74 (see open_now.json)
 
 | System | Companies | Listings extracted | Jobs seen |
 |---|---|---|---|
-| pagewatch | 327 | 219 | 3503 |
-| greenhouse | 313 | 313 | 21101 |
-| workday+page | 230 | 153 | 1403 |
-| ashby | 153 | 153 | 7702 |
-| lever | 77 | 77 | 3858 |
+| pagewatch | 327 | 222 | 3464 |
+| greenhouse | 313 | 313 | 21061 |
+| workday+page | 264 | 175 | 1621 |
+| ashby | 153 | 153 | 7698 |
+| lever | 77 | 77 | 3851 |
 | icims | 66 | 0 | 0 |
-| phenom | 61 | 61 | 137 |
-| smartrecruiters | 60 | 60 | 11959 |
-| workday | 59 | 55 | 3657 |
-| jobvite | 43 | 43 | 651 |
-| oracle | 39 | 39 | 2359 |
-| workable | 27 | 27 | 456 |
-| eightfold+page | 18 | 16 | 247 |
-| ultipro | 11 | 11 | 220 |
-| greenhouse+page | 10 | 3 | 82 |
-| phenom+page | 7 | 6 | 82 |
+| phenom | 61 | 61 | 135 |
+| smartrecruiters | 60 | 60 | 11968 |
+| jobvite | 43 | 43 | 647 |
+| oracle | 39 | 39 | 2326 |
+| workable | 27 | 27 | 454 |
+| workday | 25 | 21 | 1118 |
+| eightfold+page | 18 | 16 | 241 |
+| ultipro | 11 | 11 | 216 |
+| greenhouse+page | 10 | 3 | 84 |
+| phenom+page | 7 | 6 | 72 |
 | ashby+page | 5 | 0 | 0 |
 | adp | 4 | 4 | 27 |
 | breezy | 3 | 3 | 29 |
-| ultipro+page | 2 | 2 | 508 |
+| ultipro+page | 2 | 2 | 502 |
 | recruitee | 2 | 2 | 44 |
 | lever+page | 2 | 0 | 0 |
-| rippling | 2 | 2 | 799 |
+| rippling | 2 | 2 | 805 |
 | recruitee+page | 1 | 0 | 0 |
 | eightfold | 1 | 1 | 30 |
 | rippling+page | 1 | 0 | 0 |
 | breezy+page | 1 | 0 | 0 |
-| board | 1 | 1 | 1706 |
+| board | 1 | 1 | 1624 |
 
 ## Needs attention (priority 1-2, no listings extracted)
 
@@ -55,10 +55,10 @@
 - JPS Health Network (pagewatch): no_listings_found · last success: never
 - Motion Recruitment (pagewatch): no_listings_found · last success: never
 - NTT DATA (icims): failed - Error · last success: never
+- Rackspace Technology (workday+page): no_listings_found · last success: 2026-12-28
 - Stream Data Centers (pagewatch): failed - Error · last success: never
 - The Container Store (icims): failed - Error · last success: never
 - Toyota North America (workday+page): no_listings_found · last success: 2026-12-17
-- World Wide Technology (pagewatch): no_listings_found · last success: 2026-12-23
 - American Airlines (pagewatch): no_listings_found · last success: never
 - Bell Textron (pagewatch): no_listings_found · last success: never
 - Cinemark Holdings (pagewatch): no_listings_found · last success: never
@@ -78,7 +78,7 @@
 
 ## New matches
 
-- **iCOM-S System Specialist** — Vertiv Holdings (Dallas, TX, United States) 2026-12-14 https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20290612
+- **IT Support Associate I** — Expeditors Intl. of Washington (Irving, TX, us) 2026-12-29 https://jobs.smartrecruiters.com/expeditors/744000169253262
 - **Support Technician I** — Rackspace Technology (IND-Work from Home-Remote)  https://rackspace.wd1.myworkdayjobs.com/External/job/IND-Work-from-Home-Remote/Support-Technician-I_R-24325-1
 - **Enterprise Service Desk Remote Support Technician** — ManTech International (Enterprise Service Desk Remote Support Technician)  https://careers.mantech.com/en_US/careers/JobDetail/Enterprise-Service-Desk-Remote-Support-Technician/67610
 - **IT Helpdesk Technician** — Sardine (United States) 2026-12-22 https://jobs.ashbyhq.com/sardine/bd0c47e6-4d8a-4c3e-84b4-d941dad09c08
@@ -86,8 +86,8 @@
 - **Support Specialist** — Plaid (Remote United States) 2026-12-21 https://jobs.ashbyhq.com/plaid/9d0ec2aa-bed2-4575-9e5d-27d9f36f81af
 - **IT Specialist** — Sharp Performance (Remote (United States)) 2026-12-18 https://jobs.a16z.com/jobs/sharp-performance/3ed11cc1-fb46-4b34-999f-b8e906a6834b--it-specialist
 - **IT Service Desk Technician** — Primoris Services (Pearland, TX) 2026-12-17 https://prim.wd108.myworkdayjobs.com/Primoris/job/Pearland-TX/IT-Service-Desk-Technician_JR103718
-- **EDI Business Support Specialist** — AbbVie (Austin, TX, us) 2026-12-14 https://jobs.smartrecruiters.com/abbvie/3743990017428686
 - **Engine Workshop Technician - Level II** — Cummins (San Antonio, TX, United States) 2026-12-22 https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444430
+- **IT Support Associate I** — Expeditors Intl. of Washington (Austin, TX, us) 2026-12-29 https://jobs.smartrecruiters.com/expeditors/744000169256209
 - **Property Systems Technician** — Marriott International (San Antonio, TX, United States) 2026-12-18 https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26164354
 - **Tier 1, Help Desk Support Technician** — Centre Technologies (Tier 1, Help Desk Support Technician)  https://centretechnologies.na.teamtailor.com/jobs/707011-tier-1-help-desk-support-technician
 - **Tier 2, Systems Administrator** — Centre Technologies (Tier 2, Systems Administrator)  https://centretechnologies.na.teamtailor.com/jobs/705999-tier-2-systems-administrator
@@ -113,7 +113,7 @@
 - **Cybersecurity Analyst Intern - Summer 2027** — Jack Henry & Associates (Cybersecurity Analyst Intern - Summer 2027)  https://careers.jackhenry.com/job/united-states/cybersecurity-analyst-intern-summer-2027/42859/104649114944
 - **Cross Domain Solution/Computer Network Technician** — Leidos Holdings (Cross Domain Solution/Computer Network Technician)  https://careers.leidos.com/job/john-c-stennis-space-center/cross-domain-solution-computer-network-technician/46819/104759587520
 - **Network Support Technician** — Leidos Holdings (Network Support Technician)  https://careers.leidos.com/job/sierra-vista/network-support-technician/46819/102906152240
-- **RMF Cyber Security Analyst** — ManTech International (RMF Cyber Security Analyst)  https://careers.mantech.com/en_US/careers/JobDetail/RMF-Cyber-Security-Analyst/67553
 - **Cyber Security Analyst** — ManTech International (Cyber Security Analyst)  https://careers.mantech.com/en_US/careers/JobDetail/Cyber-Security-Analyst/67588
 - **Virtual Desktop Infrastructure Engineer** — ManTech International (Virtual Desktop Infrastructure Engineer)  https://careers.mantech.com/en_US/careers/JobDetail/Virtual-Desktop-Infrastructure-Engineer/67638
 - **IT Intern** — Molson Coors Beverage (IT Intern)  https://jobs.molsoncoors.com/job/Milwaukee-IT-Intern-WI-53201/1445829733/
+- **IT Service Desk Representative Level II** — WEC Energy Group (IT Service Desk Representative Level II)  https://careers.wecenergygroup.com/We_Energies/job/Milwaukee-IT-Service-Desk-Representative-Level-II-WI-53203/1461554100/
