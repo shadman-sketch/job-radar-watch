@@ -1,7 +1,7 @@
 {
- "run_at": "2026-12-29T17:26:13+00:00",
- "date": "2026-12-29",
- "count": 39,
+ "run_at": "2026-12-30T16:14:27+00:00",
+ "date": "2026-12-30",
+ "count": 37,
  "jobs": [
   {
    "company_id": "380",
@@ -42,6 +42,26 @@
    "canonical_url": "https://rackspace.wd1.myworkdayjobs.com/external/job/ind-work-from-home-remote/support-technician-i_r-24325-1",
    "first_seen": "2026-12-18",
    "last_verified": "2026-12-18"
+  },
+  {
+   "company_id": "118",
+   "company": "Smartsheet",
+   "board": null,
+   "priority": "2",
+   "sector": "Technology / business services",
+   "title": "Technical Support Specialist II (12 month FTC) -REMOTE, AU-",
+   "location": "Technical Support Specialist II (12 month FTC) -REMOTE, AU-",
+   "location_kind": "remote",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8465823",
+   "posted": null,
+   "baseline": false,
+   "system": "greenhouse+page",
+   "role_band": "core",
+   "req_id": "8465823",
+   "canonical_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8465823",
+   "first_seen": "2026-12-30",
+   "last_verified": "2026-12-30"
   },
   {
    "company_id": "575",
@@ -282,26 +302,6 @@
    "canonical_url": "https://careers.mckesson.com/en/job/cork/graduate-cyber-security-analyst-cyber-academy/733/104755335104",
    "first_seen": "2026-12-18",
    "last_verified": "2026-12-18"
-  },
-  {
-   "company_id": "48",
-   "company": "Robert Half",
-   "board": null,
-   "priority": "1",
-   "sector": "IT staffing and services",
-   "title": "Help Desk/Desktop Support Analyst",
-   "location": "Help Desk/Desktop Support Analyst",
-   "location_kind": "unknown",
-   "remote": false,
-   "url": "https://www.roberthalf.com/us/en/job/seattle-wa/help-deskdesktop-support-analyst/04410-0013554109-usen",
-   "posted": null,
-   "baseline": false,
-   "system": "pagewatch",
-   "role_band": "core",
-   "req_id": null,
-   "canonical_url": "https://www.roberthalf.com/us/en/job/seattle-wa/help-deskdesktop-support-analyst/04410-0013554109-usen",
-   "first_seen": "2026-12-16",
-   "last_verified": "2026-12-16"
   },
   {
    "company_id": "48",
@@ -644,26 +644,6 @@
    "last_verified": "2026-12-17"
   },
   {
-   "company_id": "522",
-   "company": "Jack Henry & Associates",
-   "board": null,
-   "priority": "3",
-   "sector": "Financials",
-   "title": "Cybersecurity Analyst Intern - Summer 2027",
-   "location": "Cybersecurity Analyst Intern - Summer 2027",
-   "location_kind": "unknown",
-   "remote": false,
-   "url": "https://careers.jackhenry.com/job/united-states/cybersecurity-analyst-intern-summer-2027/42859/104649114944",
-   "posted": null,
-   "baseline": false,
-   "system": "pagewatch",
-   "role_band": "stretch",
-   "req_id": null,
-   "canonical_url": "https://careers.jackhenry.com/job/united-states/cybersecurity-analyst-intern-summer-2027/42859/104649114944",
-   "first_seen": "2026-12-16",
-   "last_verified": "2026-12-16"
-  },
-  {
    "company_id": "552",
    "company": "Leidos Holdings",
    "board": null,
@@ -702,26 +682,6 @@
    "canonical_url": "https://careers.leidos.com/job/sierra-vista/network-support-technician/46819/102906152240",
    "first_seen": "2026-12-28",
    "last_verified": "2026-12-28"
-  },
-  {
-   "company_id": "575",
-   "company": "ManTech International",
-   "board": null,
-   "priority": "3",
-   "sector": "Technology",
-   "title": "Cyber Security Analyst",
-   "location": "Cyber Security Analyst",
-   "location_kind": "unknown",
-   "remote": false,
-   "url": "https://careers.mantech.com/en_US/careers/JobDetail/Cyber-Security-Analyst/67588",
-   "posted": null,
-   "baseline": false,
-   "system": "pagewatch",
-   "role_band": "stretch",
-   "req_id": null,
-   "canonical_url": "https://careers.mantech.com/en_us/careers/jobdetail/cyber-security-analyst/67588",
-   "first_seen": "2026-12-16",
-   "last_verified": "2026-12-16"
   },
   {
    "company_id": "575",
