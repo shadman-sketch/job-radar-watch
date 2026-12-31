@@ -1,0 +1,47 @@
+{
+ "run_at": "2026-12-31T16:31:04+00:00",
+ "date": "2026-12-31",
+ "count": 2,
+ "jobs": [
+  {
+   "company_id": "334",
+   "company": "Diebold Nixdorf",
+   "board": null,
+   "priority": "3",
+   "sector": "Technology",
+   "title": "Service Operations Security Technician",
+   "location": "Dallas, TX, United States",
+   "location_kind": "dfw",
+   "remote": true,
+   "url": "https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20942",
+   "posted": "2026-12-30",
+   "baseline": false,
+   "system": "oracle",
+   "role_band": "adjacent",
+   "req_id": "20942",
+   "canonical_url": "https://eeug.fa.us6.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/20942",
+   "first_seen": "2026-12-31",
+   "last_verified": "2026-12-31"
+  },
+  {
+   "company_id": "325",
+   "company": "Dauch",
+   "board": null,
+   "priority": "3",
+   "sector": "Motor Vehicles & Parts",
+   "title": "IT Support Engineer (m/w/d)",
+   "location": "IT Support Engineer (m/w/d)",
+   "location_kind": "unknown",
+   "remote": false,
+   "url": "https://careers.dauch.com/en/job/oesterbehringen/it-support-engineer-m-w-d/44944/105281489904",
+   "posted": null,
+   "baseline": false,
+   "system": "pagewatch",
+   "role_band": "stretch",
+   "req_id": null,
+   "canonical_url": "https://careers.dauch.com/en/job/oesterbehringen/it-support-engineer-m-w-d/44944/105281489904",
+   "first_seen": "2026-12-31",
+   "last_verified": "2026-12-31"
+  }
+ ]
+}
